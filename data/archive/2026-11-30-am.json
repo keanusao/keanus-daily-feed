@@ -1,0 +1,1231 @@
+{
+  "updatedAt": "2026-11-30T14:08:09Z",
+  "label": "Morning edition",
+  "summary": "Keanu, this is a big Tuesday-to-Thursday week in Washington. **Senate Democrats vote on their leader Dec. 1**, with Chuck Schumer saying he has the votes against Chris Van Hollen in a secret ballot (The Hill, Fox News, NPR). The same day, Jensen Huang sits for a closed House interview, then **testifies publicly before Senate Banking on Dec. 3** over Nvidia chips reaching China (CNBC, The Hill, Axios). Funding runs out Dec. 11, and Senate negotiators are sketching a stopgap that replenishes munitions while nominally ending war funding, though no deal exists (The Hill, Fox News). On Iran, Trump told Axios Israel should not strike before it has a stable government, while CNN counted at least 22 shipping attacks in November. On Wall Street, **Tesla jumped on a WSJ report of an all-stock SpaceX merger** (CNBC, Bloomberg), and the S&P 500 closed Friday at 7,297, up 1.6%. Traders see a **quarter-point Fed hike near 97%** for Dec. 8-9, with the November jobs report due Friday (Fox Business, CNBC). In California, the state Supreme Court weighs Newsom's death row commutations, with his response due Dec. 4 (CalMatters, Fox News). In AI, **Microsoft, OpenAI and Anthropic are racing on price** and OpenAI says its new Astra crosses a self-improvement threshold, a claim only Axios reported. Anthropic's stock is still under its post-IPO peak (CNBC, Bloomberg), and a Nature paper describes **egoviruses, a new order of gut viruses** related to poxviruses.",
+  "alerts": [
+    {
+      "text": "Tuesday is loaded: Senate Democrats pick a leader and Huang sits for a closed House interview, with his public Senate hearing Thursday.",
+      "level": "high",
+      "story": "schumer"
+    },
+    {
+      "text": "Tesla is up 5.22% and Amazon up 3.96% in your watchlist; Tesla's move follows a WSJ report on SpaceX merger talks.",
+      "level": "watch",
+      "story": "teslaspacex"
+    },
+    {
+      "text": "Friday's jobs report and the Dec. 8-9 Fed meeting could confirm a hike priced near 97%.",
+      "level": "watch",
+      "story": "fed"
+    },
+    {
+      "text": "Newsom's response in the California Supreme Court death row case is due Dec. 4, and Bay Area transit tax certification comes in early December.",
+      "level": "info",
+      "story": "newsomdp"
+    }
+  ],
+  "highlights": [
+    {
+      "story": "schumer",
+      "text": "Senate Democrats vote Tuesday on Schumer or Van Hollen, and Schumer says he has the votes."
+    },
+    {
+      "story": "huang",
+      "text": "Huang faces a closed House interview Tuesday and Senate Banking on Thursday over chips reaching China."
+    },
+    {
+      "story": "teslaspacex",
+      "text": "Tesla jumps on a WSJ report of an all-stock merger with SpaceX."
+    },
+    {
+      "story": "newsomdp",
+      "text": "California's Supreme Court must approve about 382 death row commutations as DAs sue."
+    },
+    {
+      "story": "aimodels",
+      "text": "Microsoft, OpenAI and Anthropic race on price as OpenAI claims a self-improvement milestone."
+    }
+  ],
+  "stat": {
+    "label": "Dec. 8-9 Fed hike odds",
+    "value": "97%",
+    "note": "CME FedWatch, per Fox Business"
+  },
+  "markets": {
+    "asOf": "Mon Nov 30, 6:18 AM ET",
+    "wrap": "Stocks closed Friday higher, with the **S&P 500 up 1.6% to 7,297** and the Nasdaq up 2.3% as tech kept rebounding (CNBC, Bloomberg). Futures pointed higher again Monday morning, led by Tesla on the SpaceX merger report and Anthropic shares (CNBC, Bloomberg). Strong Black Friday and holiday spending also lifted sentiment, with Adobe data cited by CNBC showing a record $13.1 billion. The 10-year yield is 4.94% and traders see a **quarter-point Fed hike near 97%** on Dec. 9 (Fox Business, CNBC).",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": "7,297.49",
+        "raw": 7297.49,
+        "change": "+1.60%",
+        "dir": "up",
+        "time": 1795804719,
+        "spark": [
+          7743.98,
+          7720.39,
+          7580.07,
+          7541.4,
+          7568.92,
+          7688.62,
+          7353.73,
+          7376.86,
+          7549.94,
+          7520.93,
+          7619.38,
+          7592.4,
+          7561.67,
+          7416.59,
+          7340.53,
+          7323.63,
+          7175.83,
+          6910.39,
+          7237.17,
+          7201.09,
+          7182.78,
+          7297.49
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "price": "50,774.94",
+        "raw": 50774.94,
+        "change": "+1.18%",
+        "dir": "up",
+        "time": 1795804725,
+        "spark": [
+          52475.1,
+          52342.56,
+          51770.31,
+          51983.98,
+          51786.72,
+          53356.12,
+          51523.06,
+          51285.73,
+          52389.75,
+          52231.89,
+          52486.49,
+          52297.09,
+          52347.55,
+          51608.17,
+          50759.42,
+          50198.17,
+          49097.06,
+          48147.33,
+          49595.31,
+          50018.7,
+          50182.95,
+          50774.94
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "price": "24,129.50",
+        "raw": 24129.5,
+        "change": "+2.31%",
+        "dir": "up",
+        "time": 1795806959,
+        "spark": [
+          26549.85,
+          26184.72,
+          25437.0,
+          25164.31,
+          25372.01,
+          25736.51,
+          24315.0,
+          24579.43,
+          25253.14,
+          25065.87,
+          25466.19,
+          25366.09,
+          25136.27,
+          24509.76,
+          24328.38,
+          24429.88,
+          23879.2,
+          22617.73,
+          24089.56,
+          23733.54,
+          23585.8,
+          24129.5
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "name": "10-yr Treasury",
+        "price": "4.94%",
+        "raw": 4.936,
+        "change": "+1.82%",
+        "dir": "up",
+        "time": 1795809594,
+        "spark": [
+          4.99,
+          5.05,
+          4.99,
+          4.93,
+          4.89,
+          4.95,
+          4.89,
+          4.84,
+          4.86,
+          4.86,
+          4.98,
+          5.0,
+          5.1,
+          5.15,
+          5.12,
+          5.1,
+          5.07,
+          5.05,
+          4.91,
+          4.92,
+          4.9,
+          4.85,
+          4.94
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "price": "$83.58",
+        "raw": 83.58,
+        "change": "+0.60%",
+        "dir": "up",
+        "time": 1796037531,
+        "spark": [
+          104.12,
+          96.46,
+          96.09,
+          88.12,
+          90.52,
+          90.83,
+          86.85,
+          86.04,
+          86.53,
+          88.74,
+          88.56,
+          85.72,
+          86.01,
+          83.26,
+          83.21,
+          83.98,
+          80.17,
+          82.05,
+          83.68,
+          83.08,
+          83.58
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "Bitcoin",
+        "price": "$59,637",
+        "raw": 59637.17,
+        "change": "-0.53%",
+        "dir": "down",
+        "time": 1796038134,
+        "spark": [
+          77198.21,
+          77434.75,
+          78248.45,
+          76677.3,
+          77345.05,
+          80405.29,
+          75942.12,
+          75746.93,
+          75747.58,
+          74584.65,
+          75223.15,
+          73720.12,
+          73964.47,
+          71342.97,
+          68249.27,
+          64128.05,
+          65305.06,
+          64855.84,
+          64893.95,
+          62987.27,
+          61901.82,
+          58798.98,
+          60094.09,
+          61161.91,
+          61210.98,
+          59747.77,
+          60378.2,
+          60494.71,
+          59866.37,
+          59321.42,
+          59959.48,
+          59637.17
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": "$150.49",
+        "raw": 150.49,
+        "change": "+0.80%",
+        "dir": "up",
+        "time": 1795802400,
+        "spark": [
+          215.38,
+          213.66,
+          204.64,
+          202.06,
+          206.69,
+          200.13,
+          181.6,
+          186.64,
+          178.67,
+          168.89,
+          173.73,
+          166.19,
+          162.85,
+          156.14,
+          155.46,
+          150.96,
+          145.98,
+          125.53,
+          165.05,
+          155.38,
+          149.3,
+          150.49
+        ]
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": "$358.54",
+        "raw": 358.54,
+        "change": "+0.83%",
+        "dir": "up",
+        "time": 1795802401,
+        "spark": [
+          343.83,
+          348.91,
+          344.63,
+          338.32,
+          331.9,
+          349.51,
+          344.17,
+          342.37,
+          350.69,
+          348.51,
+          355.63,
+          354.88,
+          356.27,
+          352.78,
+          351.91,
+          352.45,
+          349.21,
+          342.56,
+          349.08,
+          354.07,
+          355.58,
+          358.54
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": "$492.85",
+        "raw": 492.85,
+        "change": "+0.60%",
+        "dir": "up",
+        "time": 1795802401,
+        "spark": [
+          531.01,
+          530.14,
+          521.91,
+          507.12,
+          520.99,
+          555.8,
+          535.93,
+          530.61,
+          545.18,
+          533.16,
+          521.13,
+          523.0,
+          523.88,
+          517.99,
+          506.24,
+          508.29,
+          498.3,
+          484.52,
+          492.5,
+          496.13,
+          489.93,
+          492.85
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": "$274.96",
+        "raw": 274.96,
+        "change": "+0.68%",
+        "dir": "up",
+        "time": 1795802401,
+        "spark": [
+          324.89,
+          283.82,
+          279.84,
+          278.99,
+          280.03,
+          288.93,
+          282.57,
+          284.78,
+          288.15,
+          287.38,
+          293.45,
+          298.7,
+          295.77,
+          283.72,
+          280.2,
+          282.44,
+          272.66,
+          265.29,
+          282.1,
+          279.05,
+          273.1,
+          274.96
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": "$400.00",
+        "raw": 400.0,
+        "change": "+5.22%",
+        "dir": "up",
+        "time": 1795802400,
+        "spark": [
+          404.22,
+          403.3,
+          399.81,
+          403.82,
+          398.5,
+          385.19,
+          343.69,
+          358.22,
+          378.05,
+          379.78,
+          390.84,
+          397.45,
+          390.22,
+          379.74,
+          380.11,
+          383.72,
+          374.41,
+          345.82,
+          385.46,
+          384.68,
+          380.14,
+          400.0
+        ],
+        "note": "Reported Tesla-SpaceX merger talks (WSJ via CNBC, Bloomberg)."
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": "$254.12",
+        "raw": 254.12,
+        "change": "+3.96%",
+        "dir": "up",
+        "time": 1795802401,
+        "spark": [
+          254.6,
+          243.79,
+          240.35,
+          245.63,
+          250.69,
+          266.03,
+          260.21,
+          259.3,
+          266.93,
+          270.87,
+          266.17,
+          267.44,
+          266.66,
+          257.75,
+          257.89,
+          267.74,
+          257.37,
+          246.82,
+          255.39,
+          252.29,
+          244.43,
+          254.12
+        ],
+        "note": "Strong holiday shopping weekend lifted sentiment (CNBC, Fox Business)."
+      }
+    ]
+  },
+  "earnings": [],
+  "weather": {
+    "place": "Fremont, CA",
+    "tz": "America/Los_Angeles",
+    "current": {
+      "temp": 56.0,
+      "feels": 54.8,
+      "hum": 87,
+      "wind": 4.4,
+      "cond": "cloudy"
+    },
+    "days": [
+      {
+        "date": "2026-11-29",
+        "hi": 66,
+        "lo": 51,
+        "cond": "rain",
+        "pop": 61
+      },
+      {
+        "date": "2026-11-30",
+        "hi": 60,
+        "lo": 53,
+        "cond": "drizzle",
+        "pop": 17
+      },
+      {
+        "date": "2026-12-01",
+        "hi": 59,
+        "lo": 49,
+        "cond": "drizzle",
+        "pop": 26
+      },
+      {
+        "date": "2026-12-02",
+        "hi": 65,
+        "lo": 51,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-03",
+        "hi": 60,
+        "lo": 53,
+        "cond": "rain",
+        "pop": 65
+      },
+      {
+        "date": "2026-12-04",
+        "hi": 57,
+        "lo": 48,
+        "cond": "drizzle",
+        "pop": 65
+      },
+      {
+        "date": "2026-12-05",
+        "hi": 59,
+        "lo": 46,
+        "cond": "cloudy",
+        "pop": 30
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "schumer",
+      "section": "politics",
+      "motif": "capitol",
+      "thread": "senate-dem-leadership",
+      "when": "Tuesday vote",
+      "title": "Senate Democrats hold a secret vote on Schumer or Van Hollen as leader",
+      "summary": "Schumer says he has the votes to stay Democratic leader, while Van Hollen claims growing support in a rare contested race.",
+      "story": [
+        "Senate Democrats meet behind closed doors on Tuesday, Dec. 1, to choose their leader by secret ballot. Sen. Chuck Schumer of New York faces a challenge from Sen. Chris Van Hollen of Maryland, the first contested leadership race in decades. The Hill reported that Schumer says he has secured the votes to continue as leader. Fox News said Van Hollen needs 28 votes to win, while NPR described the threshold as close to 30, a simple majority of the caucus.",
+        "The public count favors Schumer. The Hill's whip list showed 16 senators publicly backing Schumer and seven backing Van Hollen, with most of the caucus undeclared. Van Hollen says he is north of 15 votes, and Schumer's allies have predicted 40 or more. Sen. Elissa Slotkin endorsed Van Hollen, citing voter demand for change, and Bernie Sanders has said he will not back Schumer (The Hill, NBC News). Maryland Sen. Angela Alsobrooks, Van Hollen's home-state colleague, is backing Schumer (The Hill).",
+        "The race has turned on the party's direction after its midterm gains. Fox News and the Washington Examiner framed it as a revolt by newer members and outside groups such as Indivisible, MoveOn and the Working Families Party. Van Hollen has also said he wants to pursue changes to Senate rules. Because the ballot is secret, neither side's claims can be checked until the result is announced.",
+        "The outcome shapes how Democrats handle the Dec. 11 funding fight over the Iran war, since Van Hollen has pushed the hardest line there."
+      ],
+      "flag": "Both camps' vote claims are self-reported and cannot be verified before the secret ballot.",
+      "facts": [
+        "The closed-door vote is Tuesday, Dec. 1, by secret ballot.",
+        "Van Hollen needs a simple majority of the caucus; Fox News puts that at 28 votes.",
+        "The Hill's whip list showed 16 senators for Schumer and seven for Van Hollen.",
+        "Slotkin and Sanders have said they will not back Schumer.",
+        "Alsobrooks, Van Hollen's Maryland colleague, backs Schumer."
+      ],
+      "left": "Progressives argue that voters just handed Democrats a wave and expect a fighter, not the leadership that lost ground in earlier years. They point to Schumer's tolerance of crypto and AIPAC money in primaries and say a new leader is needed to take on Trump on the Iran war and the filibuster. Backers of Van Hollen say the secret ballot lets colleagues vote their conscience without fear of retribution.",
+      "right": "Conservatives note that Democrats are fighting over who is angriest at Trump, not over what they would pass. They read the challenge as proof that the party's base is pulling its leaders toward confrontation, including a shutdown over war funding. Some, like Rick Santorum, expect Schumer to survive anyway because institutional senators tend to protect their own.",
+      "next": "Watch the Dec. 1 result and whether the winner changes the caucus line on the Dec. 11 funding bill.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6226192-schumer-vs-van-hollen-leadership-race/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/schumer-boasts-early-advantage-senate-power-struggle-dem-rival-warns-against-coronation"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/house/4817152/van-hollen-claims-supporters-senate-majority-leader/"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/11/16/nx-s1-6041687/chris-van-hollen-chuck-schumer-senate-leader"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/13/democrats-schumer-van-hollen-senate-leader"
+        ]
+      ]
+    },
+    {
+      "id": "shutdown",
+      "section": "politics",
+      "motif": "scroll",
+      "thread": "funding-deadline",
+      "when": "Dec. 11 deadline",
+      "title": "Funding talks hinge on how Congress treats Iran war money before Dec. 11",
+      "summary": "Senate negotiators sketch a stopgap that replenishes munitions while nominally stopping war funding, but no deal exists.",
+      "story": [
+        "Federal funding expires Dec. 11, and Congress returns with the Iran war as the main obstacle. The Hill reported on Nov. 24 that Senate negotiators were sketching a deal that would fund the government through mid-April, include the annual defense authorization bill, disaster relief and farm aid, and provide money to replenish munitions while nominally stopping funding for the conflict itself. Senate Majority Leader John Thune said there were no deals yet.",
+        "Four Democrats, Tammy Duckworth, Michael Bennet, Bernie Sanders and Chris Van Hollen, have committed to blocking any short-term package that does not limit the war, according to Fox News. Any stopgap needs 60 votes in the Senate, so Democratic votes are required. Republicans want about $350 billion in emergency war and Pentagon funding, and for now they have paused plans to push it through on a party-line basis (Fox News).",
+        "Thune has argued that a shutdown over military funding will backfire on Democrats. Sen. Tim Kaine said Democrats will not shut the government down and described a framework with exceptions such as defense of U.S. troops and evacuations. He added that both parties recognize some munitions money is needed soon (Fox News). NPR and The Hill both described shutdown odds as rising as the deadline nears, and the Democratic leadership vote on Dec. 1 may set the tone."
+      ],
+      "facts": [
+        "Funding runs out Dec. 11.",
+        "The Hill reported a possible deal funding the government through mid-April.",
+        "A stopgap needs 60 Senate votes.",
+        "Duckworth, Bennet, Sanders and Van Hollen oppose any short-term bill without war limits (Fox News).",
+        "Republicans want about $350 billion in emergency war and Pentagon funding (Fox News)."
+      ],
+      "left": "Democrats who want limits argue Congress holds the power of the purse and that a war now in its ninth month needs an end date or an authorization vote. They say the public is tired of an open-ended conflict and that funding munitions without limits is a blank check. More cautious Democrats fear a holiday shutdown would let Republicans change the subject.",
+      "right": "Republicans argue that the troops and the munitions stockpile should never be held hostage to a political fight. They say Democrats are risking a third shutdown this year to constrain a commander in chief mid-conflict, and that Thune is right to warn it will backfire. Several conservatives still want Congress to vote on force authorization, but through its normal process.",
+      "next": "Watch the Dec. 1 Democratic leadership vote and any text released before the Dec. 11 deadline.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6238725-senate-negotiators-avoid-shutdown/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/11/20/nx-s1-6043190/fight-over-funding-for-iran-war-could-put-the-government-at-risk-of-a-shutdown"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6228970-senate-democrats-avoid-shutdown/"
+        ]
+      ]
+    },
+    {
+      "id": "huang",
+      "section": "politics",
+      "motif": "gavel",
+      "thread": "nvidia-huang-probe",
+      "when": "Jensen week",
+      "title": "Jensen Huang faces closed-door House interview and a Senate hearing this week",
+      "summary": "Huang sits for a House interview Tuesday and testifies publicly Thursday over Nvidia chips reaching China.",
+      "story": [
+        "Nvidia CEO Jensen Huang has a busy week in Washington. CNBC reported he will sit for a closed-door, transcribed interview on Tuesday with the House Foreign Affairs, China Select and Intelligence committees. Nvidia general counsel Tim Teter follows on Wednesday, and Huang testifies publicly on Thursday, Dec. 3, before the Senate Banking Committee in a hearing titled Protecting America's AI Advantage: Oversight of U.S. Export Controls (The Hill, CNBC).",
+        "The inquiry centers on Megaspeed's alleged diversion of Nvidia chips to China and whether Huang's conduct compromised export-control compliance, per CNBC. House Foreign Affairs Chairman Brian Mast disclosed that the Commerce Department approved more than 879,000 of 3.4 million requested AI chip sales to China, including sales to firms tied to the Chinese military such as Alibaba and Tencent (CNBC). Commerce Secretary Howard Lutnick has also agreed to testify, with no date set.",
+        "Huang returned as CEO after his earlier resignation, and CNBC reported the stock jumped 31% on the reinstatement. Trump compared Huang to Babe Ruth ahead of the hearings (The Hill). CNBC said Huang's testimony could weigh on Nvidia's GTC conference in Washington, which runs Nov. 30 to Dec. 3. Whether the House transcript becomes public remains unknown."
+      ],
+      "flag": "It is unconfirmed whether the House interview transcript will be released.",
+      "facts": [
+        "The House interview is Tuesday, Dec. 1, and is closed-door.",
+        "Huang testifies publicly before Senate Banking on Thursday, Dec. 3.",
+        "Commerce approved more than 879,000 of 3.4 million requested chip sales to China, per Rep. Mast.",
+        "Nvidia's GTC Washington runs Nov. 30 to Dec. 3.",
+        "Lutnick has agreed to testify but no date is set."
+      ],
+      "left": "Democrats argue the administration loosened chip sales while a personal relationship between Nvidia's chief and the president shaped policy. They want the Commerce approvals released in full and Lutnick under oath. They also say export controls are national security tools that should not bend to a company's wishes.",
+      "right": "Republicans such as Mast are pressing the same questions about China, which makes this a bipartisan oversight effort. Supporters of the administration say the goal is to win the AI race and that Huang is a valuable American executive. They argue that one company's diversion problem should lead to stronger enforcement, not a retreat from selling chips abroad.",
+      "next": "Watch Tuesday's interview and Thursday's Senate hearing, plus whether a Lutnick date is set.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html"
+        ]
+      ]
+    },
+    {
+      "id": "newsomdp",
+      "section": "local",
+      "motif": "gavel",
+      "thread": "ca-death-row",
+      "when": "Court filings",
+      "title": "California Supreme Court faces Newsom's death row commutations as DAs sue",
+      "summary": "The court must approve about 382 commutations, and Newsom's response to prosecutors is due Dec. 4.",
+      "story": [
+        "Gov. Gavin Newsom announced in early November that he would commute all 548 California death sentences to life without parole. CalMatters reported that prosecutors and a victims' advocacy group asked the state Supreme Court to halt the commutations, arguing victims were not given notice or a chance to be heard. Fox News counted 29 district attorneys among the challengers.",
+        "About 382 of the sentences involve people with multiple felony convictions, so the state constitution requires the court's recommendation before the governor can act. Reporting says Newsom's response is due Dec. 4, and the attorney general told the court Newsom will not formally commute any sentence until the justices act. If the court has not approved the commutations when Newsom leaves office in January, they would expire and the death sentences would stand (CalMatters).",
+        "Newsom's office says the victim-notice statute does not apply when a governor acts on his own initiative without an application. District attorneys such as Riverside County's Michael Hestrin and others have said they will keep seeking death sentences in new cases. Fox News cited critics who say the move overrides jurors and voters, who have repeatedly kept the death penalty."
+      ],
+      "flag": "Outlets differ on the filing date and exact number of counties; Fox News reports 29, another summary says about 30.",
+      "facts": [
+        "Newsom proposed commuting 548 death sentences to life without parole.",
+        "About 382 cases need a California Supreme Court recommendation.",
+        "Newsom's response to the DA lawsuit is due Dec. 4.",
+        "The commutations expire if not approved before Newsom leaves office in January.",
+        "Some DAs say they will keep seeking death sentences in new cases."
+      ],
+      "left": "Supporters argue the death penalty cannot be applied fairly and risks executing innocent people, and that California has not carried out an execution in years. They say a blanket commutation avoids creating two classes of victims and that the notice law was not written to limit a governor's clemency power. Legal experts quoted by CalMatters said the prosecutors face hurdles.",
+      "right": "Critics say Newsom is overriding jury verdicts and voters who rejected abolition at the ballot, and that he skipped victims' families on purpose. Prosecutors call the blanket approach politics over people and want each case reviewed on its merits. Some also worry that a future law change could create a path to release, which Newsom's office disputes.",
+      "next": "Watch Newsom's Dec. 4 filing and whether the justices rule before he leaves office in January.",
+      "src": [
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/justice/2026/11/death-penalty-commutations-lawsuit/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/us/michael-ruiz-half-california-das-sue-newsom-death-row-clemency"
+        ],
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/justice/2026/11/death-penalty-california-whats-next/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/newsoms-bid-empty-californias-death-row-collides-voters-repeated-rejection-abolition"
+        ]
+      ]
+    },
+    {
+      "id": "transit",
+      "section": "local",
+      "motif": "bridge",
+      "thread": "bay-transit-measure",
+      "when": "Tax certification",
+      "title": "Bay Area transit tax passed; certification comes in early December",
+      "summary": "Measure RTM won about 61% in early returns, with nearly 65% of Alameda County money going to BART operations.",
+      "story": [
+        "Bay Area voters approved Measure RTM, a regional transit sales tax, in November. KQED and the San Francisco Chronicle reported it passing with about 61.5% yes in early returns. It needed only a simple majority across the region. The tax is 0.5% in Alameda, Contra Costa, San Mateo and Santa Clara counties and 1% in San Francisco, runs 14 years and raises an estimated $1 billion a year for operations.",
+        "For Fremont and the rest of Alameda County, nearly 65% of the sales tax money would go to BART operations (KQED). San Francisco voters also passed Proposition H, a parcel tax. KQED reported Muni expects about $170 million a year from RTM and $177 million from Prop H. The measure was seen as a way to avert a transit fiscal cliff, and KQED's headline said a death spiral was averted.",
+        "The regional transit district must still certify results and adopt an ordinance imposing the tax, slated for early December according to the Metropolitan Transportation Commission's legislation director. KQED earlier reported that a Bay Area group sued, arguing the ballot wording was deceptive. I found no ruling on that suit."
+      ],
+      "flag": "The outcome of the lawsuit over the ballot wording was not found.",
+      "facts": [
+        "Measure RTM got about 61.5% in early returns.",
+        "The tax is 0.5% in four counties and 1% in San Francisco for 14 years.",
+        "It is estimated to raise $1 billion a year.",
+        "Nearly 65% of Alameda County's share goes to BART operations.",
+        "Certification and the imposing ordinance are expected in early December."
+      ],
+      "left": "Transit advocates say the tax protects service for riders without cars and cuts climate emissions by keeping trains running. They argue that cuts would have spiraled ridership down further and that the region should now hold agencies to service targets. Many want more of the money tied to frequency and safety improvements.",
+      "right": "Critics argue that agencies like BART need to show tighter cost control before taxpayers pay more, and that the sales tax falls hardest on lower-income shoppers. They point to the suit over ballot language as a sign voters were pushed toward yes. Some say fares and labor costs should be reformed alongside the new revenue.",
+      "next": "Watch the early-December certification vote and any ruling in the ballot-wording suit.",
+      "src": [
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12109048/rtm-measure-proposition-h-sales-tax-parcel-taxes-san-francisco-bay-area-election-results"
+        ],
+        [
+          "San Francisco Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/election/article/live-results-bay-area-regional-transit-measure-22487820.php"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12107133/death-spiral-averted-bay-area-transit-taxes-rtm-and-proposition-h-declare-victory"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12095616/bay-area-group-files-lawsuit-against-transit-funding-measure-says-its-deceptive"
+        ]
+      ]
+    },
+    {
+      "id": "hormuz",
+      "section": "world",
+      "motif": "ship",
+      "thread": "iran-war",
+      "when": "Hormuz attacks",
+      "title": "Trump holds off new Iran strikes as Hormuz shipping attacks stay near wartime highs",
+      "summary": "Trump told Axios Israel should not strike Iran before it has a stable government, while ship attacks and stalled talks continue.",
+      "story": [
+        "President Trump told Axios on Nov. 30 that Israel should not launch new strikes on Iran until Israel has a stable government with a clear mandate. Netanyahu leads a caretaker government while rival Gadi Eisenkot tries to form a coalition. Axios reported that CENTCOM has been told to be ready to resume major combat at any time, but Trump has not ordered strikes. Trump said, \"We're trying to give them a chance to be smart.\"",
+        "At sea, attacks have not eased. CNN's analysis of UKMTO data counted at least 22 attacks in November as of Sunday and headlined that attacks were at the highest levels since the conflict began, noting UKMTO figures are likely an undercount. Fox News cited the Joint Maritime Information Center saying 17 tankers had been struck since Nov. 1. CNN reported that falling oil prices and revenue strain may be pushing Tehran to step up attacks. The U.S. blockade of Iranian ports remains in place.",
+        "Talks are stuck. Qatar has been mediating, and NPR reported Pakistan is also seeking to bring the sides back together. Iran says the strait reopens only after the U.S. meets seven conditions, including ending the war on all fronts and lifting the blockade. Trump has said the U.S. does not need a deal. The Hill reported Trump saying the war ends sort of whenever he wants it to."
+      ],
+      "flag": "Counts of attacks differ by source (CNN/UKMTO, Lloyd's List, JMIC) and are preliminary.",
+      "facts": [
+        "Trump told Axios Israel should wait for a stable government before striking Iran.",
+        "CENTCOM is ready to resume major combat but no order has been given.",
+        "CNN counted at least 22 attacks in November as of Sunday, per UKMTO data.",
+        "Fox News cited JMIC: 17 tankers struck since Nov. 1.",
+        "Iran lists seven preconditions, including lifting the U.S. blockade."
+      ],
+      "left": "Critics of the war say the attack numbers show the blockade strategy has not reopened the strait, and that Trump is drifting without a plan. Many Democrats say Congress should force a vote on authorization or use the funding fight to set an end date. They add that open-ended conflict raises prices and risks U.S. forces.",
+      "right": "Hawks argue that the blockade is working to squeeze Iranian revenue and that weakness in a deal would reward mining shipping lanes. National Review has argued Congress should authorize force at least to reopen the strait. Restraint-minded conservatives worry about costs and the lack of an exit plan, and the Washington Examiner has carried that critique.",
+      "next": "Watch for any Trump strike order, Qatari mediation news and the Israeli coalition deadline in early to mid December.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
+        ],
+        [
+          "CNN",
+          "LL",
+          "https://www.cnn.com/2026/11/22/middleeast/hormuz-attacks-highest-levels-iran-war-intl"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/11/19/nx-s1-6044206/irans-attacks-on-ships-in-the-strait-of-hormuz-escalate"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/trump-warns-new-strikes-against-iran-after-new-year-calls-negotiators-professional-tap-dancers"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6245034-trump-says-iran-war-ends-whenever/"
+        ]
+      ]
+    },
+    {
+      "id": "fed",
+      "section": "economy",
+      "motif": "coins",
+      "thread": "fed-hikes",
+      "when": "Jobs report Friday",
+      "title": "Markets price a December Fed hike near 97% ahead of Friday's jobs report",
+      "summary": "Core PCE inflation is 3.3% and the November jobs report arrives Dec. 4 before the Fed meets Dec. 8-9.",
+      "story": [
+        "Investors enter December expecting the Federal Reserve to raise rates a quarter point at its Dec. 8-9 meeting. Fox Business cited CME FedWatch pricing of about 97%, and CNBC put it near 98%. The main data point first is Friday's November jobs report. FactSet's consensus is about 85,000 jobs, Bloomberg's survey is around 90,000, and unemployment is expected to hold at 4.1%.",
+        "Inflation is the reason. CNBC reported core PCE rose 3.3% from a year earlier in October, and Fox Business said the Fed's preferred gauge rose in October ahead of the expected hike. Fox Business also reported the economy grew 4.3% in the third quarter in the revised estimate. Bloomberg said steady job growth should keep the Fed focused on inflation. Axios described a strong economy into the fourth quarter.",
+        "Not everyone agrees. Hedge fund manager Bill Ackman told Fox Business a December hike could risk a recession and argued the 2% target is misguided. Others say failing to deliver an expected hike would damage the Fed's credibility. Some analysts see falling tech stocks and lower oil as reasons the Fed may stop after December (Axios)."
+      ],
+      "facts": [
+        "The Fed meets Dec. 8-9.",
+        "Markets price a quarter-point hike at about 97% to 98% (Fox Business, CNBC).",
+        "Core PCE rose 3.3% year over year in October (CNBC).",
+        "Consensus for November payrolls is about 85,000 to 90,000.",
+        "Q3 GDP was revised to 4.3% growth (Fox Business)."
+      ],
+      "left": "Critics warn that hiking into a war-driven energy shock punishes workers and borrowers for inflation the Fed did not cause. They say the labor market is cooling and that housing and small business credit will take the hit. Many want the Fed to wait for clearer evidence before tightening again.",
+      "right": "Fiscal and monetary hawks argue that inflation at these levels erodes wages and the Fed must show resolve now. They say not delivering an expected hike would break credibility and cost more later. Some conservatives still fault the war spending and tariffs for adding to price pressure rather than the central bank.",
+      "next": "Watch Friday's jobs report on Dec. 4 and the Fed decision on Dec. 9.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/october-2026-pce-inflation"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/bill-ackman-says-federal-reserve-about-make-another-mistake"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/25/incomes-layoffs-rates-pce-ai"
+        ]
+      ]
+    },
+    {
+      "id": "teslaspacex",
+      "section": "stocks",
+      "motif": "rocket",
+      "thread": "spacex-tesla-merger",
+      "when": "Merger report",
+      "title": "Tesla jumps on report of an all-stock SpaceX merger",
+      "summary": "The Wall Street Journal reports Tesla and SpaceX are discussing a merger that could close around year-end or early 2027.",
+      "story": [
+        "Tesla stock rose after the Wall Street Journal reported on Sunday, Nov. 29, that Tesla and SpaceX are discussing an all-stock merger, as CNBC and Bloomberg relayed. The WSJ said a deal could be finalized near the end of 2026 or in early 2027. Each company has a market value above $1.6 trillion, which would make a combination the largest on record. No deal has been announced and the sources are anonymous.",
+        "Tesla traded at $400.00, up 5.22%, in the latest quotes. In October, Elon Musk said the boards of both companies had formed special committees to discuss a tie-up (CNBC). An earlier WSJ report in July said Tesla was weighing a sale, spinoff or closure of its China business ahead of a possible merger.",
+        "CLSA upgraded Tesla to buy and assumed terms of a 35% premium and four SpaceX shares for each Tesla share. CNBC labeled those the firm's assumptions, not reported terms. Bloomberg tied the tech rally to Friday's bounce and strong holiday spending."
+      ],
+      "flag": "No merger terms have been announced; the report rests on anonymous sources.",
+      "facts": [
+        "The WSJ reported the talks on Sunday, Nov. 29.",
+        "Both companies are valued above $1.6 trillion, per CNBC.",
+        "TSLA was $400.00, up 5.22%, in the latest quotes.",
+        "CLSA's 35% premium and four-for-one exchange are assumptions.",
+        "Special committees were formed in October, according to Musk."
+      ],
+      "why": "A combination would link a car, energy and robotics company with the rocket and satellite business. Shareholders of both would face questions on governance, Musk's control and the China unit. A tie-up of this size also tests how markets value Musk-led firms against the AI trade.",
+      "next": "Watch for an official announcement, committee comments or SEC filings before year-end.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/10/21/futures-orbit-around-spacex-as-tesla-merger-talk-cheers-investors.html"
+        ]
+      ]
+    },
+    {
+      "id": "antstock",
+      "section": "stocks",
+      "motif": "chart",
+      "thread": "anthropic-ipo",
+      "when": "Post-IPO slide",
+      "title": "Anthropic stock sits below its peak after falling under the IPO price",
+      "summary": "Shares dipped below $83 on Nov. 24, bounced Friday and rose premarket Monday, still well under the debut high.",
+      "story": [
+        "Anthropic went public on Nasdaq on Nov. 19 at $83 and opened at $111.50, with the IPO raising $177.6 billion including the greenshoe and a $26 billion private placement (Bloomberg, CNBC). Shares then fell fast. Bloomberg reported the stock closed at $81.91 on Nov. 24, below the IPO price in just four days, while SpaceX took 21 days. TechCrunch said it traded as low as $76 that day.",
+        "Axios reported a blame game among investors over banks overshooting the opening price and early exercise of the greenshoe. Canaccord Genuity started coverage with a buy rating and a $135 target. CNBC's live blog said the stock rose over 8% last Friday and about 4% premarket Monday, though it remained below its roughly $115 post-debut peak.",
+        "CNBC argued the slide matters for OpenAI's future fundraising. The weakness came during a wider tech selloff and rebound tied to the AI trade."
+      ],
+      "facts": [
+        "Anthropic's IPO price was $83 and the stock opened at $111.50 on Nov. 19.",
+        "It closed at $81.91 on Nov. 24, per Bloomberg.",
+        "The IPO raised $177.6 billion including a greenshoe and a $26 billion private placement.",
+        "Canaccord initiated at buy with a $135 target.",
+        "The stock rose about 4% premarket Monday (CNBC)."
+      ],
+      "why": "Anthropic is the largest AI listing so far, so its price acts as a gauge for AI funding. A weak debut raises costs for other AI companies planning to raise money. It also shows how much of the AI trade depends on a few large names.",
+      "next": "Watch Monday's trading and Anthropic's first earnings date once announced.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/24/anthropic-stock-ipo-banks"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        ]
+      ]
+    },
+    {
+      "id": "sst",
+      "section": "engineering",
+      "motif": "pylon",
+      "when": "Grid hardware",
+      "title": "Solid-state transformers aim to ease the AI power bottleneck",
+      "summary": "Startups like Heron Power are building semiconductor transformers for 800V DC data centers, but high-voltage versions remain unproven.",
+      "story": [
+        "MIT Technology Review reported on Oct. 27 on solid-state transformers, which replace the copper-and-iron design with power electronics. Heron Power raised $140 million in a Series B in February, TechCrunch reported, and builds the Heron Link, which converts medium-voltage power to 800V and handles 5 MW per unit. Nvidia's reference designs call for 800V DC racks, which cut conversion steps and copper (IEEE Spectrum).",
+        "Each Heron unit is built from many conversion modules, so a failed module can be swapped in about 10 minutes while the rest keeps running. Built-in batteries give about 30 seconds of ride-through, letting data centers drop separate UPS equipment. The company says its system removes about 70% of the equipment and space. Heron is building a $100 million California factory, with production starting in 2027 and a target of 40 GW a year by 2029 (MIT Technology Review).",
+        "Limits remain. The most recent public prototype runs at about 15,000 volts, and adapting it to the higher voltages of large data centers needs more engineering. Competitors include Amperesand and DG Matrix. Large conventional transformers can take as long as five years to arrive, which is why investors are betting on faster alternatives."
+      ],
+      "facts": [
+        "Heron raised $140 million in a Series B in February 2026.",
+        "The Heron Link converts medium-voltage power to 800V at 5 MW per unit.",
+        "Modules can be swapped in about 10 minutes.",
+        "Production is planned for 2027, with 40 GW a year by 2029.",
+        "The latest prototype runs at about 15,000 volts."
+      ],
+      "why": "Transformer and grid-connection delays are a main brake on data center construction. If solid-state units reach high voltage at scale, they could shrink substations and speed AI buildouts. The efficiency gain is real in prototypes, but reliability at utility scale has not been shown.",
+      "next": "Watch for first customer deliveries in 2027 and tests at higher voltages.",
+      "src": [
+        [
+          "MIT Technology Review",
+          "C",
+          "https://www.technologyreview.com/2026/10/27/1147684/solid-state-transformers/"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/02/18/heron-power-raises-140m-to-ramp-production-of-grid-altering-tech/"
+        ],
+        [
+          "IEEE Spectrum",
+          "C",
+          "https://spectrum.ieee.org/data-center-dc"
+        ]
+      ]
+    },
+    {
+      "id": "datapower",
+      "section": "engineering",
+      "motif": "gear",
+      "thread": "ai-datacenter-politics",
+      "when": "Gas turbines",
+      "title": "AI companies buy their own gas turbines as grid hookups lag",
+      "summary": "Anthropic's reported $3.4 billion turbine purchase joins Big Tech plans for on-site gas plants.",
+      "story": [
+        "MIT Technology Review reported on Nov. 24 that data centers are getting their own natural gas power plants because waiting for a grid connection can take as long as a decade. Developers across the industry are building on-site generation. TechCrunch said Google, Amazon, Microsoft and Meta have all announced plans for large gas plants to power data centers directly.",
+        "The Financial Times reported, and CNBC relayed, that Anthropic secured a deal worth about $3.4 billion for 1.7 gigawatts of heavy-duty gas generators from OnePWR Solutions of San Antonio. TechCrunch called it a last resort for a company that usually rents, and said the backlog for gas turbines stretches into the early 2030s. Axios reported leases for a data center campus near Waco paired with a 1.6 gigawatt gas plant, citing the Wall Street Journal. TechCrunch also reported that developers are turning to used jet engines.",
+        "MIT Technology Review noted that gas turbines of any size release air pollutants, and it argued that data center backlash may really be about electricity costs. Anthropic has not officially confirmed the deal figures in the sources I found."
+      ],
+      "flag": "The $3.4 billion figure comes from FT reporting relayed by other outlets, with no official confirmation found.",
+      "facts": [
+        "Grid approval can take as long as a decade in some cases (MIT Technology Review).",
+        "Anthropic reportedly bought 1.7 GW of generators for about $3.4 billion.",
+        "Turbine backlogs stretch into the early 2030s (TechCrunch).",
+        "Google, Amazon, Microsoft and Meta plan on-site gas plants.",
+        "Gas turbines emit air pollutants."
+      ],
+      "why": "Power, not chips, is now the constraint on AI growth. On-site gas gets capacity online faster but locks in emissions and local air concerns. It also pushes the political fight from grid costs to permitting for new plants.",
+      "next": "Watch local permit hearings and any official confirmation of the Anthropic purchase.",
+      "src": [
+        [
+          "MIT Technology Review",
+          "C",
+          "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/08/anthropic-generator-deal-ai-data-centers.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/11/03/data-centers-are-turning-to-old-jet-engines-as-the-wait-for-power-grows/"
+        ]
+      ]
+    },
+    {
+      "id": "egovirus",
+      "section": "science",
+      "motif": "dna",
+      "when": "Nature paper",
+      "title": "Scientists propose a new virus order living in human and animal guts",
+      "summary": "A Nature paper describes egoviruses, the closest known relatives of poxviruses, found in the guts of people and animals worldwide.",
+      "story": [
+        "A Nature paper by Morgan Gaia, Ulysse Guyet and Tom Delmont, published online in mid-November and in the Nov. 26 issue, proposes a new viral order called Egovirales. The team screened many human and animal metagenomes and found these DNA viruses are the closest relatives of poxviruses. Nature's news team called them surprise microbes living in the guts of millions of people.",
+        "Egovirus DNA turned up in samples from people, buffalo, goats, chickens, deer and pigs. They appear to infect single-celled organisms in the gut rather than human cells. One is projected to occur in more than 1% of humans, according to the paper's summary.",
+        "The authors suggest poxviruses may have evolved from egovirus-like ancestors in early animal guts hundreds of millions of years ago. Nature's coverage calls egoviruses a possible evolutionary bridge between giant viruses of single-celled organisms and poxviruses that infect people. The results rest on genome sequences, since no egovirus has been cultured in the lab. A preprint from 2024 carried the same core claims."
+      ],
+      "facts": [
+        "The paper appears in Nature volume 659, issue of Nov. 26, 2026.",
+        "It proposes a new order, Egovirales, related to poxviruses.",
+        "The viruses were found in humans, buffalo, goats, chickens, deer and pigs.",
+        "They appear to infect single-celled organisms, not human cells.",
+        "They are known from genomes, not cultured isolates."
+      ],
+      "why": "It adds a missing branch to the family tree of poxviruses, which include smallpox. It shows how much viral diversity is hidden in the microbiome. There is no evidence of risk to people.",
+      "next": "Watch for attempts to culture an egovirus and tests of what hosts they infect.",
+      "src": [
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11283-z"
+        ],
+        [
+          "Nature News",
+          "C",
+          "https://www.nature.com/articles/d41586-026-03766-w"
+        ]
+      ]
+    },
+    {
+      "id": "lisaplanets",
+      "section": "science",
+      "motif": "planet",
+      "when": "NASA studies",
+      "title": "NASA studies show how LISA could find planets around white dwarf pairs",
+      "summary": "Gravitational wave sidebands from double white dwarfs could reveal planets, with JWST able to confirm them.",
+      "story": [
+        "Two studies published Nov. 10 in The Astrophysical Journal describe a new way to find exoplanets using gravitational waves, according to Space.com and NASA. A planet orbiting a pair of white dwarfs would modulate the gravitational wave signal that NASA's planned LISA observatory detects, creating sidebands that reveal the planet.",
+        "One study was led by NASA astrophysicists. A companion paper by Casey McGrath of UMBC covers how to confirm candidates, finding that JWST could confirm a planet roughly five times the mass of Jupiter in such a system. Astronomers estimate the Milky Way holds about 10 million double white dwarf systems with orbital periods under an hour, which emit waves in LISA's range.",
+        "The idea dates to a 2008 proposal by Naoki Seto. An earlier study said LISA could detect planets as small as 50 Earth masses. The new work adds detail on detection and follow-up. LISA has not yet launched, so the findings are models."
+      ],
+      "facts": [
+        "Two papers were published Nov. 10 in The Astrophysical Journal.",
+        "Planets would imprint sidebands on gravitational wave signals.",
+        "About 10 million double white dwarfs in the Milky Way could be sources.",
+        "JWST could confirm a planet about five times Jupiter's mass.",
+        "LISA has not launched, so results are model-based."
+      ],
+      "why": "It opens a way to find planets around dead stars that light-based surveys miss. It also gives LISA a second science goal. The results depend on models until the mission flies.",
+      "next": "Watch LISA's development milestones and whether JWST time is requested for candidates once data exist.",
+      "src": [
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds"
+        ],
+        [
+          "NASA Science",
+          "C",
+          "https://science.nasa.gov/missions/lisa/gravitational-waves-can-reveal-new-worlds/"
+        ]
+      ]
+    },
+    {
+      "id": "aimodels",
+      "section": "ai",
+      "motif": "automaton",
+      "when": "Model race",
+      "title": "Microsoft, OpenAI and Anthropic compete on price and self-improvement",
+      "summary": "Microsoft claims cheaper models match rivals, OpenAI says its new Astra crosses a self-improvement threshold.",
+      "story": [
+        "Microsoft announced six models at Ignite in San Francisco on Nov. 17, covering coding, cybersecurity, image generation and voice. Axios reported Microsoft claims MAI Code 2 reaches 98% of GPT-6.1 Sol's performance at 40% of the price, and that MAI Cyber 2 Flash beats GPT-6 Astra on a security benchmark at under 2% of the cost per task. Axios noted that Microsoft's comparisons use selected benchmarks and some price advantages reflect promotional discounts.",
+        "The same day, OpenAI announced GPT-6.2 Astra and GPT-6.2 Sol with what it called its strongest safeguards to date, and priced Astra 20% below the prior version, CNBC reported. Axios reported OpenAI said Astra 6.2 is its first public model to reach the High threshold for AI self-improvement. I found that claim only in Axios. CNBC added that OpenAI pulled GPT-6.1 Astra in September for failing safety standards.",
+        "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 on Nov. 9, with Mythos limited to vetted organizations through its life sciences and cyber verification programs (CNBC, TechCrunch). Microsoft executive Judson Althoff said at the keynote that anything you can do in Claude or ChatGPT you can do better with Copilot for less (Bloomberg)."
+      ],
+      "flag": "OpenAI's High self-improvement threshold claim was found only in Axios.",
+      "facts": [
+        "Microsoft announced six models on Nov. 17.",
+        "Microsoft claims MAI Code 2 reaches 98% of GPT-6.1 Sol at 40% of the price.",
+        "OpenAI priced GPT-6.2 Astra 20% below the prior version.",
+        "Axios reports OpenAI called Astra 6.2 its first public model at the High self-improvement threshold.",
+        "Anthropic released Fable 5.2 and Mythos 5.2 on Nov. 9."
+      ],
+      "why": "Competition is shifting from raw capability to price and efficiency, which helps developers and squeezes margins. Self-improvement thresholds are the safety line labs say they watch most closely. Vendor benchmarks should be treated cautiously until independent tests appear.",
+      "next": "Watch independent evaluations of MAI Code 2 and Astra 6.2, and any safety review of the High threshold.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/17/microsoft-ai-models-openai-anthropic-ignite"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-11-18/microsoft-says-copilot-is-beating-anthropic-openai-on-price"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/19/anthropic-ipo-ai-research-rsi-forecast"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/09/anthropic-claude-fable-5-2-mythos-5-2.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/"
+        ]
+      ]
+    },
+    {
+      "id": "exportctl",
+      "section": "ai",
+      "motif": "shield",
+      "thread": "nvidia-huang-probe",
+      "when": "Chip export rule",
+      "title": "New rule targets remote access to AI chips by Chinese firms",
+      "summary": "A rule requires licenses for chips shipped to overseas data centers serving restricted countries, and sellers are scrambling.",
+      "story": [
+        "The Commerce Department's Bureau of Industry and Security issued an interim final rule in mid-November requiring licenses for advanced chip shipments to overseas data centers that supply large compute to companies in restricted countries such as China, TechCrunch and The Hill reported. The threshold is more than 12 million total processing performance. The rule takes effect in 90 days and adds license requirements for shipments to Malaysia, Singapore, Indonesia, Thailand and Brazil.",
+        "The move followed reports that Chinese lab Moonshot AI sought Nvidia Blackwell capacity in Europe (CNBC). CNBC also reported that Nvidia warned customers of legal risk tied to Chinese access, and that sellers are looking for new buyers as chips originally meant for Chinese renters become hard to place. Buyers have been told to rule out Chinese renters before purchasing GPUs. Nvidia's warning concerned the proposed Remote Access Security Act, which passed the House and awaits the Senate.",
+        "The rule comes as Congress probes Commerce's approvals of chip sales to China. A Commerce official said controls would tighten if reports of Blackwell chips reaching China are confirmed (The Hill)."
+      ],
+      "flag": "Outlets differ on the announcement day.",
+      "facts": [
+        "Licenses are required for chip shipments to overseas data centers serving restricted-country firms.",
+        "The threshold is above 12 million total processing performance.",
+        "The rule takes effect in 90 days.",
+        "Extra licensing applies to Malaysia, Singapore, Indonesia, Thailand and Brazil.",
+        "The Remote Access Security Act passed the House and awaits the Senate."
+      ],
+      "left": "Many Democrats argue controls must close the cloud loophole and that the administration's earlier approvals for Chinese buyers show the policy was too loose. They want public data on licenses and tougher enforcement on diversion. Some also stress that export rules should not depend on personal relationships with executives.",
+      "right": "Conservative supporters say the rule is needed to protect America's AI lead against China's military. Others in the administration's orbit warn that over-tight rules push customers to rivals and hurt U.S. firms, and Kevin Hassett said the U.S. can still win the race. The disagreement is mainly over how far to restrict sales, not whether to deter China.",
+      "next": "Watch the Senate on the Remote Access Security Act and Huang's Dec. 3 testimony.",
+      "src": [
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/technology/6222897-bis-limits-remote-computing-exports/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html"
+        ]
+      ]
+    }
+  ],
+  "briefs": [
+    "Anthropic launched Claude Ship, a suite of agents that review, fix and approve routine code changes; Code Review is generally available and PR Steward and Claude Approvals are in beta (TechCrunch).",
+    "Voyager 1 reached one light-day, about 25.9 billion km, from Earth on Nov. 18, and NASA's mission pages describe the probe as still collecting data (Space.com, NASA).",
+    "Israel's Gadi Eisenkot rebuffed Netanyahu's rotating-premiership offer on Nov. 28 as coalition talks with Likud stalled (CNN).",
+    "Amazon said consumers spent a record $13.1 billion on Black Friday, up 11%, according to Adobe figures cited in CNBC's market coverage (CNBC).",
+    "A Nature news report says a proposed obesity definition using waist circumference could predict health better than weight and height alone (Nature)."
+  ]
+}
