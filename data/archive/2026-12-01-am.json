@@ -1,0 +1,1282 @@
+{
+  "updatedAt": "2026-12-01T14:08:18Z",
+  "label": "Morning edition",
+  "summary": "Keanu, **Senate Democrats pick their leader today**, with Schumer favored over Van Hollen in a secret ballot (ABC News, The Hill, Fox News). Jensen Huang gives a **closed House interview today and testifies in public Thursday**, as Nvidia adds a compliance chief (CNBC, The Hill). Funding runs out Dec. 11, and negotiators want a stopgap that refills munitions without paying for the Iran war (The Hill, Fox News). Stocks rose Monday, with the Nasdaq up 1.45% to 24,479, yet **November was still a losing month** (CNBC, Fox Business). Tesla gained 3.43% on a WSJ report that a SpaceX merger is near, and Anthropic closed up about 16% at $106.45 (Bloomberg, CNBC). Economists expect about 86,000 jobs Friday, and a quarter-point Fed hike Dec. 9 is fully priced (Axios, CNBC). In California, **Newsom's death row answer is due Dec. 4**, and the regional transit tax passed with Alameda County money aimed at BART (CalMatters, KQED). Abroad, the U.S. destroyed an Iranian mine-laying drone and Estonia closed its Russia border for at least six months (Fox News, NBC News). Anthropic delayed its next model six weeks and backs federal limits, which critics call regulatory capture (TechCrunch, Fox News). In science, **Hera imaged a stadium-sized DART crater** on Dimorphos (Space.com, Science).",
+  "alerts": [
+    {
+      "text": "Senate Democrats vote today on Schumer versus Van Hollen; the result was not out when this edition was written.",
+      "level": "high",
+      "story": "schumer"
+    },
+    {
+      "text": "Jensen Huang's closed House interview is today and his public Senate hearing is Thursday at 10 a.m. ET.",
+      "level": "watch",
+      "story": "huang"
+    },
+    {
+      "text": "Newsom's response to the California Supreme Court on death row commutations is due Dec. 4.",
+      "level": "watch",
+      "story": "newsomdp"
+    },
+    {
+      "text": "Your watchlist: Alphabet jumped 7.35% and Tesla 3.43% Monday; the jobs report is Friday and the Fed decides Dec. 9.",
+      "level": "info",
+      "story": "stocknov"
+    }
+  ],
+  "highlights": [
+    {
+      "story": "schumer",
+      "text": "Senate Democrats choose between Schumer and Van Hollen today by secret ballot."
+    },
+    {
+      "story": "huang",
+      "text": "Huang faces a closed House interview today and a public Senate hearing Thursday."
+    },
+    {
+      "story": "newsomdp",
+      "text": "Newsom must answer the California Supreme Court on death row commutations by Dec. 4."
+    },
+    {
+      "story": "ainpace",
+      "text": "Anthropic delays its next model six weeks as Amodei backs federal AI limits."
+    },
+    {
+      "story": "hera",
+      "text": "Hera images a stadium-sized crater on Dimorphos, left by NASA's DART impact."
+    }
+  ],
+  "stat": {
+    "label": "Nasdaq in November",
+    "value": "-3.8%",
+    "note": "A second straight monthly loss, even after Monday's +1.45% (CNBC)."
+  },
+  "markets": {
+    "asOf": "Mon Nov 30, 8:40 PM ET",
+    "wrap": "Stocks rose Monday, with the **Nasdaq up 1.45% and the S&P 500 up 0.65%**, but all three indexes ended November lower (CNBC, Fox Business). Alphabet jumped 7.35% as AI stocks rebounded, and Tesla gained 3.43% on the WSJ merger report (Bloomberg, CNBC). Anthropic closed up about 16%, and cybersecurity names rallied (CNBC). Futures were slightly higher Tuesday as Brent topped $92 on Middle East attacks, and the focus shifts to Huang's testimony, Friday's jobs report and the Fed on Dec. 9 (Bloomberg, CNBC).",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": "7,344.73",
+        "raw": 7344.73,
+        "change": "+0.65%",
+        "dir": "up",
+        "time": 1796074890,
+        "spark": [
+          7541.4,
+          7568.92,
+          7688.62,
+          7353.73,
+          7376.86,
+          7549.94,
+          7520.93,
+          7619.38,
+          7592.4,
+          7561.67,
+          7416.59,
+          7340.53,
+          7323.63,
+          7175.83,
+          6910.39,
+          7237.17,
+          7201.09,
+          7182.78,
+          7297.49,
+          7344.73
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "price": "50,823.73",
+        "raw": 50823.73,
+        "change": "+0.10%",
+        "dir": "up",
+        "time": 1796074987,
+        "spark": [
+          51983.98,
+          51786.72,
+          53356.12,
+          51523.06,
+          51285.73,
+          52389.75,
+          52231.89,
+          52486.49,
+          52297.09,
+          52347.55,
+          51608.17,
+          50759.42,
+          50198.17,
+          49097.06,
+          48147.33,
+          49595.31,
+          50018.7,
+          50182.95,
+          50774.94,
+          50823.73
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "price": "24,479.21",
+        "raw": 24479.207,
+        "change": "+1.45%",
+        "dir": "up",
+        "time": 1796076959,
+        "spark": [
+          25164.31,
+          25372.01,
+          25736.51,
+          24315.0,
+          24579.43,
+          25253.14,
+          25065.87,
+          25466.19,
+          25366.09,
+          25136.27,
+          24509.76,
+          24328.38,
+          24429.88,
+          23879.2,
+          22617.73,
+          24089.56,
+          23733.54,
+          23585.8,
+          24129.5,
+          24479.21
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "name": "10-yr Treasury",
+        "price": "4.92%",
+        "raw": 4.923,
+        "change": "-0.26%",
+        "dir": "down",
+        "time": 1796068793,
+        "spark": [
+          4.93,
+          4.89,
+          4.95,
+          4.89,
+          4.84,
+          4.86,
+          4.86,
+          4.98,
+          5.0,
+          5.1,
+          5.15,
+          5.12,
+          5.1,
+          5.07,
+          5.05,
+          4.91,
+          4.92,
+          4.9,
+          4.85,
+          4.94,
+          4.92
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "price": "$82.50",
+        "raw": 82.5,
+        "change": "+0.12%",
+        "dir": "up",
+        "time": 1796089247,
+        "spark": [
+          104.12,
+          96.46,
+          96.09,
+          88.12,
+          90.52,
+          90.83,
+          86.85,
+          86.04,
+          86.53,
+          88.74,
+          88.56,
+          85.72,
+          86.01,
+          83.26,
+          83.21,
+          83.98,
+          80.17,
+          82.05,
+          83.68,
+          83.08,
+          82.5
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "Bitcoin",
+        "price": "$59,250",
+        "raw": 59250.01,
+        "change": "-0.49%",
+        "dir": "down",
+        "time": 1796089877,
+        "spark": [
+          78248.45,
+          76677.3,
+          77345.05,
+          80405.29,
+          75942.12,
+          75746.93,
+          75747.58,
+          74584.65,
+          75223.15,
+          73720.12,
+          73964.47,
+          71342.97,
+          68249.27,
+          64128.05,
+          65305.06,
+          64855.84,
+          64893.95,
+          62987.27,
+          61901.82,
+          58798.98,
+          60094.09,
+          61161.91,
+          61210.98,
+          59747.77,
+          60378.2,
+          60494.71,
+          59866.37,
+          59321.42,
+          59959.48,
+          59237.58
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": "$152.55",
+        "raw": 152.55,
+        "change": "+1.37%",
+        "dir": "up",
+        "time": 1796072401,
+        "spark": [
+          202.06,
+          206.69,
+          200.13,
+          181.6,
+          186.64,
+          178.67,
+          168.89,
+          173.73,
+          166.19,
+          162.85,
+          156.14,
+          155.46,
+          150.96,
+          145.98,
+          125.53,
+          165.05,
+          155.38,
+          149.3,
+          150.49,
+          152.55
+        ]
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": "$354.00",
+        "raw": 354.0,
+        "change": "-1.27%",
+        "dir": "down",
+        "time": 1796072401,
+        "spark": [
+          338.32,
+          331.9,
+          349.51,
+          344.17,
+          342.37,
+          350.69,
+          348.51,
+          355.63,
+          354.88,
+          356.27,
+          352.78,
+          351.91,
+          352.45,
+          349.21,
+          342.56,
+          349.08,
+          354.07,
+          355.58,
+          358.54,
+          354.0
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": "$487.20",
+        "raw": 487.2,
+        "change": "-1.15%",
+        "dir": "down",
+        "time": 1796072401,
+        "spark": [
+          507.12,
+          520.99,
+          555.8,
+          535.93,
+          530.61,
+          545.18,
+          533.16,
+          521.13,
+          523.0,
+          523.88,
+          517.99,
+          506.24,
+          508.29,
+          498.3,
+          484.52,
+          492.5,
+          496.13,
+          489.93,
+          492.85,
+          487.2
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": "$295.16",
+        "raw": 295.16,
+        "change": "+7.35%",
+        "dir": "up",
+        "time": 1796072401,
+        "spark": [
+          278.99,
+          280.03,
+          288.93,
+          282.57,
+          284.78,
+          288.15,
+          287.38,
+          293.45,
+          298.7,
+          295.77,
+          283.72,
+          280.2,
+          282.44,
+          272.66,
+          265.29,
+          282.1,
+          279.05,
+          273.1,
+          274.96,
+          295.16
+        ],
+        "note": "AI rebound; market sites cited a Musk remark that Google wants more SpaceX compute (unconfirmed)."
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": "$413.73",
+        "raw": 413.73,
+        "change": "+3.43%",
+        "dir": "up",
+        "time": 1796072401,
+        "spark": [
+          403.82,
+          398.5,
+          385.19,
+          343.69,
+          358.22,
+          378.05,
+          379.78,
+          390.84,
+          397.45,
+          390.22,
+          379.74,
+          380.11,
+          383.72,
+          374.41,
+          345.82,
+          385.46,
+          384.68,
+          380.14,
+          400.0,
+          413.73
+        ],
+        "note": "WSJ reported a SpaceX merger is near; CLSA upgraded to outperform (Bloomberg, CNBC)."
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": "$258.74",
+        "raw": 258.74,
+        "change": "+1.82%",
+        "dir": "up",
+        "time": 1796072400,
+        "spark": [
+          245.63,
+          250.69,
+          266.03,
+          260.21,
+          259.3,
+          266.93,
+          270.87,
+          266.17,
+          267.44,
+          266.66,
+          257.75,
+          257.89,
+          267.74,
+          257.37,
+          246.82,
+          255.39,
+          252.29,
+          244.43,
+          254.12,
+          258.74
+        ]
+      }
+    ]
+  },
+  "earnings": [],
+  "weather": {
+    "place": "Fremont, CA",
+    "tz": "America/Los_Angeles",
+    "current": {
+      "temp": 56.0,
+      "feels": 54.8,
+      "hum": 87,
+      "wind": 4.4,
+      "cond": "cloudy"
+    },
+    "days": [
+      {
+        "date": "2026-11-29",
+        "hi": 66,
+        "lo": 51,
+        "cond": "rain",
+        "pop": 61
+      },
+      {
+        "date": "2026-11-30",
+        "hi": 60,
+        "lo": 53,
+        "cond": "drizzle",
+        "pop": 17
+      },
+      {
+        "date": "2026-12-01",
+        "hi": 59,
+        "lo": 49,
+        "cond": "drizzle",
+        "pop": 26
+      },
+      {
+        "date": "2026-12-02",
+        "hi": 65,
+        "lo": 51,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-03",
+        "hi": 60,
+        "lo": 53,
+        "cond": "rain",
+        "pop": 65
+      },
+      {
+        "date": "2026-12-04",
+        "hi": 57,
+        "lo": 48,
+        "cond": "drizzle",
+        "pop": 65
+      },
+      {
+        "date": "2026-12-05",
+        "hi": 59,
+        "lo": 46,
+        "cond": "cloudy",
+        "pop": 30
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "schumer",
+      "section": "politics",
+      "motif": "capitol",
+      "thread": "senate-dem-leadership",
+      "when": "Leader vote today",
+      "title": "Senate Democrats vote today on whether Schumer or Van Hollen leads them",
+      "summary": "Senators pick their leader by secret ballot Tuesday. Schumer is favored, and Van Hollen's vote total will show how restless the caucus is.",
+      "story": [
+        "Senate Democrats hold a closed-door, secret-ballot election Tuesday, Dec. 1, to choose their next leader. Sen. Chuck Schumer of New York faces Sen. Chris Van Hollen of Maryland in the first contested Senate Democratic leadership race since 1994 (Fox News). A candidate needs 28 votes to win, and some coverage says 29 depending on the outcome of Alaska's Senate race (ABC News). Public vote counts in news coverage put Schumer well ahead, with more than 15 senators committed to him against about six for Van Hollen (The Hill, ABC News). The result was not available when this edition was written.",
+        "Van Hollen announced his challenge in mid-November. He says the midterm results show voters want a break from the status quo, and he wants to end the filibuster (Fox News, CNN). Sen. Elissa Slotkin said she would back him (Fox News). Progressive groups including MoveOn and Indivisible have also pushed for new leadership (NPR, ABC News).",
+        "Schumer says the election results validate his strategy. In the words Fox News quoted, he said he has \"the votes to continue serving as Democratic Leader.\" Supporters such as Sen. Angus King argue it makes little sense to fire a manager who just won, asking \"Why would you fire the manager when you just won the World Series?\" (ABC News). The ballot is secret, so a public count may not match the final tally.",
+        "Analysts quoted in coverage treat the margin as a signal. If Van Hollen reaches double digits, it would be read as a rebuke of Schumer, who is 76 (The Hill, ABC News). The vote also lands in the middle of the Dec. 11 funding fight, where Van Hollen and Schumer differ on how hard to push on Iran war funding (The Hill)."
+      ],
+      "flag": "The outcome of today's vote was not yet reported when this edition was written.",
+      "facts": [
+        "The election is Tuesday, Dec. 1, by secret ballot, and only senators serving in the next Congress vote.",
+        "Van Hollen needs 28 votes, or 29 depending on Alaska's race, to win.",
+        "It is the first contested Senate Democratic leadership race since 1994 (Fox News).",
+        "Sen. Elissa Slotkin has said she backs Van Hollen (Fox News).",
+        "Van Hollen wants to end the filibuster; Schumer says he has the votes (Fox News)."
+      ],
+      "left": "Van Hollen's backers say voters just handed Democrats power and expect a fighter, not a manager of decline. They argue Schumer has been too cautious against Trump and too close to donor interests, and that a leadership change is the cheapest way to show the base it was heard. Even a losing vote in the double digits, they say, forces the caucus to confront that frustration before the next big fight.",
+      "right": "Conservative writers see a party fighting over how far left to go while it prepares to hold power. They argue Van Hollen's call to end the filibuster would remove the Senate's main brake on a unified government, and that Schumer's own record shows the caucus rewards tactical caution only when it wins. In their view the contest shows an activist wing ready to drive policy once Democrats control the Senate.",
+      "next": "Result expected Tuesday. Watch how many votes Van Hollen gets and how the winner handles the Dec. 11 funding deadline.",
+      "src": [
+        [
+          "ABC News",
+          "LL",
+          "https://abcnews.com/Politics/wireStory/schumer-van-hollen-facing-off-vote-become-senate-138554967"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6249819-schumer-set-defeat-van-hollen/"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/11/13/nx-s1-6040044/dem-senate-leader-fight"
+        ],
+        [
+          "CNN",
+          "LL",
+          "https://www.cnn.com/2026/11/13/politics/schumer-van-hollen-democrats-leadership"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/van-hollen-challenges-schumer-senate-leadership-after-democratic-election-sweep"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://washingtonexaminer.com/news/house/4817152/van-hollen-claims-supporters-senate-majority-leader"
+        ]
+      ]
+    },
+    {
+      "id": "shutdown",
+      "section": "politics",
+      "motif": "scales",
+      "thread": "funding-deadline",
+      "when": "Dec. 11 deadline",
+      "title": "Senators look for a stopgap that refills munitions without funding the Iran war",
+      "summary": "Government funding runs out Dec. 11, and Democrats are split on whether to demand limits on Iran war spending.",
+      "story": [
+        "Federal funding expires Dec. 11, and the fight over Iran war money will decide whether Congress passes a deal or risks a holiday shutdown (The Hill, NPR). Senate negotiators are working on a compromise that would give the administration money to replenish weapons and munitions stockpiles while stopping short of paying for the conflict itself (The Hill). Majority Leader John Thune said he is \"pretty involved\" in the talks, and \"No deals yet\" (The Hill). Democratic votes are needed to reach the 60-vote threshold in the Republican-run Senate.",
+        "Democrats are divided. Sens. Van Hollen, Sanders, Bennet and Duckworth have said they oppose any short-term patch without language restricting use of funds to continue the war with Iran (The Hill). Other Democrats, including Schumer, reportedly want to end the war but are wary of a shutdown, and House Democrats have recoiled at forcing a December shutdown over it (The Hill, Axios).",
+        "Republicans call the Democratic leverage play a cudgel. Fox News reported that Senate Republicans have bet that Democrats will cut a deal rather than shut the government down, and Thune has called the anti-war rider \"short-sighted\" (Fox News, The Hill). The Washington Examiner reported that Democrats' proposal would bar new or previous funding from being used for military action against Iran unless needed to defend troops or assets.",
+        "Strategists in both parties told The Hill that the odds of a shutdown rise each day as the deadline nears, though senators say they want to avoid one."
+      ],
+      "facts": [
+        "Funding runs out Dec. 11.",
+        "Negotiators are sketching a deal that funds munitions replenishment without funding the war itself (The Hill).",
+        "Thune said \"No deals yet\" (The Hill).",
+        "Four Democratic senators have said they oppose a stopgap without Iran war limits (The Hill).",
+        "Passing a stopgap needs 60 Senate votes, so Democratic support is required."
+      ],
+      "left": "Democrats pressing for limits say Congress never voted for an open-ended war, and the funding deadline is the one moment the legislative branch has leverage. They argue that handing over munitions money with no guardrails ratifies a conflict that has raised oil prices and cost lives. Taking a stand now, in their view, is what voters who just elected them expect.",
+      "right": "Republicans argue that cutting war funds mid-conflict endangers troops and emboldens Iran, and that using a shutdown as leverage is irresponsible. They say replenishing depleted interceptors and missiles is basic readiness that Democrats once supported, and that the president, not a funding bill, sets war policy. A shutdown, they note, would hurt federal workers and the military most.",
+      "next": "Watch the Senate leadership vote Tuesday, then any text of a stopgap before the Dec. 11 deadline.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6238725-senate-negotiators-avoid-shutdown/"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/11/20/nx-s1-6043190/fight-over-funding-for-iran-war-could-put-the-government-at-risk-of-a-shutdown"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/senate/4818317/democrats-test-shutdown-leverage-bid-curb-trump-iran-war/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble"
+        ]
+      ]
+    },
+    {
+      "id": "huang",
+      "section": "politics",
+      "motif": "gavel",
+      "thread": "nvidia-huang-probe",
+      "when": "Huang on the Hill",
+      "title": "Jensen Huang faces a closed House interview today and a public Senate hearing Thursday",
+      "summary": "Lawmakers in both parties want answers on Nvidia's export controls after the board brought Huang back as CEO.",
+      "story": [
+        "Nvidia CEO Jensen Huang sits for a closed-door, transcribed interview with House committees on Tuesday, Dec. 1, and testifies publicly before the Senate Banking Committee on Thursday, Dec. 3 at 10 a.m. ET (CNBC, The Hill). He is the sole witness at the Senate hearing, titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" (CNBC). Reports differ on how many House panels take part: CNBC reported the House Intelligence Committee was excluded, leaving two rather than three. Nvidia also created a chief compliance officer role reporting to Huang (CNBC).",
+        "Huang resigned earlier in November after admitting to an extramarital affair, then was reinstated by the board on Nov. 23, sending the stock up more than 30% that day (CNBC). Trump helped broker the return, which drew backlash from lawmakers in both parties (Axios, The Hill, Fox News).",
+        "Republican critics include Sens. Tom Cotton, Kevin Cramer, John Curtis and Pete Ricketts, and Rep. Don Bacon, who said Huang was compromised (Washington Examiner, Fox News). Democratic Leader Hakeem Jeffries called the board's decision \"indefensible, irresponsible and incomprehensible\" and wants tougher export controls in the NDAA (Washington Examiner). Sen. Elizabeth Warren says the company and board still owe Congress answers.",
+        "Lawmakers also want to know about diversion of Nvidia chips to China. Rep. Brian Mast said Commerce approved sales of more than 879,000 AI chips to Chinese companies (CNBC). Nvidia says it is tightening compliance and wants to work with Congress to combat smuggling."
+      ],
+      "facts": [
+        "The closed House interview is Tuesday, Dec. 1; the public Senate Banking hearing is Thursday, Dec. 3 at 10 a.m. ET.",
+        "Huang was reinstated Nov. 23 and Nvidia stock rose more than 30% that day (CNBC).",
+        "Nvidia is creating a chief compliance officer role that reports to Huang (CNBC).",
+        "Cotton, Cramer, Curtis and Ricketts are among Republicans criticizing the reinstatement.",
+        "Jeffries wants tougher export controls added to the NDAA."
+      ],
+      "left": "Democrats say the episode shows the administration trading national security for a friendly CEO. They want binding export-control law, not promises, and see the hearing as a chance to establish what the White House told Nvidia's board. Warren and others argue that a company with Huang's access to Beijing and Washington should face hard questions under oath.",
+      "right": "Republican China hawks say the concern is not partisan: a compromised executive running the world's key AI chip company is a security risk, and Trump's role in the return deserves scrutiny from his own party. Cotton has argued export controls will pass one way or another. Others in the party argue Nvidia must stay competitive, so the response should focus on closing smuggling routes.",
+      "next": "The closed interview is today; the public Senate hearing is Thursday, Dec. 3 at 10 a.m. ET. Expect NDAA export-control amendments to follow.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/23/jensen-huang-nvidia-congress-dc-reaction"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/senate/4813759/tom-cotton-jensen-huang-reinstatement-investigation/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/trump-officials-odds-tech-titan-comeback-national-security-concerns-linger"
+        ]
+      ]
+    },
+    {
+      "id": "newsomdp",
+      "section": "local",
+      "motif": "gavel",
+      "thread": "ca-death-row",
+      "when": "Dec. 4 response",
+      "title": "Newsom's answer on death row commutations is due to the California Supreme Court Dec. 4",
+      "summary": "The state's high court must approve most of the 548 commutations, and district attorneys are suing to stop them.",
+      "story": [
+        "Gov. Gavin Newsom announced in early November that he would commute all 548 California death sentences to life without parole (CalMatters, SF Chronicle, KQED). His office says about 382 of them, roughly 70%, involve prisoners with multiple felony convictions, which under the state constitution requires California Supreme Court approval. The court set briefs due Nov. 24 and Newsom's response due Dec. 4 (CalMatters). Attorney General Rob Bonta told the court Newsom will not formally commute any sentence until the justices act (CalMatters).",
+        "District attorneys from 29 counties asked the court to halt the commutations, and the Criminal Justice Legal Foundation sued separately, arguing Newsom failed to give district attorneys required notice (CalMatters). Newsom's office argues the notice rule does not apply when a governor acts on his own initiative (CalMatters).",
+        "Victims' families reacted with anger (KQED), and Fox News noted the move collides with voters' repeated rejection of abolishing the death penalty. Anti-death-penalty groups praised it. The court has not said how or when it will review the multi-felony cases, and Newsom leaves office in January."
+      ],
+      "facts": [
+        "Newsom announced he would commute all 548 death sentences to life without parole.",
+        "About 382 cases need California Supreme Court approval, per Newsom's office.",
+        "Newsom's response to the court is due Dec. 4; briefs were due Nov. 24 (CalMatters).",
+        "District attorneys from 29 counties are asking the court to halt the commutations.",
+        "Bonta told the court no sentence is formally commuted until the justices act."
+      ],
+      "left": "Supporters say California keeps 548 people in limbo at great cost, so ending death sentences is both humane and practical. They note the death penalty has been applied unevenly by race and county and that wrongful convictions are a real risk. The governor, they argue, is using clemency power exactly as the constitution intends.",
+      "right": "Critics say Newsom is overriding voters who rejected abolition at the ballot repeatedly and breaking his 2019 promise to victims' families that his moratorium would not change any sentence. They argue the courts, not the governor in his final weeks, should decide such a blanket change, and that skipping district attorney notice undermines victims' rights.",
+      "next": "Newsom's filing is due Dec. 4. Watch whether the court sets a review schedule before he leaves office in January.",
+      "src": [
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/justice/2026/11/death-penalty-commutations-lawsuit/"
+        ],
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/justice/2026/11/gavin-newsom-death-penalty-commutation/"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/newsom-death-penalty-california-22512509.php"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12108596/newsom-moves-to-empty-californias-death-row-by-commuting-548-sentences"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/newsoms-bid-empty-californias-death-row-collides-voters-repeated-rejection-abolition"
+        ]
+      ]
+    },
+    {
+      "id": "transit",
+      "section": "local",
+      "motif": "bridge",
+      "thread": "bay-transit-measure",
+      "when": "Transit tax passed",
+      "title": "Bay Area voters passed the regional transit tax. Alameda County money is aimed at BART",
+      "summary": "The half-cent sales tax is meant to prevent deep BART cuts, with money flowing to agencies next year.",
+      "story": [
+        "Bay Area voters approved the regional transit measure, Measure RTM, on Nov. 3. It enacts a half-cent sales tax in Alameda, Contra Costa, San Mateo and Santa Clara counties and a one-cent tax in San Francisco, expected to raise about $1 billion a year (KQED, SF Chronicle). Election-night tallies had it near 62% yes. I did not find a report of final certified results.",
+        "Nearly 65% of the Alameda County sales tax money would go to BART operations (SF Chronicle). Before the vote, BART had warned of cuts including closing up to 15 stations and ending service at 9 p.m. (KQED). KQED said the money will begin flowing to agencies next year, and its headline said the \"death spiral\" had been averted.",
+        "The measure is meant to prevent cuts, not restore service that was already reduced. San Francisco's Muni parcel tax, Prop H, also passed, with about 74% yes (KQED).",
+        "Closer to home, the SF Chronicle reported last month that the BART board picked developers for 643 homes, 176 of them affordable, on parking lots at Fremont Station."
+      ],
+      "flag": "Final certified results and the exact start date of tax collection were not found.",
+      "blindspot": "Covered by left-leaning local outlets; no right-leaning coverage found.",
+      "facts": [
+        "Measure RTM passed on Nov. 3 with roughly 62% yes in election-night counts.",
+        "The tax is 0.5% in four counties and 1% in San Francisco.",
+        "It is expected to raise about $1 billion a year (KQED).",
+        "Nearly 65% of Alameda County's share goes to BART operations (SF Chronicle).",
+        "Without it, BART had proposed closing up to 15 stations and ending service at 9 p.m."
+      ],
+      "left": "Supporters say transit is basic infrastructure and the Bay Area cannot meet climate or housing goals without BART, AC Transit and Muni running frequently. They argue a regional sales tax spreads the cost fairly and that voters of both parties backed it.",
+      "right": "Skeptics argue transit agencies should have cut costs and fixed their post-pandemic ridership problem before asking for $1 billion a year, and that sales taxes fall hardest on lower-income shoppers. They want audits and performance targets tied to the money.",
+      "next": "Watch for county certification and the first BART budget decisions that count the new revenue.",
+      "src": [
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12107133/death-spiral-averted-bay-area-transit-taxes-rtm-and-prop-h-declare-victory"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12109048/rtm-measure-proposition-h-sales-tax-parcel-taxes-san-francisco-bay-area-election-results"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/election/article/live-results-bay-area-regional-transit-measure-22487820.php"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/bayarea/article/fremont-downtown-development-bart-22499482.php"
+        ]
+      ]
+    },
+    {
+      "id": "hormuz",
+      "section": "world",
+      "motif": "ship",
+      "thread": "iran-war",
+      "when": "Hormuz and Gulf",
+      "title": "US destroys an Iranian mine-laying drone as Houthis fire at Riyadh and oil climbs",
+      "summary": "CENTCOM says it stopped a sea drone before it laid mines, while shipping attacks and Houthi fire keep Brent above $90.",
+      "story": [
+        "U.S. Central Command said its forces destroyed an Iranian unmanned sea drone launched by the Islamic Revolutionary Guard Corps that was trying to lay mines in the Strait of Hormuz. A U.S. aircraft fired a precision munition before any mines went in, and CENTCOM said the primary transit routes remain clear of mines (Fox News). The Hill reported Iran is preparing to try to break the U.S. blockade of the strait.",
+        "Separately, the Iran-backed Houthis fired cruise missiles toward Riyadh, the Saudi-led coalition said, and at least three vessels were hit in the Strait of Hormuz over the weekend (CNBC). Brent crude rose about 1% to roughly $91 on Tuesday, with some reports putting it above $92. An Eurasia Group analyst expects Brent to stay near the top of an $80 to $100 range (CNBC).",
+        "In mid-November Iran said it was prepared for a short-term pause on attacks on ships but set seven demands before direct talks on its nuclear program. NPR described Trump's approach as keeping things as they are. On Nov. 12, Trump said he would \"not hesitate\" to strike again if Iran threatens allies or ships (Fox News).",
+        "The episode feeds the Dec. 11 funding fight in Congress over how much to pay for the war."
+      ],
+      "facts": [
+        "CENTCOM destroyed an IRGC sea drone before it laid mines (Fox News).",
+        "At least three vessels were hit in the Strait of Hormuz over the weekend (CNBC).",
+        "The Houthis fired cruise missiles toward Riyadh, per the Saudi-led coalition (CNBC).",
+        "Brent was around $91 to $92 on Tuesday.",
+        "A Eurasia Group analyst sees Brent staying in an $80 to $100 range."
+      ],
+      "left": "Critics of the war say each incident shows there is no exit plan, and that Trump's open-ended blockade invites exactly these clashes and higher gasoline prices. They want Congress to set limits and push harder for talks with Iran.",
+      "right": "Supporters argue the incident shows why deterrence matters: Iran keeps testing shipping lanes, and quick, proportionate strikes keep the strait open for global trade. They say withdrawing or tying the military's hands would reward the IRGC's mine-laying.",
+      "next": "Watch oil prices and whether Iran answers with new attacks; the Dec. 11 funding deadline is the next U.S. political test.",
+      "src": [
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/newsletters/defense-national-security/6249957-iran-seeks-to-break-us-blockade"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/11/13/g-s1-153578/whats-trumps-strategy-now-with-iran-to-keep-things-as-they-are"
+        ]
+      ]
+    },
+    {
+      "id": "estonia",
+      "section": "world",
+      "motif": "shield",
+      "when": "Baltic border",
+      "title": "Estonia closes its Russia border crossings for at least six months",
+      "summary": "The government blames Russian military intelligence for a foiled arson plot at a drone maker and sealed its crossings Monday night.",
+      "story": [
+        "Estonia closed its border crossings with Russia as of Monday evening, Nov. 30, for at least six months, Fox News reported. AP reported that the gates closed automatically at 7 p.m. local time. Reports said five crossings were affected, including Narva and Koidula (NBC News). Rail freight is not covered by the closure but stays under strict customs checks, and Estonia gave no date for reopening.",
+        "The decision followed an alleged arson attempt on the Estonian drone maker Threod Systems. Estonia's security service arrested eight people from Latvia and officials said there was \"clear evidence\" they were paid by Russia's GRU military intelligence (Washington Examiner). Moscow denies involvement.",
+        "The Kremlin called the closure a \"new Iron Curtain\" and its foreign ministry denounced \"Russophobia\" (NBC News, Washington Examiner). Estonia's prime minister told Reuters the government could extend the restrictions or suspend rail freight if security does not improve. Lithuania is reportedly weighing similar steps (Washington Examiner).",
+        "The move comes as NATO's eastern members adopt harder responses to Russian sabotage."
+      ],
+      "facts": [
+        "The closure began Monday evening, Nov. 30 and lasts at least six months (Fox News, AP).",
+        "Five crossings are affected, including Narva and Koidula (NBC News).",
+        "Rail freight is not affected by the road closure (AP).",
+        "Estonia blames Russia's GRU for a foiled arson plot at Threod Systems.",
+        "Russia denies involvement and calls the closure a new Iron Curtain."
+      ],
+      "left": "Many on the left in Europe back the closure as a measured answer to hybrid attacks, while warning that cutting contact can harden hostility and hurt ordinary border families. They want a steady, allied response rather than escalation.",
+      "right": "Conservative commentators see Tallinn doing what Washington has been slow to do: treating sabotage as an act of aggression with real costs. They argue that Putin responds to strength and that other NATO members should follow.",
+      "next": "Watch whether Lithuania follows and whether Estonia extends the closure to rail freight.",
+      "src": [
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926"
+        ],
+        [
+          "AP via The Hill",
+          "C",
+          "https://thehill.com/homenews/ap/ap-international/ap-estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots/"
+        ],
+        [
+          "CNN",
+          "LL",
+          "https://www.cnn.com/2026/11/15/europe/estonia-close-russian-border-attack-intl"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/world/4805054/estonia-closes-russia-border-burned-drone-company-russophobia/"
+        ]
+      ]
+    },
+    {
+      "id": "fed",
+      "section": "economy",
+      "motif": "coins",
+      "thread": "fed-hikes",
+      "when": "Jobs and Fed week",
+      "title": "Jobs report Friday and a likely Fed hike Dec. 9 set up a pivotal week",
+      "summary": "Economists expect roughly 80,000 to 90,000 jobs added in November, and markets fully price at least a quarter-point hike.",
+      "story": [
+        "The November jobs report arrives Friday, Dec. 4. Economists expect about 86,000 added jobs in the Dow Jones poll, with Axios at roughly 80,000 and Bloomberg and FactSet closer to 90,000 (Axios, CNBC, Bloomberg). Most forecasts have unemployment holding at 4.1%. Treasury yields edged higher ahead of the data (CNBC).",
+        "The Fed meets Dec. 8-9, and CME FedWatch shows markets fully pricing in at least a quarter-point hike (CNBC). October CPI came in hot, with headline up 0.4% and core up 0.3%, both above consensus (CNBC). Fed Governor Christopher Waller said a half-point increase is probably necessary, while Dallas Fed President Lorie Logan said the Fed needs at least two more quarter-point hikes (CNBC).",
+        "Chair Kevin Warsh has opposed forward guidance, which points toward the smaller move, and New York Fed President John Williams sees no immediate need for a larger step (CNBC). Fox Business reported the Fed raised rates in September for the first time since 2023, to 3.75%-4%, and held in October with two dissenters favoring a hike.",
+        "A strong jobs number would reinforce the hike and raise odds of more in 2027, while a weak one would complicate the case for a supersized move."
+      ],
+      "facts": [
+        "The jobs report is due Friday, Dec. 4, with forecasts of about 80,000 to 105,000 jobs.",
+        "The Fed meets Dec. 8-9, and a hike of at least 25 basis points is fully priced (CNBC).",
+        "October CPI rose 0.4% overall and 0.3% at the core (CNBC).",
+        "Waller says a half-point hike is probably needed.",
+        "The 10-year Treasury yield was 4.92% in the latest data."
+      ],
+      "left": "Progressive economists argue that hiking into a slowing job market risks pushing the labor market over for the sake of inflation that is partly driven by war-related oil prices. They want the Fed to wait for more evidence.",
+      "right": "Conservatives and many market analysts argue that persistent inflation demands action, and that a Fed seen as hesitant would let expectations drift. They back Logan's case for more hikes and say the central bank should stick to its inflation mandate.",
+      "next": "Jobs report Friday, Dec. 4; Fed decision Wednesday, Dec. 9.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/30/november-jobs-economic-data-preview"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-october-28-2026"
+        ]
+      ]
+    },
+    {
+      "id": "stocknov",
+      "section": "stocks",
+      "motif": "chart",
+      "thread": "ai-trade-selloff",
+      "when": "Monday close",
+      "title": "Stocks rally Monday, but November still ends as a losing month",
+      "summary": "The Nasdaq rose 1.45% and Alphabet jumped 7.35%, yet all three indexes finished November lower.",
+      "story": [
+        "U.S. stocks rose Monday, Nov. 30. The Nasdaq gained 1.45% to 24,479.21, the S&P 500 added 0.65% to 7,344.73 and the Dow rose 0.10% to 50,823.73 (CNBC, Fox Business). Even so, the Nasdaq fell 3.8% in November, the S&P 500 3.1% and the Dow 1.8%, giving the S&P a third straight monthly loss and the Nasdaq a second (CNBC). Futures were modestly higher Tuesday as Brent topped $92 (Bloomberg).",
+        "The S&P 500 touched 6,910.39 on Nov. 20, more than 10% below its high, before bouncing. The Nov. 23 rally followed Nvidia's reinstatement of Jensen Huang as CEO (CNBC). Raymond James strategist Tavis McCourt said all three indexes are within 1% of their 200-day moving averages, a test of whether the rebound holds (CNBC).",
+        "Alphabet rose 7.35% to $295.16 on heavy volume. Market commentary sites linked it to the AI rebound and a weekend remark by Elon Musk that Google wants more SpaceX computing capacity, which the companies have not detailed. Cybersecurity stocks rallied, with CrowdStrike up 8.3% and Palo Alto up 10% (CNBC). Anthropic closed up about 16% at $106.45 after Amodei's essay on pacing AI (CNBC, Bloomberg).",
+        "Nvidia was up about 4% in premarket trading Tuesday on a batch of product news (CNBC)."
+      ],
+      "flag": "The reason for Alphabet's jump was reported by secondary market sites, not confirmed by Alphabet or SpaceX.",
+      "why": "A one-day rally cannot erase a month in which the Nasdaq fell 3.8%. With the jobs report Friday and a probable Fed hike Dec. 9, investors are watching whether AI leaders can hold gains as rates and oil rise.",
+      "facts": [
+        "Nasdaq +1.45% to 24,479.21; S&P 500 +0.65% to 7,344.73; Dow +0.10% to 50,823.73.",
+        "November: Nasdaq -3.8%, S&P 500 -3.1%, Dow -1.8% (CNBC).",
+        "The S&P 500 hit 6,910.39 on Nov. 20, more than 10% off its high.",
+        "Alphabet closed at $295.16, up 7.35%.",
+        "Anthropic closed at $106.45, up about 16%."
+      ],
+      "next": "Jobs report Friday, Dec. 4, and the Fed decision Dec. 9.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/01/investors-await-huangs-hearing-with-stock-futures-cautiously-higher.html"
+        ]
+      ]
+    },
+    {
+      "id": "teslaspacex",
+      "section": "stocks",
+      "motif": "rocket",
+      "thread": "spacex-tesla-merger",
+      "when": "Merger talk",
+      "title": "Tesla gains on a WSJ report that a SpaceX merger is getting close",
+      "summary": "The Journal says an all-stock deal could close around year-end or early 2027, but no deal has been announced.",
+      "story": [
+        "Tesla rose 3.43% to $413.73 Monday after the Wall Street Journal reported Sunday that Tesla and SpaceX are nearing an all-stock merger that could close around the end of 2026 or in early 2027 (Bloomberg, CNBC). CLSA upgraded Tesla to outperform from hold and raised its price target to $520 from $400 (CNBC). Kalshi traders put the odds of an announcement by Jan. 16, 2027 at 74% (CNBC).",
+        "The obstacles are real. Bloomberg relayed that Tesla shareholders would want a premium of about 20%, and Musk has said a deal needs a vote of 50% of all Tesla shares, not just those voting (CNBC). Both companies formed independent committees in October, and Musk, who owns roughly 18% to 20% of Tesla, is not on them because he calls himself a conflicted party (CNBC).",
+        "Key terms are unknown, including the exchange ratio, governance and regulatory review. As of Nov. 30, no deal had been announced."
+      ],
+      "flag": "The WSJ report relies on unnamed sources; I could not read the original article.",
+      "why": "A Tesla-SpaceX combination would create one of the largest companies ever and tie Tesla's valuation to SpaceX's AI and launch businesses. Conflict-of-interest questions will shape how shareholders judge it.",
+      "facts": [
+        "Tesla closed at $413.73, up 3.43% Monday.",
+        "The WSJ reported Sunday, Nov. 29 that an all-stock deal is near.",
+        "CLSA upgraded Tesla to outperform with a $520 target.",
+        "Musk says the deal needs approval from 50% of all Tesla shares.",
+        "No deal has been announced."
+      ],
+      "next": "Watch for committee announcements and any filing, with prediction markets pricing an announcement by mid-January.",
+      "src": [
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-11-30/tesla-shares-rise-on-report-spacex-takeover-is-drawing-near"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html"
+        ]
+      ]
+    },
+    {
+      "id": "vdc800",
+      "section": "engineering",
+      "motif": "pylon",
+      "when": "Data center power",
+      "title": "AI data centers look to 800-volt DC to tame power swings and cut copper",
+      "summary": "GPU training causes sharp load swings that worry grid operators, and 800 VDC is one proposed fix.",
+      "story": [
+        "AI training runs make data center power draw jump in fractions of a second. IEEE Spectrum, citing a 2025 NERC white paper, described a 50-MW slice of a 200-MW facility ramping from 6 MW to 30 MW in a quarter second, because thousands of GPUs step through each computation together. NERC's new rules push operators to fix these swings and tell grid operators what they are doing (IEEE Spectrum).",
+        "Nvidia's proposed answer is 800-volt DC distribution. Nvidia says a 1 MW rack on 54 V DC could need up to 200 kg of copper busbar, and that converting 13.8 kV grid power straight to 800 V DC at the site edge removes most intermediate conversion steps and cuts copper use by about 45% against 415 VAC. Full-scale production is tied to Nvidia's Kyber racks in 2027, and Vertiv says its 800 V DC ecosystem is commercially available in the second half of 2026 (Nvidia, IEEE Spectrum).",
+        "The numbers are vendor claims, and baselines vary between 54 V DC and 415 VAC. IEEE Spectrum reports that 800 VDC designs can also isolate DC load fluctuations from the grid, while supercapacitor banks smooth second-scale swings at the cost of wasted energy. MIT Technology Review argues the problem is architectural, since batteries sized for short outages cannot absorb swings this fast around the clock.",
+        "Spectrum also covers EPRI's DCFlex effort, which would shift workloads in time or place to lighten grid load, though that suits hyperscalers best."
+      ],
+      "why": "Power, not chips, is now a binding limit on AI buildout. Whether 800 VDC, supercapacitors or flexible scheduling wins decides how fast data centers can connect to strained grids.",
+      "facts": [
+        "A 50-MW block of a 200-MW site ramped from 6 MW to 30 MW in a quarter second (NERC, via IEEE Spectrum).",
+        "Nvidia says 54 V DC at 1 MW needs up to 200 kg of copper busbar.",
+        "Nvidia claims about 45% less copper than 415 VAC distribution.",
+        "Nvidia ties full-scale 800 VDC to Kyber racks in 2027.",
+        "Eaton, Schneider Electric and Vertiv are named partners."
+      ],
+      "next": "Watch the common 800 VDC standard work with OCP and the first Kyber deployments in 2027.",
+      "src": [
+        [
+          "IEEE Spectrum",
+          "C",
+          "https://spectrum.ieee.org/800-vdc-for-data-centers"
+        ],
+        [
+          "IEEE Spectrum",
+          "C",
+          "https://spectrum.ieee.org/nercs-data-center-power-rules"
+        ],
+        [
+          "Nvidia (vendor)",
+          "C",
+          "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories"
+        ],
+        [
+          "MIT Technology Review",
+          "C",
+          "https://www.technologyreview.com/2026/09/10/1141649/powering-ai-is-an-architecture-problem/"
+        ]
+      ]
+    },
+    {
+      "id": "sila",
+      "section": "engineering",
+      "motif": "gear",
+      "when": "Battery materials",
+      "title": "Sila signs a Panasonic supply deal for silicon-carbon battery anodes worth over $1 billion",
+      "summary": "The multi-year offtake covers Sila's Titan Silicon material made at its Moses Lake, Washington plant.",
+      "story": [
+        "Sila agreed to supply its Titan Silicon silicon-carbon anode material to Panasonic Energy, announced Nov. 18. The company says the deal could be worth more than $1 billion over time (electrive, Manufacturing Dive). Production is at Sila's Moses Lake, Washington plant. The first expansion phase should supply anode material for battery cells totaling about 2 GWh per year (electrive).",
+        "Silicon anodes can store more lithium than graphite, which raises energy density, but silicon swells during charging, which is why composites like Sila's matter. Panasonic and Sila first signed an agreement in December 2023 for procurement from as early as 2027, with no volume disclosed (Panasonic, TechCrunch).",
+        "The companies will also collaborate on intellectual property. Sila's CEO said the deal would help production reach at least ten times current levels (electrive). The figures come from company statements reported by trade press."
+      ],
+      "why": "A billion-dollar anode contract is a concrete sign silicon anodes are moving from pilot scale toward production, and it matters for U.S. battery supply chains.",
+      "facts": [
+        "The deal was announced Nov. 18.",
+        "Sila says it could be worth over $1 billion over time.",
+        "Material is made at Moses Lake, Washington.",
+        "The first phase supports about 2 GWh of cells per year.",
+        "A 2023 agreement had no disclosed volume."
+      ],
+      "next": "Watch Moses Lake expansion milestones and the first Panasonic cells using Titan Silicon.",
+      "src": [
+        [
+          "MIT Technology Review",
+          "C",
+          "https://technologyreview.com/2026/11/19/1148922/sila-panasonic-battery-deal"
+        ],
+        [
+          "electrive",
+          "C",
+          "https://electrive.com/2026/11/19/sila-secures-billion-dollar-offtake-agreement-with-panasonic"
+        ],
+        [
+          "Manufacturing Dive",
+          "C",
+          "https://www.manufacturingdive.com/news/sila-panasonic-energy-titan-silicon-si-c-battery-cells-supply-contract/875092/"
+        ]
+      ]
+    },
+    {
+      "id": "hera",
+      "section": "science",
+      "motif": "planet",
+      "when": "DART aftermath",
+      "title": "ESA's Hera shows a stadium-sized crater and a tumbling Dimorphos",
+      "summary": "First close images of the asteroid NASA hit in 2022 show a large flattened crater across the small moon's face.",
+      "story": [
+        "ESA's Hera spacecraft has returned its first detailed images of Dimorphos, the small moon NASA's DART probe hit in 2022. Space.com reported the struck face is now a crater about the size of a sports stadium that extends across the asteroid's width. Hera's mission scientist Michael Kueppers said the impact left Dimorphos tumbling wildly in its orbit (Space.com). Nature's daily briefing and NASA's Dec. 1 picture of the day also describe a new flattened region about stadium-sized.",
+        "Sabina Raducan of the International Space Science Institute said the crater is as large as the body itself. Her modeling had suggested Dimorphos is a loose rubble pile that DART reshaped completely, not just dented (Space.com, Science). Patrick Michel, Hera's principal investigator, compared the mission to a detective revisiting a crime scene.",
+        "Science noted that debris seen near the crater is not yet confirmed as DART ejecta. Dimorphos is roughly 150 to 160 meters across, with sources differing slightly on the size (DLR, Space.com). Hera arrived in late October.",
+        "Hera is expected to release two CubeSats that will examine the impact crater, which would be the first look at an asteroid's interior structure."
+      ],
+      "why": "DART showed a spacecraft can shift an asteroid's orbit. Hera measures what the hit actually did, including mass and structure, which tells planners how well kinetic impactors would work on a real threat.",
+      "facts": [
+        "Hera's first detailed Dimorphos images were released Nov. 25.",
+        "The crater is about the size of a sports stadium and spans the moon's width (Space.com).",
+        "Dimorphos is tumbling after the impact.",
+        "Dimorphos is roughly 150 to 160 meters across.",
+        "Two CubeSats are planned to examine the crater."
+      ],
+      "next": "Watch for Hera's mass measurement of Dimorphos and the CubeSat releases.",
+      "src": [
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/astronomy/asteroids/hera-spacecraft-gets-1st-up-close-look-at-stadium-sized-hole-punched-in-asteroid-by-nasa-dart-mission"
+        ],
+        [
+          "Science",
+          "C",
+          "https://www.science.org/content/article/when-humans-walloped-asteroid-we-left-stadium-size-crater"
+        ],
+        [
+          "NASA APOD",
+          "C",
+          "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/d41586-026-03894-3"
+        ]
+      ]
+    },
+    {
+      "id": "quasars",
+      "section": "science",
+      "motif": "atom",
+      "when": "Cosmic dawn",
+      "title": "A tight pair of black hole-powered quasars shows up about 900 million years after the Big Bang",
+      "summary": "The compact pair, nicknamed Nāpōwawāʻenakaulua, challenges models of how fast early black holes grew.",
+      "story": [
+        "Astronomers reported a compact pair of quasars, J1602+4228AB, nicknamed Nāpōwawāʻenakaulua, seen about 900 million years after the Big Bang. The two black holes are about 18,100 light-years apart, with masses of roughly 1.5 billion and 400 million Suns, and it is only the third quasar pair known from cosmic dawn (Space.com). Space.com credits the James Webb Space Telescope. The research paper on arXiv describes the discovery as made with the Gemini North telescope in the Aether survey.",
+        "The result is surprising because current models say black holes need at least a billion years to feed and merge to such masses (Space.com). The team suggests the pair may mark an unusually dense region of the early universe.",
+        "Lensing remains a caveat. The arXiv letter says subtle differences in the narrow [O III] line kinematics favor two physical quasars over a single gravitationally lensed one, and that the pair's clustering implies a physical connection. Lensing is disfavored, not ruled out. The name came from the 'Imiloa Astronomy Center of Hawai'i."
+      ],
+      "flag": "Outlets differ on whether Webb or Gemini North made the key observations, and lensing is not fully excluded.",
+      "why": "Finding massive, close black hole pairs this early tests whether black holes grew from heavy seeds or by unusually fast feeding. Pairs also signal merger events that gravitational-wave detectors may one day catch.",
+      "facts": [
+        "The pair is J1602+4228AB, about 900 million years after the Big Bang.",
+        "The separation is about 18,100 light-years.",
+        "Estimated masses are roughly 1.5 billion and 400 million Suns.",
+        "It is the third quasar pair known from cosmic dawn.",
+        "The authors favor a physical pair over lensing, but lensing is not ruled out."
+      ],
+      "next": "Follow-up spectroscopy should settle the lensing question.",
+      "src": [
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/astronomy/black-holes/astronomers-stunned-after-james-webb-space-telescope-discovers-the-earliest-pair-of-black-hole-powered-quasars"
+        ],
+        [
+          "Space.com",
+          "C",
+          "https://space.com/quasars-rosetta-stone-early-universe"
+        ],
+        [
+          "Sci.News",
+          "C",
+          "https://sci.news/astronomy/record-breaking-quasar-pair-early-universe-15191.html"
+        ]
+      ]
+    },
+    {
+      "id": "ainpace",
+      "section": "ai",
+      "motif": "automaton",
+      "thread": "ai-pacing",
+      "when": "Pacing the frontier",
+      "title": "Anthropic delays its next model six weeks as Amodei backs federal AI limits",
+      "summary": "OpenAI's leaders echo calls for common standards, while critics question both the size and the motive.",
+      "story": [
+        "Anthropic CEO Dario Amodei said the company is delaying pretraining of its next model by at least six weeks, from November to January, to improve security around model weights and alignment quality. He said it was not a reaction to a specific incident (TechCrunch, CNBC). Anthropic will also wait 14 days after training new frontier models before using them to build more advanced AI (CNBC, Axios). The essay also set out five principles for federal legislation, including mandatory testing and independent evaluators (Fox Business).",
+        "Sam Altman and Greg Brockman published their own post Monday arguing AI companies must work together to establish common standards for superintelligence (TechCrunch).",
+        "Critics split. Andrew Yoon of CivAI said both the 14-day wait and a proposed 60 to 90 day window are too fast (TechCrunch). White House AI adviser David Sacks argues industry does not need government permission to slow itself, and Washington Examiner opinion writers say the plan would entrench Anthropic against rivals (Fox News, Washington Examiner).",
+        "Anthropic's stock closed up about 16% at $106.45 Monday, above $100 for the first time since its Nov. 19 debut at $83 (CNBC)."
+      ],
+      "flag": "Whether the delay reflects safety or market positioning is disputed.",
+      "why": "If leading labs slow training and accept outside testing, release schedules and regulation could change. The criticism shows the policy fight is already about who benefits.",
+      "left": "Many progressives welcome binding federal testing and see voluntary pacing by the labs as a sign the risks are real. They want legislation to apply to every frontier developer and doubt the companies can police themselves.",
+      "right": "Conservative critics argue the proposals would let incumbents write rules that block rivals, and that slowing U.S. labs hands ground to China. Sacks says industry does not need government permission to slow down, and Fox News reported Trump rejected the call for AI guardrails.",
+      "facts": [
+        "Pretraining of Anthropic's next model moves from November to January, a delay of at least six weeks.",
+        "Anthropic will wait 14 days before using new frontier models for further AI research.",
+        "Amodei proposed five principles for federal AI legislation.",
+        "Altman and Brockman called for common superintelligence standards.",
+        "Anthropic stock closed at $106.45, up about 16%."
+      ],
+      "next": "Anthropic has committed to publish its pacing policy framework by Jan. 15, 2027, or explain why not.",
+      "src": [
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/politics/anthropic-ceo-advocates-federal-regulations-industry"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/op-eds/4660376/anthropic-armageddon-amodei-ai-competition-regulatory-capture/"
+        ]
+      ]
+    },
+    {
+      "id": "crypto",
+      "section": "ai",
+      "motif": "shield",
+      "when": "AI and encryption",
+      "title": "Anthropic says its models found a theoretical shortcut against post-quantum encryption",
+      "summary": "Researchers say the finding has no practical effect today and still urge moving to post-quantum standards.",
+      "story": [
+        "Anthropic published research saying unreleased Claude models helped find an algorithm that can solve some of the lattice math problems behind two post-quantum standards, ML-KEM and ML-DSA, faster than previously known methods, but only for very large key sizes (MIT Technology Review). Anthropic and the Cryptography Incident Review Group judged the attack far from practical reach, and both still recommend moving ahead with post-quantum cryptography (MIT Technology Review).",
+        "Fox Business reported that experts urge companies not to delay cryptographic upgrades because of it. MIT Technology Review headlined its piece that the breakthrough is \"kind of fine, actually.\"",
+        "The work matters as a data point on AI doing original mathematics. MIT Technology Review's newsletter separately argues that math breakthroughs do not automatically translate into medicine.",
+        "Anthropic also launched Claude Science earlier this year for biology and drug research (MIT Technology Review)."
+      ],
+      "why": "It shows frontier models can contribute to hard cryptographic research, which raises the stakes for how soon organizations migrate to post-quantum encryption.",
+      "facts": [
+        "The result targets lattice problems behind ML-KEM and ML-DSA.",
+        "It works only for very large key sizes.",
+        "Anthropic and the review group say there is no practical consequence today.",
+        "Both recommend continuing the post-quantum migration.",
+        "The Fox Business report urges firms not to delay upgrades."
+      ],
+      "next": "Watch for independent review of the algorithm and any change to NIST guidance.",
+      "src": [
+        [
+          "MIT Technology Review",
+          "C",
+          "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+        ],
+        [
+          "MIT Technology Review",
+          "C",
+          "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/fox-news-tech/anthropic-ai-tests-future-encryption-limits-experts-urge-companies-delay-cybersecurity-upgrades"
+        ]
+      ]
+    }
+  ],
+  "briefs": [
+    "Nvidia unveiled Nemotron 4, a family of open-weight models for coding and agents in Ultra, Super and Lightning sizes, with Super due first in early 2027 (CNBC).",
+    "Nvidia says its Kyber Galaxy space AI system, 72 Rubin GPUs and 32 Vera CPUs in a compact box, will go to orbit with SpaceX next year (CNBC).",
+    "Bloom Energy jumped 18% Monday after Bloomberg reported SpaceX will use its technology to power a Texas data center (CNBC).",
+    "Amazon launched AI-native Quick Docs, Sheets and Slides to challenge Microsoft and Google, with Docs in preview in December (TechCrunch)."
+  ]
+}
