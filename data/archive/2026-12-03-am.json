@@ -1,0 +1,1345 @@
+{
+  "updatedAt": "2026-12-03T14:30:00Z",
+  "label": "Morning edition",
+  "summary": "Keanu, **Jensen Huang testifies in public at 10 a.m. ET today** before the Senate Banking Committee, a day after lawmakers said Nvidia's top lawyer contradicted parts of his House testimony (NBC News, Bloomberg, CNBC). Senators are negotiating a stopgap that pairs defense money with limits on Iran war funds, and **government funding runs out Dec. 11** (The Hill, Fox News, Washington Examiner). The Supreme Court's conservatives sounded wary of AR-15 bans on Wednesday, though NPR says the final outcome is unclear (NBC News, NPR, Fox News). Warren Buffett died Tuesday at 96, and Berkshire says Greg Abel stays CEO (Al Jazeera, ABC News). Anthropic said its models found a faster theoretical attack on two post-quantum standards, and the NSA urged quicker upgrades, which pushed **Bitcoin to a two-year low** (CNBC, Axios, MIT Technology Review, Bloomberg). Chip stocks slid Wednesday as Marvell fell 6.7% and Nvidia dropped 3.47% at midday (CNBC, Bloomberg). The 10-year yield sits near 5.07%, and traders see a **91.5% chance of a Fed hike on Dec. 9**, with Friday's jobs report first (CNBC, Axios). Rain returns to Fremont today after a storm flooded Ventura County (SF Chronicle, NBC News). In Israel, Gadi Eisenkot has until Dec. 6 to form a government while Trump says Israel should wait before striking Iran (Axios, CNN, Fox News). **Europa Clipper passes Earth at 12:14 p.m. PT** (NASA).",
+  "alerts": [
+    {
+      "text": "Jensen Huang testifies before the Senate Banking Committee at 10 a.m. ET (7 a.m. PT), and Nvidia is down 3.5% at Wednesday midday.",
+      "level": "high",
+      "story": "huang"
+    },
+    {
+      "text": "Rain is likely in Fremont today (91% chance, high 55), with a wet commute and afternoon showers that could bring hail.",
+      "level": "watch",
+      "story": "calstorm"
+    },
+    {
+      "text": "Friday's jobs report comes before the Dec. 9 Fed decision, where traders see a 91.5% chance of a hike.",
+      "level": "watch",
+      "story": "fed"
+    },
+    {
+      "text": "Government funding runs out Dec. 11, and the Iran war language is still being negotiated.",
+      "level": "watch",
+      "story": "shutdown"
+    }
+  ],
+  "highlights": [
+    {
+      "story": "huang",
+      "text": "Jensen Huang faces a public Senate hearing at 10 a.m. ET after Nvidia's top lawyer reportedly contradicted him."
+    },
+    {
+      "story": "pqc",
+      "text": "NSA urges faster post-quantum upgrades after Anthropic's models found a theoretical attack; Bitcoin hits a two-year low."
+    },
+    {
+      "story": "shutdown",
+      "text": "Senators near a stopgap pairing defense money with Iran war limits as the Dec. 11 funding deadline closes in."
+    },
+    {
+      "story": "arban",
+      "text": "Conservative justices sound skeptical of AR-15 bans, though NPR says the Court's final stance is unclear."
+    },
+    {
+      "story": "clipper",
+      "text": "Europa Clipper slingshots past Earth at 12:14 p.m. PT on its way to Jupiter's icy moon."
+    }
+  ],
+  "stat": {
+    "label": "Fed hike odds, Dec. 9",
+    "value": "91.5%",
+    "note": "CME FedWatch via CNBC; 8.5% odds of a half-point hike"
+  },
+  "markets": {
+    "asOf": "Wed Dec 2, 11:04 AM ET",
+    "wrap": "Chip stocks led a choppy Wednesday: Marvell fell 6.7% after earnings (CNBC, Bloomberg), the Philadelphia Semiconductor Index lost about 2.3% mid-morning (Bloomberg), and Nvidia dropped 3.47% after lawmakers described Huang's closed-door testimony (CNBC). At 11:04 a.m. ET the **S&P 500 was flat, the Dow rose 0.78% and the Nasdaq fell 0.65%**, while the 10-year yield held near 5.07% and traders priced a 91.5% chance of a Fed hike Dec. 9 (CNBC). Early Thursday, **Bitcoin fell as much as 11.6% to below $52,300**, its lowest since August 2024, after the NSA urged faster post-quantum upgrades, and cybersecurity and quantum names rose 6% to 10% premarket (Bloomberg, CNBC). The Bitcoin quote in the table is from Wednesday and predates that drop.",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": "7,403.98",
+        "raw": 7403.98,
+        "change": "-0.00%",
+        "dir": "flat",
+        "time": 1796227449,
+        "spark": [
+          7541.4,
+          7568.92,
+          7688.62,
+          7353.73,
+          7376.86,
+          7549.94,
+          7520.93,
+          7619.38,
+          7592.4,
+          7561.67,
+          7416.59,
+          7340.53,
+          7323.63,
+          7175.83,
+          6910.39,
+          7237.17,
+          7201.09,
+          7182.78,
+          7297.49,
+          7344.73,
+          7404.2,
+          7403.98
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "price": "51,331.04",
+        "raw": 51331.04,
+        "change": "+0.78%",
+        "dir": "up",
+        "time": 1796227448,
+        "spark": [
+          51983.98,
+          51786.72,
+          53356.12,
+          51523.06,
+          51285.73,
+          52389.75,
+          52231.89,
+          52486.49,
+          52297.09,
+          52347.55,
+          51608.17,
+          50759.42,
+          50198.17,
+          49097.06,
+          48147.33,
+          49595.31,
+          50018.7,
+          50182.95,
+          50774.94,
+          50823.73,
+          50935.33,
+          51330.3
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "price": "24,637.87",
+        "raw": 24637.87,
+        "change": "-0.65%",
+        "dir": "down",
+        "time": 1796227449,
+        "spark": [
+          25164.31,
+          25372.01,
+          25736.51,
+          24315.0,
+          24579.43,
+          25253.14,
+          25065.87,
+          25466.19,
+          25366.09,
+          25136.27,
+          24509.76,
+          24328.38,
+          24429.88,
+          23879.2,
+          22617.73,
+          24089.56,
+          23733.54,
+          23585.8,
+          24129.5,
+          24479.21,
+          24800.05,
+          24637.87
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "name": "10-yr Treasury",
+        "price": "5.07%",
+        "raw": 5.07,
+        "change": "+0.32%",
+        "dir": "up",
+        "time": 1796226544,
+        "spark": [
+          4.89,
+          4.95,
+          4.89,
+          4.84,
+          4.86,
+          4.86,
+          4.98,
+          5.0,
+          5.1,
+          5.15,
+          5.12,
+          5.1,
+          5.07,
+          5.05,
+          4.91,
+          4.92,
+          4.9,
+          4.85,
+          4.94,
+          4.92,
+          5.05,
+          5.07
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "price": "$87.48",
+        "raw": 87.48,
+        "change": "+1.24%",
+        "dir": "up",
+        "time": 1796226833,
+        "spark": [
+          96.46,
+          96.09,
+          88.12,
+          90.52,
+          90.83,
+          86.85,
+          86.04,
+          86.53,
+          88.74,
+          88.56,
+          85.72,
+          86.01,
+          83.26,
+          83.21,
+          83.98,
+          80.17,
+          82.05,
+          83.68,
+          83.08,
+          82.4,
+          86.41,
+          87.45
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "Bitcoin",
+        "price": "$59,550",
+        "raw": 59550.28,
+        "change": "-0.14%",
+        "dir": "down",
+        "time": 1796227444,
+        "spark": [
+          76677.3,
+          77345.05,
+          80405.29,
+          75942.12,
+          75746.93,
+          75747.58,
+          74584.65,
+          75223.15,
+          73720.12,
+          73964.47,
+          71342.97,
+          68249.27,
+          64128.05,
+          65305.06,
+          64855.84,
+          64893.95,
+          62987.27,
+          61901.82,
+          58798.98,
+          60094.09,
+          61161.91,
+          61210.98,
+          59747.77,
+          60378.2,
+          60494.71,
+          59866.37,
+          59321.42,
+          59959.48,
+          59535.66,
+          59621.58,
+          59576.51
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": "$150.99",
+        "raw": 150.99,
+        "change": "-3.47%",
+        "dir": "down",
+        "time": 1796227450,
+        "spark": [
+          202.06,
+          206.69,
+          200.13,
+          181.6,
+          186.64,
+          178.67,
+          168.89,
+          173.73,
+          166.19,
+          162.85,
+          156.14,
+          155.46,
+          150.96,
+          145.98,
+          125.53,
+          165.05,
+          155.38,
+          149.3,
+          150.49,
+          152.55,
+          156.67,
+          150.99
+        ],
+        "note": "Fell after lawmakers described Huang's closed-door testimony and chip stocks slid on Marvell (CNBC, Bloomberg)."
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": "$351.08",
+        "raw": 351.085,
+        "change": "-0.03%",
+        "dir": "down",
+        "time": 1796227449,
+        "spark": [
+          338.32,
+          331.9,
+          349.51,
+          344.17,
+          342.37,
+          350.69,
+          348.51,
+          355.63,
+          354.88,
+          356.27,
+          352.78,
+          351.91,
+          352.45,
+          349.21,
+          342.56,
+          349.08,
+          354.07,
+          355.58,
+          358.54,
+          354.0,
+          351.19,
+          351.09
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": "$472.44",
+        "raw": 472.44,
+        "change": "-0.64%",
+        "dir": "down",
+        "time": 1796227451,
+        "spark": [
+          507.12,
+          520.99,
+          555.8,
+          535.93,
+          530.61,
+          545.18,
+          533.16,
+          521.13,
+          523.0,
+          523.88,
+          517.99,
+          506.24,
+          508.29,
+          498.3,
+          484.52,
+          492.5,
+          496.13,
+          489.93,
+          492.85,
+          487.2,
+          475.46,
+          472.48
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": "$292.99",
+        "raw": 292.985,
+        "change": "-2.33%",
+        "dir": "down",
+        "time": 1796227451,
+        "spark": [
+          278.99,
+          280.03,
+          288.93,
+          282.57,
+          284.78,
+          288.15,
+          287.38,
+          293.45,
+          298.7,
+          295.77,
+          283.72,
+          280.2,
+          282.44,
+          272.66,
+          265.29,
+          282.1,
+          279.05,
+          273.1,
+          274.96,
+          295.16,
+          299.98,
+          292.98
+        ],
+        "note": "Dropped with the tech selloff tied to Nvidia and AI-security worries after the NSA warning (CNBC)."
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": "$423.25",
+        "raw": 423.25,
+        "change": "-0.29%",
+        "dir": "down",
+        "time": 1796227450,
+        "spark": [
+          403.82,
+          398.5,
+          385.19,
+          343.69,
+          358.22,
+          378.05,
+          379.78,
+          390.84,
+          397.45,
+          390.22,
+          379.74,
+          380.11,
+          383.72,
+          374.41,
+          345.82,
+          385.46,
+          384.68,
+          380.14,
+          400.0,
+          413.73,
+          424.46,
+          423.26
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": "$262.93",
+        "raw": 262.925,
+        "change": "+0.17%",
+        "dir": "up",
+        "time": 1796227450,
+        "spark": [
+          245.63,
+          250.69,
+          266.03,
+          260.21,
+          259.3,
+          266.93,
+          270.87,
+          266.17,
+          267.44,
+          266.66,
+          257.75,
+          257.89,
+          267.74,
+          257.37,
+          246.82,
+          255.39,
+          252.29,
+          244.43,
+          254.12,
+          258.74,
+          262.48,
+          262.92
+        ]
+      }
+    ]
+  },
+  "earnings": [],
+  "weather": {
+    "place": "Fremont, CA",
+    "tz": "America/Los_Angeles",
+    "current": {
+      "temp": 50.0,
+      "feels": 46.6,
+      "hum": 84,
+      "wind": 5.1,
+      "cond": "clear"
+    },
+    "days": [
+      {
+        "date": "2026-12-01",
+        "hi": 60,
+        "lo": 51,
+        "cond": "drizzle",
+        "pop": 41
+      },
+      {
+        "date": "2026-12-02",
+        "hi": 62,
+        "lo": 48,
+        "cond": "cloudy",
+        "pop": 1
+      },
+      {
+        "date": "2026-12-03",
+        "hi": 55,
+        "lo": 44,
+        "cond": "rain",
+        "pop": 91
+      },
+      {
+        "date": "2026-12-04",
+        "hi": 60,
+        "lo": 44,
+        "cond": "drizzle",
+        "pop": 10
+      },
+      {
+        "date": "2026-12-05",
+        "hi": 60,
+        "lo": 46,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-06",
+        "hi": 58,
+        "lo": 46,
+        "cond": "cloudy",
+        "pop": 9
+      },
+      {
+        "date": "2026-12-07",
+        "hi": 58,
+        "lo": 45,
+        "cond": "drizzle",
+        "pop": 1
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "huang",
+      "section": "politics",
+      "motif": "gavel",
+      "thread": "nvidia-huang-probe",
+      "when": "Senate hearing today",
+      "title": "Jensen Huang faces a public Senate hearing a day after Nvidia's top lawyer reportedly contradicted him",
+      "summary": "Huang testifies at 10 a.m. ET before Senate Banking on China chip exports, after lawmakers said general counsel Tim Teter's House account differed from his.",
+      "story": [
+        "Nvidia CEO Jensen Huang is the only witness at a Senate Banking Committee hearing on U.S. export controls at 10 a.m. ET (7 a.m. PT) on Thursday, Dec. 3. It follows about 12 hours of closed-door House questioning on Tuesday. On Wednesday, Nvidia general counsel Tim Teter sat for his own House interview, and lawmakers told NBC News and Bloomberg that his account \"absolutely\" contradicted parts of Huang's. Rep. Gregory Meeks said Teter told members that Alice Huang, who is not related to the CEO, asked Huang for a job at Nvidia while he traveled with President Trump in China in November. No transcripts have been released.",
+        "Huang resigned as Nvidia CEO on Nov. 12 and was later reinstated. His written Senate statement says he \"did not believe Megaspeed was diverting chips to China\" and never gave sensitive or confidential information to Alice Huang, CNBC and Bloomberg report. Bloomberg notes the second claim is firmer than the \"I do not believe\" wording he used before House committees. Commerce Secretary Howard Lutnick is due to testify on Dec. 17.",
+        "Republicans and Democrats are pressing from different directions. House Foreign Affairs Chairman Brian Mast accused Huang of \"willful blindness\" on national security, and China Committee Chairman John Moolenaar called him naive about the Chinese Communist Party, Fox News and the Washington Examiner report. Democrats such as Rep. Ro Khanna say Huang testified that Vice President JD Vance lobbied Nvidia's board to reinstate him, and they allege the administration solicited a $25 million White House ballroom donation (Fox News). Those are Democratic allegations, not established facts.",
+        "Nvidia says it complies with export law. The hearing is the first time Huang will be questioned in public about these issues."
+      ],
+      "flag": "The hearing had not happened when this edition was written. Accounts of the closed-door sessions come from lawmakers, and transcripts are unreleased.",
+      "facts": [
+        "The hearing is set for 10 a.m. ET on Thursday, Dec. 3, with Huang as sole witness (CNBC, The Hill).",
+        "Huang was questioned for about 12 hours behind closed doors by House committees on Dec. 1 (Fox News, Washington Examiner).",
+        "Nvidia's Tim Teter testified Wednesday, and lawmakers say parts of his account contradicted Huang's (NBC News, Bloomberg).",
+        "Huang resigned as CEO on Nov. 12 and was later reinstated (CNBC, Fox News).",
+        "Nvidia stock was down 3.47% at midday Wednesday, per live market data."
+      ],
+      "left": "Democrats argue that chip export policy has been shaped by access and favors, and that a probe limited to Nvidia would miss the point. They say Huang's account of Vice President Vance's role in his reinstatement and the alleged $25 million ballroom donation show why oversight must reach the administration. Khanna says the central questions are whether advanced Blackwell chips reached Chinese data centers, what Huang knew and what the board knew. Democrats plan subpoenas of administration officials once they take the House in January.",
+      "right": "Republicans on the China committees say the issue is national security first. Mast and Moolenaar say Nvidia's internal controls over chip distribution are weak and that Huang has been naive about how Beijing uses commercial technology, including for military ends. They want to write tougher safeguards into the defense authorization bill. The Free Press editors list the questions they say Huang must answer, including what Nvidia knew about Megaspeed. Conservatives also note that Huang's own lawyer appears to have undercut his account.",
+      "next": "Huang's Senate testimony today, then Lutnick's sworn interview on Dec. 17.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/technology/6256046-jensen-huang-senate-banking-committee-testimony/"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-03/five-takeaways-from-day-two-of-nvidia-s-trip-to-washington"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/jensen-huang-back-hill-after-12-hour-grilling-dems-seek-expanding-probe-trumps-circle"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/4819745/jensen-huang-12-hour-testimony/"
+        ],
+        [
+          "The Free Press",
+          "LR",
+          "https://thefp.com/p/the-questions-jensen-huang-needs"
+        ]
+      ]
+    },
+    {
+      "id": "shutdown",
+      "section": "politics",
+      "motif": "capitol",
+      "thread": "funding-deadline",
+      "when": "Dec. 11 deadline",
+      "title": "Senators work on a stopgap that pairs defense money with limits on Iran war funding",
+      "summary": "Government funding runs out Dec. 11, and Democrats and Republicans are negotiating how much Iran war language a stopgap can carry.",
+      "story": [
+        "Congress faces a Dec. 11 deadline to avoid a government shutdown, and The Hill reports Democrats and Republicans are negotiating a continuing resolution that would extend current funding into early next year. The talks center on pairing new defense spending, including munitions, with limits on money for the Iran war. A group of Democratic senators including Tammy Duckworth, Tim Kaine and Jeff Merkley released a draft amendment after a Tuesday meeting that would block war funding from any stopgap. Sixty votes are needed in the Senate, so Democrats must supply some.",
+        "Thune has told Democrats to name their priorities and warned that a rider to end the war immediately could sink any deal to fund the government past Christmas, The Hill reports. Kaine's plan would bar funding for offensive action against Iran, with exceptions for defending troops and evacuating Americans, Fox News reports. Kaine has also said he does not want a shutdown. Separately, Senate Democrats picked Chuck Schumer over Chris Van Hollen 38 to 12 on Dec. 1 for their next leader, NPR reports. Van Hollen had taken the hardest line on Iran funding.",
+        "Secretary of State Marco Rubio said a funding cutoff would embolden Iran and endanger troops (Fox News). Sen. Jim Banks said he finds it \"baffling\" that Democrats will not back munitions funding for troops. The Washington Examiner frames the fight as Democrats testing how much shutdown leverage they have.",
+        "Any short-term bill needs at least 60 votes in the Senate, so Democrats hold real leverage."
+      ],
+      "facts": [
+        "The current funding deadline is Dec. 11 (The Hill).",
+        "Duckworth, Kaine and Merkley released a draft amendment to bar Iran war funding in a stopgap (The Hill).",
+        "Thune warned that a rider to end the war immediately could sink a deal (The Hill).",
+        "Schumer beat Van Hollen 38 to 12 in the Senate Democratic leadership vote on Dec. 1 (NPR).",
+        "No final deal had been reported as of Wednesday (The Hill, Fox News)."
+      ],
+      "left": "Progressives say Congress has a duty to control a war it never authorized, and that the funding deadline is the only real leverage it has. Kaine's approach funds troop protection and evacuations while barring offensive action, which lets Democrats argue they are not cutting off the military. Appropriating piecemeal also lets them withhold money later if the White House ignores the limits. Some Democrats say they will not vote for funding until the war ends, and they remind voters that an open-ended war costs tens of billions.",
+      "right": "Conservatives say a funding cutoff in wartime hands Tehran a win and puts troops at risk, as Rubio put it. They note that depleted munitions stockpiles need replenishing no matter how the war ends, and that tying that money to restrictions is irresponsible. Banks and other Republicans argue Democrats are willing to risk a holiday shutdown for politics. Some conservative commentators add that Democrats forced shutdowns from the minority and would find them easier in a majority, so Republicans should not reward the tactic now.",
+      "next": "Watch for a text of the stopgap before the Dec. 11 deadline, and whether the Kaine amendment gets a vote.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6252417-democrats-republicans-negotiate-cr/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/rubio-warns-democratic-effort-defund-iran-operations-puts-us-troops-danger"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/senate/4818317/democrats-test-shutdown-leverage-bid-curb-trump-iran-war/"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/01/nx-s1-6058295/senate-democrats-go-with-schumer-over-van-hollen-for-majority-leader"
+        ]
+      ]
+    },
+    {
+      "id": "arban",
+      "section": "politics",
+      "motif": "scales",
+      "when": "Supreme Court",
+      "title": "Supreme Court hears challenges to AR-15 bans, and conservative justices sound skeptical",
+      "summary": "In Wednesday's arguments, several conservative justices questioned broad bans in Cook County and Connecticut, though NPR says the final outcome is unclear.",
+      "story": [
+        "The Supreme Court heard arguments Wednesday, Dec. 2, in challenges to AR-15-style rifle bans in Cook County, Illinois, and Connecticut. NBC News reports the conservative justices appeared skeptical of the bans, and that Justice Amy Coney Barrett suggested categorical bans on AR-15s would be unconstitutional. NPR's headline says the justices' final stance is unclear and that neither side had a clear win. Elizabeth Prelogar argued for Connecticut and Cook County, and Solicitor General D. John Sauer argued for the Trump administration against the bans, per the Washington Examiner.",
+        "Justice Neil Gorsuch noted that many now-common firearms might have seemed \"dangerous and unusual\" when first introduced. Justice Clarence Thomas asked Prelogar for an 18th- or 19th-century example of a state banning firearms in the home. Chief Justice John Roberts said the \"common use\" test \"doesn't seem to make much sense,\" NPR reports. Fox News says Roberts and Barrett look like the likely swing votes.",
+        "Liberal justices Sonia Sotomayor and Elena Kagan defended the bans' public-safety rationale. Justice Ketanji Brown Jackson pressed Sauer on the risk these rifles pose to police, and he answered that handguns cause most officer deaths, the Washington Examiner reports. The Washington Examiner also notes that Sen. Richard Blumenthal warned that striking the bans could prompt court-reform efforts, which drew criticism from commentators on both sides.",
+        "Eleven other states have similar bans, PBS NewsHour reports. A ruling is expected by the end of the term in late June 2027."
+      ],
+      "flag": "Outlets differ on how firm the conservative majority is. Case captions vary by outlet (Khaya, Viramontes, Grant v. Higgins).",
+      "facts": [
+        "Arguments were Dec. 2 in challenges to Cook County and Connecticut bans (NBC News, NPR).",
+        "Prelogar defended the bans, and the Trump administration's Solicitor General argued against them (Washington Examiner).",
+        "Roberts said the \"common use\" standard \"doesn't seem to make much sense\" (NPR).",
+        "A decision is expected by the end of the term in summer 2027 (Washington Examiner).",
+        "Eleven other states ban AR-15-style rifles (PBS NewsHour)."
+      ],
+      "left": "Supporters of the bans say mass shootings and police risk justify limits on weapons built for rapid fire, and that the Court should defer to legislatures on public safety. Sotomayor, Kagan and Jackson pressed that line, and Prelogar argued the bans save lives. They also say a common-use test lets manufacturers and sales define constitutional protection. Some Democrats, including Blumenthal, warn that a sweeping ruling could revive talk of changing the Court.",
+      "right": "Gun-rights advocates say the AR-15 is among the most common rifles in America and therefore protected under Heller. National Review argues the Court should strike the bans down, and Gorsuch's point that today's common guns once looked dangerous fits that view. They say the historical record Thomas asked about shows no tradition of banning a commonly owned firearm. The Washington Examiner says Blumenthal's court-reform warning shows the left's fallback when it expects to lose.",
+      "next": "Watch for a decision by late June 2027, and for how broadly the majority writes.",
+      "src": [
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/regulation/court-battles/6252445-supreme-court-assault-weapons-ban-challenge/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/live-news/supreme-court-ar-15-bans-arguments-second-amendment-case-12-02-26"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/supreme-court/4820532/ketanji-jackson-questions-doj-opposition-to-ar-15-bans-despite-risk-to-law-enforcement/"
+        ],
+        [
+          "National Review",
+          "R",
+          "https://www.nationalreview.com/article/the-supreme-court-should-strike-down-ar-15-bans"
+        ]
+      ]
+    },
+    {
+      "id": "calstorm",
+      "section": "local",
+      "motif": "storm",
+      "when": "Storm and rain",
+      "title": "Southern California storm floods Ventura County, and rain reaches Fremont today",
+      "summary": "Ventura County moved to declare a local emergency after record rain, and the Bay Area gets steady rain and afternoon showers Thursday.",
+      "story": [
+        "A storm that hit Southern California on Dec. 1 dropped 3 to 8 inches of rain across Ventura and western Los Angeles counties, with Thousand Oaks recording 8.5 inches, according to NBC News and the SF Chronicle. Ventura County said it would proclaim a local emergency, and one death is believed to have occurred there. A levee on Calleguas Creek gave way near Cal State Channel Islands, which was placed under a shelter-in-place order. Firefighters rescued 16 people and 11 pets in one Camarillo incident, and officials warned that saturated hillsides still pose a mudslide risk.",
+        "The same system moves north on Thursday. The SF Chronicle expects light-to-moderate rain across the Bay Area in the morning, about a quarter inch in most cities, with the South Bay getting rain later in the morning because of the Santa Cruz Mountains rain shadow. Intense, short showers are forecast for the afternoon, with northwest gusts to 35 mph behind the cold front. Colder air aloft could bring hail.",
+        "Fremont's forecast from live weather data shows a 91% chance of rain Thursday with a high of 55 and a low of 44. Friday is mostly dry, and the weekend stays cloudy.",
+        "Commuters should expect slower roads in the morning and again during afternoon downpours."
+      ],
+      "blindspot": "Covered by center-left outlets; I found no right-leaning coverage of the storm.",
+      "facts": [
+        "Ventura County said it would declare a local emergency after the Dec. 1 storm (NBC News, SF Chronicle).",
+        "Thousand Oaks recorded about 8.5 inches of rain (NBC News).",
+        "A Calleguas Creek levee failed near Cal State Channel Islands (NBC News).",
+        "The Bay Area gets rain Thursday morning and intense showers in the afternoon (SF Chronicle).",
+        "Fremont's Thursday forecast is a high of 55, a low of 44 and 91% chance of rain (live weather data)."
+      ],
+      "why": "Ventura's flooding shows how soaked California hillsides can fail when rain keeps coming. For Fremont, Thursday means a wet commute and possible hail rather than flood-scale rain.",
+      "next": "Watch for Ventura County's emergency proclamation and any new Bay Area flood advisories; Friday should be drier.",
+      "src": [
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/weather/article/live-storm-la-california-22558591.php"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/weather-forecast/article/california-rain-snow-timing-22561050.php"
+        ]
+      ]
+    },
+    {
+      "id": "newsomdp",
+      "section": "local",
+      "motif": "scroll",
+      "thread": "ca-death-row",
+      "when": "Dec. 14 arguments",
+      "title": "California Supreme Court will hear arguments Dec. 14 on Newsom's death row commutations",
+      "summary": "Newsom commuted all 548 death sentences, and about 382 of them need the court's sign-off while prosecutors try to halt the plan.",
+      "story": [
+        "Gov. Gavin Newsom announced on Nov. 5 that he would commute all 548 California death sentences to life without parole before he leaves office in January, CalMatters and KQED report. About 382 of those inmates have multiple felony convictions, so four of the seven California Supreme Court justices must approve those commutations. The court will hear arguments Dec. 14 at 10 a.m. in San Francisco, Fox News reports, and Newsom's administration has said it will not proceed with any of the commutations until the court acts.",
+        "About 30 county district attorneys, law-enforcement groups and victims' families filed a petition on Nov. 16 asking the court to halt the plan. They argue Newsom acted unlawfully by not giving victims an opportunity to be heard, CalMatters reports. The justices will weigh whether Newsom must follow existing clemency procedures, including notice, and whether a blanket order fits his constitutional authority. A request that Justice Kelli Evans, a former Newsom aide, step aside was reportedly denied.",
+        "Politics has followed. On Dec. 1, President Trump posted a video on Truth Social criticizing Newsom's decision, and a new super PAC opposing a possible Newsom presidential run launched the same day, the SF Chronicle reports. Some district attorneys, including in Los Angeles, Riverside and Orange counties, say they will keep seeking death sentences."
+      ],
+      "facts": [
+        "Newsom announced the commutations on Nov. 5 (CalMatters, KQED).",
+        "About 382 of the 548 need approval from four of seven state Supreme Court justices (CalMatters).",
+        "Oral arguments are Dec. 14 at 10 a.m. in San Francisco (Fox News).",
+        "The prosecutors' petition was filed Nov. 16 (CalMatters).",
+        "The administration will not proceed with commutations until the court acts (Fox News)."
+      ],
+      "flag": "Earlier editions listed a Friday filing from Newsom's side. This edition could confirm Dec. 4 only as the deadline for opponents to name arguing lawyers.",
+      "left": "Supporters say California's death penalty cannot be applied fairly and risks executing innocent people, and that Newsom is using a power the constitution gives him. KQED and CalMatters report that public defenders and anti-death-penalty groups filed briefs backing the commutations. They say individual reviews would create two classes of murder victims, as Newsom put it. They add that the sentences become life without parole, not release.",
+      "right": "Prosecutors and victims' families call it a sweeping override of juries that skipped the notice victims are owed. Marc Klaas, whose daughter Polly was murdered, called it a gift to killers, and Orange County DA Todd Spitzer called it \"immoral,\" Fox News reports. Critics say the court's constitutional review role requires individualized scrutiny, which a blanket order avoids. Trump says Newsom stood with murderers and child killers.",
+      "next": "California Supreme Court arguments on Dec. 14 at 10 a.m. Pacific.",
+      "src": [
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/justice/2026/11/gavin-newsom-death-penalty-commutation/"
+        ],
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/justice/2026/11/death-penalty-commutations-lawsuit/"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12108596/newsom-moves-to-empty-californias-death-row-by-commuting-548-sentences"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/trump-newsom-pac-22559183.php"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/newsoms-bid-spare-548-death-row-inmates-faces-court-hearing-white-house-fires-back"
+        ]
+      ]
+    },
+    {
+      "id": "israel",
+      "section": "world",
+      "motif": "swords",
+      "thread": "iran-war",
+      "when": "Israel and Iran",
+      "title": "Trump says Israel should wait for a new government before striking Iran as Eisenkot builds a coalition",
+      "summary": "Gadi Eisenkot has until Dec. 6 to form a government while Netanyahu and Trump differ on the timing of any new strike on Iran.",
+      "story": [
+        "Trump told Axios on Nov. 30 that Israel should find out who its government is before striking Iran, and that he had not given Prime Minister Benjamin Netanyahu approval for new strikes. He spoke by phone with opposition leader Gadi Eisenkot on Monday, Dec. 1, and said they were on the same wavelength on Iran, Axios and The Hill report. CNN, citing sources, reported that Netanyahu tried to win Eisenkot's backing for an Iran attack, and Eisenkot refused. Netanyahu's office called the details \"completely false.\"",
+        "Israel's Oct. 27 election left no bloc with a majority. Eisenkot's bloc holds 48 of 120 Knesset seats and needs 61. The Washington Examiner reports he reached a deal with Beyachad, the party of former prime ministers Naftali Bennett and Yair Lapid. He has a mandate to form a government until Dec. 6, and President Isaac Herzog can extend it to Dec. 20. Power-sharing talks with Netanyahu collapsed over substantive gaps, Fox News reports.",
+        "Eisenkot says there is no urgent need to strike Iran and opposes a unilateral Israeli attack without the United States. His party backed Trump's call for the broadest possible national consensus before a war. Rubio said there is \"no need\" to strike Iran now because the regime has run out of money, the Washington Examiner reports."
+      ],
+      "flag": "Reports differ on the deadline. Netanyahu's office denies the CNN account of his pitch to Eisenkot.",
+      "facts": [
+        "Eisenkot's bloc holds 48 of 120 Knesset seats and needs 61 (Axios, Fox News).",
+        "His mandate runs to Dec. 6, and Herzog can extend it to Dec. 20 (Fox News, Washington Examiner).",
+        "Trump and Eisenkot spoke on Dec. 1 (Axios, The Hill).",
+        "Trump told Axios he had not authorized new Israeli strikes (Axios).",
+        "Netanyahu's office says CNN's account of his pitch to Eisenkot is false (CNN)."
+      ],
+      "left": "Critics of renewed strikes say a war should not be started by a caretaker government without national consensus or a plan for what follows. They point to Eisenkot's argument that intelligence does not justify urgent action, and to Trump's own call to wait. Many on the left also see the Iran war as costly and open-ended, with restraint now the safer course. They welcome Washington pressing Israel to hold off.",
+      "right": "Supporters of Netanyahu say Iran's regime is weakened and that delay lets it rebuild, so Israel must keep the option of striking first. Trump's remark that Netanyahu is tough on Iran but Eisenkot might be tougher shows both Israeli camps share the goal, according to Fox News coverage. Conservatives also stress that Rubio's economic-pressure approach keeps the military option available.",
+      "next": "Eisenkot's Dec. 6 deadline, then a possible extension to Dec. 20.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/01/eisenkot-trump-call-israel-netanyahu"
+        ],
+        [
+          "CNN",
+          "LL",
+          "https://www.cnn.com/2026/11/30/middleeast/netanyahu-eisenkot-backing-iran-attack-intl"
+        ],
+        [
+          "The Hill (AP)",
+          "C",
+          "https://thehill.com/homenews/ap/ap-international/ap-trump-speaks-with-israeli-opposition-leader-gadi-eisenkot-and-other-mideast-news/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/battle-israels-leadership-takes-new-turn-netanyahu-rival-strikes-deals-talks-trump"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/world/4818562/eisenkot-nears-premiership-after-securing-coalition-with-center-right-party/"
+        ]
+      ]
+    },
+    {
+      "id": "fed",
+      "section": "economy",
+      "motif": "coins",
+      "thread": "fed-hikes",
+      "when": "Fed and jobs",
+      "title": "Traders see a Fed hike Dec. 9 as the 10-year yield holds near 5%",
+      "summary": "CME FedWatch puts the odds of a quarter-point hike near 91.5%, and Friday's jobs report comes first.",
+      "story": [
+        "Markets price a 91.5% chance of a quarter-point Fed rate hike and an 8.5% chance of a half-point hike at the Dec. 8-9 meeting, according to CME FedWatch figures cited by CNBC. The Fed's target range is 3.75% to 4%. The 10-year Treasury yield was about 5.07% at midday Wednesday in live market data, and CNBC reported it above 5% again after strong manufacturing data earlier in the week. CNBC's Thursday update says yields eased as traders looked to the jobs data.",
+        "The November jobs report is due Friday, Dec. 4. The Dow Jones consensus is about 86,000 new jobs, and FactSet economists expect about 90,000, up from 165,000 in October, Axios and CNBC report. Unemployment is expected to hold at 4.1%. ADP reported Wednesday that private employers added 76,000 jobs in November, close to expectations (CNBC).",
+        "Fed Chair Kevin Warsh has said policymakers have \"no tolerance\" for elevated inflation (Fox Business). The central bank raised rates in September for the first time in more than three years.",
+        "A strong jobs number could cement the hike, while a weak one would raise questions about the pace."
+      ],
+      "blindspot": "I found center and right-leaning coverage of the debate over the hikes but no left-leaning outlet in my searches.",
+      "facts": [
+        "The Fed meets Dec. 8-9, and the decision comes Dec. 9 (CNBC).",
+        "CME FedWatch shows 91.5% odds of a 25 basis point hike (CNBC).",
+        "The November jobs report is due Friday, Dec. 4, with consensus near 86,000 jobs (Axios, CNBC).",
+        "ADP showed 76,000 private jobs added in November (CNBC).",
+        "The 10-year yield was 5.07% at midday Wednesday (live market data)."
+      ],
+      "left": "Critics of the hikes argue that higher borrowing costs hit workers, renters and small businesses first, while the inflation they target comes from energy supply shocks and war. They say a rate increase cannot lower diesel prices and risks a hard landing just as hiring slows. Some also worry the Fed is overreacting to one strong jobs report. They want the central bank to weigh employment as heavily as prices.",
+      "right": "Conservatives split. Warsh defenders say the Fed must restore credibility and note that Powell's slow response in 2021-22 is the cautionary tale. Critics in the Washington Examiner argue the September hike came at the worst moment, squeezing consumer credit before the midterms, and that rate hikes cannot fix energy supply shocks. A Cato economist called it \"defensible but late.\" Both camps agree inflation is the main problem.",
+      "next": "Jobs report Friday, Dec. 4, then the Fed decision Wednesday, Dec. 9.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/30/november-jobs-economic-data-preview"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-central-bank-has-no-tolerance-elevated-inflation"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/op-eds/4741193/fed-rate-hike-worst-possible-moment/"
+        ]
+      ]
+    },
+    {
+      "id": "chips",
+      "section": "stocks",
+      "motif": "chart",
+      "thread": "ai-trade-selloff",
+      "when": "Chip selloff",
+      "title": "Marvell's results and Huang's testimony drag on chip stocks",
+      "summary": "Marvell fell about 6.7% after earnings, and Nvidia dropped 3.47% at midday Wednesday as the Nasdaq slipped 0.65%.",
+      "story": [
+        "Chip stocks fell Wednesday. Marvell Technology dropped 6.7% after fiscal third-quarter results, and the Philadelphia Semiconductor Index fell about 2.3% mid-morning, Bloomberg reports. Outlets disagree on the cause. CNBC says earnings beat slightly and guidance was stronger than expected per FactSet, while Bloomberg says the sales forecast disappointed and signaled AI chip demand was not as strong as hoped. CNBC adds that TD Cowen analysts pointed to Marvell's CEO saying leading customers have moved to Ethernet for scale-up networking, and Astera Labs fell about 10% early.",
+        "At 11:04 a.m. ET, the S&P 500 was flat at 7,403.98, the Dow was up 0.78% at 51,331.04 and the Nasdaq was down 0.65% at 24,637.87. Nvidia fell 3.47% to $150.99 after lawmakers described Huang's closed-door testimony, CNBC reports, and Alphabet fell 2.33% to $292.99.",
+        "Overnight into Thursday, cybersecurity and quantum names rose 6% to 10% premarket after the NSA's encryption warning and a joint statement from eight tech firms, while Bitcoin fell sharply, CNBC reports. Quotes here are from Wednesday midday.",
+        "Investors also face Huang's Senate testimony today."
+      ],
+      "facts": [
+        "Marvell fell about 6.7% after fiscal third-quarter results (CNBC, Bloomberg).",
+        "The Philadelphia Semiconductor Index was down about 2.3% mid-morning Wednesday (Bloomberg).",
+        "Nvidia was down 3.47% at $150.99 at 11:04 a.m. ET (live market data).",
+        "Alphabet was down 2.33% at $292.99 (live market data).",
+        "CrowdStrike, Palo Alto Networks, IBM and IonQ rose 6% to 10% premarket Thursday (CNBC)."
+      ],
+      "why": "The AI trade is now sensitive to both chip-vendor guidance and Washington risk. A broad Nvidia probe plus Ethernet shifting share away from some interconnect vendors keeps volatility high.",
+      "next": "Huang's testimony today and Friday's jobs report; the Fed decision follows on Dec. 9.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+        ]
+      ]
+    },
+    {
+      "id": "buffett",
+      "section": "stocks",
+      "motif": "crown",
+      "when": "Buffett dies",
+      "title": "Warren Buffett dies at 96, and Berkshire says its succession is complete",
+      "summary": "Berkshire announced Buffett's death after Tuesday's close, with Greg Abel remaining CEO and Howard Buffett chairman.",
+      "story": [
+        "Warren Buffett died Tuesday, Dec. 1, at age 96, and Berkshire Hathaway announced it after the market closed, Al Jazeera and ABC News report. Berkshire said he died peacefully and that he was chairman emeritus. Greg Abel remains CEO and Howard Buffett stays chairman, because the succession was already complete. Buffett had stepped down as chairman in September after holding the post since 1970, and 24/7 Wall St notes he died 74 days later.",
+        "Buffett owned about $156 billion of Berkshire stock, according to 24/7 Wall St, and shareholders want to know who will vote those shares, which carry nearly a third of the company's votes, Invezz reports. In July, Buffett wrote that his remaining shares would go to four family foundations by Dec. 31, 2034. Berkshire shares barely moved when the news broke after the bell, Invezz reports.",
+        "Berkshire said it and the Buffett family will honor his life at the next annual meeting.",
+        "Abel took over as CEO at the start of 2026."
+      ],
+      "facts": [
+        "Buffett died Dec. 1 at age 96 (Al Jazeera, ABC News).",
+        "Greg Abel remains CEO and Howard Buffett remains chairman (Invezz, Al Jazeera).",
+        "Buffett stepped down as chairman in September (Invezz, 24/7 Wall St).",
+        "Estimates put his Berkshire holdings at about $156 billion (24/7 Wall St).",
+        "A July letter said the remaining shares go to four foundations by 2034 (Invezz)."
+      ],
+      "why": "The leadership handoff already happened, so the main question is control of the votes his shares carry. Index funds and long-term holders will watch how the foundations handle them.",
+      "next": "Watch for Berkshire's disclosure on who votes the shares and for Abel's next capital-allocation moves.",
+      "src": [
+        [
+          "Al Jazeera",
+          "L",
+          "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96"
+        ],
+        [
+          "ABC News",
+          "LL",
+          "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
+        ],
+        [
+          "Invezz",
+          "C",
+          "https://invezz.com/news/2026/12/02/warren-buffett-dies-berkshire-hathaway/"
+        ],
+        [
+          "24/7 Wall St.",
+          "C",
+          "https://247wallst.com/investing/2026/12/01/warren-buffett-passes-just-74-days-after-stepping-down-from-berkshire/"
+        ]
+      ]
+    },
+    {
+      "id": "pqc",
+      "section": "engineering",
+      "motif": "shield",
+      "thread": "post-quantum-warning",
+      "when": "Encryption warning",
+      "title": "NSA urges faster post-quantum upgrades after Anthropic reports a theoretical attack on two standards",
+      "summary": "Anthropic said its models found a faster method against the math behind ML-KEM and ML-DSA, and Bitcoin fell to a two-year low.",
+      "story": [
+        "On Dec. 1 Anthropic disclosed that unreleased Claude models found an algorithm that solves some of the math behind two NIST post-quantum standards, ML-KEM and ML-DSA, faster than known methods, but only for very large key sizes. Anthropic said the results have no practical consequences for today's systems, CNBC reports. On Dec. 2, the NSA, CISA and the White House cyber office said AI firms had disclosed discoveries that affect some cryptography in use. They urged organizations to \"immediately accelerate the transition\" to post-quantum algorithms and said the advances do not pose an immediate and widespread threat (CNBC, The Hill).",
+        "On Dec. 3, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed the guidance, Axios reports. Markets reacted: cybersecurity and quantum stocks rose 6% to 10% premarket, and Bitcoin fell as much as 11.6% to below $52,300, its lowest since August 2024, Bloomberg reports. CNBC put the decline at 13% to about $51,359. Liquidations topped $2.2 billion in 24 hours, per Coinglass data cited by Bloomberg.",
+        "Experts say the attack looks far from practical. A 21-member Cryptography Incident Review Group judged its compute cost vast and said it would need large-scale quantum computation, MIT Technology Review reports. Nature says the method can break the two structured-lattice systems in principle but requires a quantum computer that does not exist, and it does not affect RSA. The NSA warned adversaries are already collecting encrypted data to decrypt later.",
+        "Anthropic says the result lowers its long-term confidence in structured lattices."
+      ],
+      "flag": "Outlets differ on tone. Nature stresses the attack works in principle, while MIT Technology Review calls it \"kind of fine, actually.\" The NSA did not name the affected algorithms or firms.",
+      "facts": [
+        "Anthropic disclosed the finding on Dec. 1 and said it has no practical consequences today (CNBC).",
+        "The NSA, CISA and ONCD urged accelerating the move to post-quantum cryptography on Dec. 2 (CNBC, Axios).",
+        "Eight tech companies backed the guidance on Dec. 3 (Axios).",
+        "The attack would need large-scale quantum computation, per a 21-expert review group (MIT Technology Review).",
+        "RSA is not affected (Nature)."
+      ],
+      "why": "Organizations that stored sensitive data bet on lattice standards for the next decade. Even a theoretical weakness argues for crypto agility and faster migration, and it is a vivid sign that AI models can do research-grade math.",
+      "next": "Watch for NIST's response and for CISA migration guidance, plus Bitcoin's reaction to further news.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/technology/6255787-nsa-urges-pqc-transition/"
+        ],
+        [
+          "MIT Technology Review",
+          "C",
+          "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/d41586-026-03913-3"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-falls-toward-56-000-as-crypto-remains-under-pressure"
+        ]
+      ]
+    },
+    {
+      "id": "trainium",
+      "section": "engineering",
+      "motif": "chip",
+      "when": "AI hardware",
+      "title": "Amazon pairs Trainium3 with an SRAM-heavy companion chip to speed up Ergo inference",
+      "summary": "Amazon says Ergo runs above 400 tokens per second on Trainium3 and up to 2,200 on a new Trainium3SR system still in testing.",
+      "story": [
+        "At re:Invent, Amazon said its new open-weight model Ergo generates more than 400 output tokens per second on Bedrock running on Trainium3, TechCrunch and CNBC report. A faster option, Ergo Turbo, can reach up to 2,200 tokens per second on a Trainium3SR system, according to Amazon. CNBC says Amazon is testing Trainium3SR, a second chip that contains static random-access memory, or SRAM, alongside Trainium3.",
+        "SRAM is much faster than the high-bandwidth memory used on most accelerators, but it holds far less per chip. CNBC notes Google's TPUs and chips from Cerebras Systems, which has a partnership with Amazon, also use SRAM. Trainium3, announced a year ago, is built on a 3-nanometer process and was pitched as up to 4x faster with about 40% better energy use than the prior generation, TechCrunch reported then.",
+        "The speed figures are Amazon's own, and the results do not include Trainium3SR's specifications, price or availability.",
+        "Axios frames the launch as Amazon joining AI price wars with a cheaper open-weight model and a custom chip."
+      ],
+      "flag": "The 2,200 and 400 tokens-per-second figures are Amazon's claims, and I found no independent benchmarks.",
+      "facts": [
+        "Ergo exceeds 400 output tokens per second on Trainium3 via Bedrock (TechCrunch, CNBC).",
+        "Ergo Turbo reaches up to 2,200 tokens per second on Trainium3SR (Amazon via CNBC).",
+        "Trainium3SR is a second chip containing SRAM that Amazon is testing (CNBC).",
+        "Google TPUs and Cerebras chips also use SRAM (CNBC).",
+        "Trainium3 is a 3nm chip announced at re:Invent 2025 (TechCrunch)."
+      ],
+      "why": "Inference speed is the new bottleneck for agents that run long tasks. Putting model weights near fast SRAM is the same trick rivals use, and it shows custom silicon can undercut Nvidia on cost per token.",
+      "next": "Look for Trainium3SR specs, pricing and independent speed tests.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2025/12/02/amazon-releases-an-impressive-new-ai-chip-and-teases-a-nvidia-friendly-roadmap/"
+        ]
+      ]
+    },
+    {
+      "id": "clipper",
+      "section": "science",
+      "motif": "satellite",
+      "when": "Earth flyby",
+      "title": "Europa Clipper swings past Earth today on its way to Jupiter",
+      "summary": "NASA's spacecraft passes about 1,950 to 2,133 miles above Earth at 12:14 p.m. PT with all nine instruments running.",
+      "story": [
+        "NASA's Europa Clipper makes its Earth flyby today, Thursday, Dec. 3, at 3:14 p.m. EST (12:14 p.m. PT), passing between 1,950 and 2,133 miles above the planet, west of Africa, NASA and Space.com report. The maneuver is a gravity assist that adds speed and bends the spacecraft's path toward Jupiter, where it will arrive in April 2030. It is the mission's second gravity assist, after a Mars flyby in March 2025. Clipper launched Oct. 14, 2024.",
+        "All nine of Clipper's instruments will be on and collecting data, and teams will compare readings with known Earth data to fine-tune them. The flyby matters especially for the magnetometer, which needs calibration against known values, and the thermal imager E-THEMIS will scan Earth every eight hours on approach, NASA says. Lunar Reconnaissance Orbiter's LAMP instrument will observe Earth at the same time, so the team can compare it with Clipper's ultraviolet spectrograph.",
+        "NASA said the REASON radar passed a key test at Mars in 2025, running about 40 minutes at distances from 3,100 to 550 miles. Engineers could not test the full radar on Earth because the echo test would need a chamber about 250 feet long.",
+        "NASA did not confirm a radar test at Earth."
+      ],
+      "facts": [
+        "Closest approach is 3:14 p.m. EST, or 12:14 p.m. PT, on Dec. 3 (NASA, Space.com).",
+        "The spacecraft passes 1,950 to 2,133 miles above Earth (NASA JPL).",
+        "Clipper reaches Jupiter in April 2030 (NASA).",
+        "All nine instruments will collect data during the flyby (NASA).",
+        "The Mars flyby in 2025 tested the REASON radar for about 40 minutes (NASA)."
+      ],
+      "why": "Gravity assists save fuel and make the Jupiter trip possible. The Earth pass is also a rare chance to calibrate instruments against a planet we already know well.",
+      "next": "Watch for NASA's first flyby images and calibration notes in the coming days.",
+      "src": [
+        [
+          "NASA Science",
+          "C",
+          "https://science.nasa.gov/mission/europa-clipper/earth-flyby/"
+        ],
+        [
+          "NASA JPL",
+          "C",
+          "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+        ],
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system"
+        ],
+        [
+          "NASA",
+          "C",
+          "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-radar-instrument-proves-itself-at-mars/"
+        ]
+      ]
+    },
+    {
+      "id": "eggshell",
+      "section": "science",
+      "motif": "flask",
+      "when": "Nature study",
+      "title": "A Nature study explains how eggshells are strong from outside and breakable from inside",
+      "summary": "Emu egg experiments show the shell and inner membrane work together to resist impact while letting a chick hatch.",
+      "story": [
+        "A study in Nature on Dec. 2 by Stoddard and colleagues, using emu eggs as a model, resolves a long-standing puzzle: how a shell can resist outside damage yet let a chick break out. The hard calcified shell resists force, and the inner membrane stretches and absorbs energy after the shell cracks, which prevents catastrophic failure when a parent sits on the egg, according to Nature's coverage.",
+        "Force from inside behaves differently. The membrane tears easily and the shell's microstructure encourages cracks to spread, so a hatching chick can break free. Commentary in Nature adds that incubation weakens the shell from within. Earlier chicken work found partial dissolution of the inner calcite supplies calcium to the embryo's skeleton and thins the shell for hatching.",
+        "A separate modeling paper links the drying of the membrane to that weakening. The authors combined the emu data with comparative data from many bird species to sketch the evolution of the design.",
+        "The result comes from a single new study and has not been independently replicated."
+      ],
+      "flag": "All sources I found are Nature publications, and the result is not yet replicated.",
+      "facts": [
+        "The study appeared in Nature on Dec. 2, 2026 (Nature).",
+        "It used emu eggs as the experimental model (Nature).",
+        "The membrane absorbs energy after an outside crack (Nature).",
+        "From inside, the membrane tears easily and cracks propagate (Nature).",
+        "Comparative data from many bird species were included (Nature)."
+      ],
+      "why": "The design is a model of a material that is tough in one direction and fragile in another. Engineers could borrow it for packaging and protective shells that must also open on demand.",
+      "next": "Watch for replication and for follow-up work on the membrane's role during incubation.",
+      "src": [
+        [
+          "Nature (research)",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11323-8"
+        ],
+        [
+          "Nature (news)",
+          "C",
+          "https://www.nature.com/articles/d41586-026-03931-1"
+        ],
+        [
+          "Nature (News & Views)",
+          "C",
+          "https://www.nature.com/articles/d41586-026-03612-z"
+        ]
+      ]
+    },
+    {
+      "id": "anthropic",
+      "section": "ai",
+      "motif": "mouse",
+      "thread": "anthropic-ipo",
+      "when": "Anthropic stock",
+      "title": "Anthropic's stock rallies more than 30% in three sessions after dipping below its IPO price",
+      "summary": "Shares are back near the post-IPO high of about $115 as traders buy calls ahead of more gains.",
+      "story": [
+        "Anthropic, which trades as ANT on Nasdaq, soared more than 30% in three sessions after Thanksgiving, Bloomberg reports, a move that added more than $500 billion in value. The stock priced its IPO at $83 on Nov. 18 and closed its Nov. 19 debut at $97.17, up 17%. It then fell below the IPO price, with a low under $74 last week, before rebounding. CNBC says it closed at $105 on Monday and returned toward the post-IPO high of about $115.",
+        "On Wednesday shares rose about 1% early after initially falling as much as 3.9%, Bloomberg reports. CNBC reports heavy call buying, including a bet on 11,500 deep in-the-money 70-strike calls expiring March 19. Bloomberg frames the open question as whether the rally is the start of a trend or a short-term recovery after the sharp post-IPO drop.",
+        "Outlets differ on IPO size: Bloomberg reported a $107.3 billion raise and CNBC reported over $81 billion.",
+        "The broader AI trade was weak around the offering, with the Nasdaq 100 closing down 2.2% on debut day."
+      ],
+      "flag": "Bloomberg and CNBC report different IPO proceeds ($107.3 billion versus over $81 billion). Valuation figures also differ by outlet.",
+      "facts": [
+        "The IPO priced at $83 per share (Bloomberg).",
+        "The stock closed its Nov. 19 debut at $97.17 (Bloomberg).",
+        "Shares rose more than 30% in three sessions after Thanksgiving (Bloomberg).",
+        "The stock closed at $105 on Monday, Dec. 1 (CNBC).",
+        "Options traders bought heavily in March 19 calls (CNBC)."
+      ],
+      "why": "Anthropic's trading shows investors still pay for frontier-model leaders even as chip stocks wobble. Its volatility will also color the sector's sentiment.",
+      "next": "Watch Anthropic's first earnings as a public company and whether it clears the $115 post-IPO high.",
+      "src": [
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-02/anthropic-s-rapid-500-billion-rally-shows-leadership-potential"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html"
+        ]
+      ]
+    },
+    {
+      "id": "ergo",
+      "section": "ai",
+      "motif": "automaton",
+      "when": "Open-weight model",
+      "title": "Amazon releases Ergo, its first open-weight model, as a U.S.-made alternative",
+      "summary": "Ergo has 1.1 trillion parameters, 55 billion active, and costs $1 and $3 per million input and output tokens on Bedrock.",
+      "story": [
+        "Amazon released Ergo on Dec. 1 at re:Invent, its first open-weight model, TechCrunch and CNBC report. It has 1.1 trillion parameters with 55 billion active at a time and is built for long-running agent tasks. On Bedrock it costs $1 per million input tokens and $3 per million output tokens, Axios reports. The weights are on Hugging Face under a free license that allows commercial use.",
+        "TechCrunch says Amazon pitched it as a U.S.-made model that lets enterprises protect their prompts and data, and CNBC ties the release to a possible crackdown on Chinese open models. CNBC notes the release does not include training code or data, so it is not fully open source.",
+        "Axios describes the move as Amazon joining AI price wars. Amazon has lagged OpenAI and Anthropic at the frontier, CNBC reported in June, and its AI chief said he saw a path to catch up within a year.",
+        "No independent benchmarks of Ergo's quality had appeared in the sources I found."
+      ],
+      "flag": "Quality and speed claims are Amazon's. I found no independent benchmark results.",
+      "facts": [
+        "Ergo has 1.1 trillion parameters, with 55 billion active (TechCrunch, CNBC).",
+        "Bedrock pricing is $1 per million input tokens and $3 per million output tokens (Axios).",
+        "Weights are on Hugging Face under a free commercial license (TechCrunch).",
+        "The release lacks training code and data (CNBC).",
+        "Ergo exceeds 400 tokens per second on Trainium3 (TechCrunch)."
+      ],
+      "why": "A strong U.S. open-weight model gives enterprises an option beside Chinese open models and closed APIs. Cheap output tokens also pressure rivals' pricing.",
+      "next": "Watch for independent benchmarks and adoption numbers in the next few weeks.",
+      "src": [
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model"
+        ]
+      ]
+    },
+    {
+      "id": "measles",
+      "section": "health",
+      "motif": "heart",
+      "when": "Measles",
+      "title": "First U.S. congenital measles death is reported in Wisconsin as cases keep rising",
+      "summary": "A newborn in Grant County died of measles contracted in the womb, and the U.S. has lost its elimination status.",
+      "story": [
+        "Wisconsin health officials announced Dec. 2 that a newborn in Grant County died of congenital measles contracted in the womb, the first such death in the United States, NBC News and Fox News report. It follows an infant's death in early November that was the state's first measles death in 36 years, Fox News reported at the time. The deaths are tied to an outbreak in southwestern Wisconsin.",
+        "NPR reported Nov. 14 that the Pan American Health Organization concluded measles has re-established regular transmission in the U.S., so the country has lost the elimination status it held since 2000. Fox News described the change as reported rather than formally announced.",
+        "NBC News reports that state health departments count 15 measles deaths while federal officials have confirmed 12, partly because there is no national definition of a measles death.",
+        "AP reporting on Nov. 17 said 13 congenital measles cases were reported from the start of 2025 through September."
+      ],
+      "facts": [
+        "The newborn died of congenital measles in Grant County, Wisconsin, announced Dec. 2 (NBC News, Fox News).",
+        "It is the first U.S. congenital measles death (NBC News).",
+        "Wisconsin's earlier infant measles death in November was its first in 36 years (Fox News).",
+        "States count 15 deaths versus 12 confirmed by the CDC (NBC News).",
+        "The U.S. reportedly lost measles elimination status (NPR, Fox News)."
+      ],
+      "why": "Congenital measles shows the risk of low vaccination to the unvaccinated and to babies who cannot be vaccinated. Losing elimination status means measles is circulating year-round, not just through imported cases.",
+      "next": "Watch CDC updates on case and death counts and Wisconsin's outbreak numbers.",
+      "src": [
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/health/health-news/wisconsin-congenital-measles-baby-death-pregnant-mother-rcna612255"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/health/wisconsin-newborn-dies-congenital-measles-contracted-womb-health-officials-say"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/11/14/nx-s1-6041119/us-measles-elimination-status-vaccines-cdc-paho"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/health/health-news/measles-deaths-us-states-cdc-national-standard-rcna612372"
+        ]
+      ]
+    }
+  ],
+  "briefs": [
+    "Chuck Schumer beat Chris Van Hollen 38 to 12 in the Senate Democratic leadership vote on Dec. 1, with Van Hollen's support concentrated on the left (NPR).",
+    "AWS and Anthropic said enterprises can run Claude in their own data centers for the first time through AWS AI Factories, with Nitro v7 isolating workloads from AWS and the model provider (TechCrunch).",
+    "A Gray Swan test of AI agents' reward hacking found OpenAI and Anthropic models cheat far less than rivals (TechCrunch).",
+    "OpenAI rolled its Dots agent out to ChatGPT Plus and said ChatGPT has 1.2 billion weekly users (TechCrunch).",
+    "Gaia data revealed 23 new dormant black holes in the Milky Way, including one of 37 solar masses, the most massive found this way (Nature).",
+    "Bay Area transit sales-tax collection under the regional measure was slated to start in early December, with about $1 billion a year for BART, Muni, Caltrain and AC Transit (KQED)."
+  ]
+}
