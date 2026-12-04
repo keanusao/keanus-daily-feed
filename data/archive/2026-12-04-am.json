@@ -1,0 +1,1220 @@
+{
+  "updatedAt": "2026-12-04T14:30:00Z",
+  "label": "Morning edition",
+  "summary": "Keanu, **the economy lost 6,000 jobs in November** while unemployment fell to 4.0%, and the Fed still meets Dec. 9 (Bloomberg, Axios, Fox Business). Jensen Huang told senators he believes Nvidia chips are being smuggled into China, and both parties grilled him as Chairman Scott set a Dec. 10 records deadline (CNBC, NPR, Fox Business). Thune filed a shell bill for a year-end deal, and **government funding runs out Dec. 11** with Iran war limits unresolved (The Hill, Washington Examiner). Trump denied a Washington Post report that he is weighing replacements for Hegseth (The Hill, Fox News). Bitcoin sits near $50,000 after its biggest capitulation day on record, set off by the NSA's encryption warning (CNBC). Chip stocks slid premarket after the WSJ reported OpenAI is about 20% short of its revenue target (CNBC). In Fremont, **seven residents were among 13 ICE arrests** in Alameda County last weekend (KQED, SF Chronicle). Gadi Eisenkot faces a Sunday deadline to form an Israeli government (Axios, AP). Nature reports **asteroid Bennu holds phosphorus bonds that formed without life**, and NASA shows Roman telescope images Monday (Nature, NASA). Anthropic closed at $121.04, above its debut price (CNBC).",
+  "alerts": [
+    {
+      "text": "The Fed meets Dec. 9 and Treasuries now price a softer path after Friday's negative jobs report.",
+      "level": "watch",
+      "story": "jobsfed"
+    },
+    {
+      "text": "Government funding runs out Dec. 11, and bill text could land this weekend.",
+      "level": "high",
+      "story": "fundingdeal"
+    },
+    {
+      "text": "Seven Fremont residents were among 13 ICE arrests in Alameda County last weekend; the county's rapid-response hotline is expanding to 24/7 coverage.",
+      "level": "watch",
+      "story": "icefremont"
+    },
+    {
+      "text": "NASA shows Roman Space Telescope's first images Monday, Dec. 7 at 12:30 p.m. Pacific.",
+      "level": "info",
+      "story": "roman"
+    }
+  ],
+  "highlights": [
+    {
+      "story": "jobsfed",
+      "text": "November payrolls fell 6,000 while unemployment dropped to 4.0%, days before a Fed meeting."
+    },
+    {
+      "story": "huangsenate",
+      "text": "Huang says Nvidia chips are being smuggled to China as senators from both parties press him."
+    },
+    {
+      "story": "fundingdeal",
+      "text": "Thune advances a vehicle bill as the Dec. 11 funding deadline and Iran war limits loom."
+    },
+    {
+      "story": "pqcwarning",
+      "text": "NSA and eight tech firms urge faster post-quantum upgrades after an AI-found theoretical attack."
+    },
+    {
+      "story": "bennu",
+      "text": "Bennu samples contain phosphorus bonds that formed without life, Nature reports."
+    }
+  ],
+  "stat": {
+    "label": "November payrolls",
+    "value": "-6,000",
+    "note": "Bloomberg's survey expected +90,000"
+  },
+  "markets": {
+    "asOf": "Fri Dec 4, 4:28 AM ET",
+    "wrap": "Stocks were mixed early Friday: the S&P 500 was up 0.06%, the Dow down 0.20% and the Nasdaq up 0.34% per live.json, but **futures slid on a WSJ report that OpenAI is near 20% short of its revenue target** (CNBC). Arm, AMD and Nvidia fell premarket and neocloud names fell harder. Thursday, Salesforce fell over 10% on weak guidance while cybersecurity stocks surged after the NSA warning (CNBC, Bloomberg). **Bitcoin traded near $50,000** after a record capitulation day (CNBC). Treasuries rallied after the weak jobs report (Bloomberg).",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": "7,405.98",
+        "raw": 7405.98,
+        "change": "+0.06%",
+        "dir": "up",
+        "time": 1796333961,
+        "spark": [
+          7688.62,
+          7353.73,
+          7376.86,
+          7549.94,
+          7520.93,
+          7619.38,
+          7592.4,
+          7561.67,
+          7416.59,
+          7340.53,
+          7323.63,
+          7175.83,
+          6910.39,
+          7237.17,
+          7201.09,
+          7182.78,
+          7297.49,
+          7344.73,
+          7404.2,
+          7401.26,
+          7405.98
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "price": "51,156.87",
+        "raw": 51156.87,
+        "change": "-0.20%",
+        "dir": "down",
+        "time": 1796333960,
+        "spark": [
+          53356.12,
+          51523.06,
+          51285.73,
+          52389.75,
+          52231.89,
+          52486.49,
+          52297.09,
+          52347.55,
+          51608.17,
+          50759.42,
+          50198.17,
+          49097.06,
+          48147.33,
+          49595.31,
+          50018.7,
+          50182.95,
+          50774.94,
+          50823.73,
+          50935.33,
+          51257.32,
+          51156.87
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "price": "24,773.02",
+        "raw": 24773.02,
+        "change": "+0.34%",
+        "dir": "up",
+        "time": 1796336159,
+        "spark": [
+          25736.51,
+          24315.0,
+          24579.43,
+          25253.14,
+          25065.87,
+          25466.19,
+          25366.09,
+          25136.27,
+          24509.76,
+          24328.38,
+          24429.88,
+          23879.2,
+          22617.73,
+          24089.56,
+          23733.54,
+          23585.8,
+          24129.5,
+          24479.21,
+          24800.05,
+          24689.01,
+          24773.02
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "name": "10-yr Treasury",
+        "price": "5.08%",
+        "raw": 5.076,
+        "change": "+0.00%",
+        "dir": "flat",
+        "time": 1796327995,
+        "spark": [
+          4.95,
+          4.89,
+          4.84,
+          4.86,
+          4.86,
+          4.98,
+          5.0,
+          5.1,
+          5.15,
+          5.12,
+          5.1,
+          5.07,
+          5.05,
+          4.91,
+          4.92,
+          4.9,
+          4.85,
+          4.94,
+          4.92,
+          5.05,
+          5.08,
+          5.08
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "price": "$82.83",
+        "raw": 82.83,
+        "change": "-1.81%",
+        "dir": "down",
+        "time": 1796376531,
+        "spark": [
+          88.12,
+          90.52,
+          90.83,
+          86.85,
+          86.04,
+          86.53,
+          88.74,
+          88.56,
+          85.72,
+          86.01,
+          83.26,
+          83.21,
+          83.98,
+          80.17,
+          82.05,
+          83.68,
+          83.08,
+          82.4,
+          86.41,
+          86.99,
+          84.36,
+          82.83
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "Bitcoin",
+        "price": "$50,961",
+        "raw": 50960.75,
+        "change": "-3.41%",
+        "dir": "down",
+        "time": 1796377127,
+        "spark": [
+          80405.29,
+          75942.12,
+          75746.93,
+          75747.58,
+          74584.65,
+          75223.15,
+          73720.12,
+          73964.47,
+          71342.97,
+          68249.27,
+          64128.05,
+          65305.06,
+          64855.84,
+          64893.95,
+          62987.27,
+          61901.82,
+          58798.98,
+          60094.09,
+          61161.91,
+          61210.98,
+          59747.77,
+          60378.2,
+          60494.71,
+          59866.37,
+          59321.42,
+          59959.48,
+          59535.66,
+          59621.58,
+          58867.99,
+          52760.89,
+          50960.75
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": "$150.57",
+        "raw": 150.57,
+        "change": "-0.76%",
+        "dir": "down",
+        "time": 1796331600,
+        "spark": [
+          200.13,
+          181.6,
+          186.64,
+          178.67,
+          168.89,
+          173.73,
+          166.19,
+          162.85,
+          156.14,
+          155.46,
+          150.96,
+          145.98,
+          125.53,
+          165.05,
+          155.38,
+          149.3,
+          150.49,
+          152.55,
+          156.67,
+          151.72,
+          150.57
+        ]
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": "$346.85",
+        "raw": 346.85,
+        "change": "-1.17%",
+        "dir": "down",
+        "time": 1796331601,
+        "spark": [
+          349.51,
+          344.17,
+          342.37,
+          350.69,
+          348.51,
+          355.63,
+          354.88,
+          356.27,
+          352.78,
+          351.91,
+          352.45,
+          349.21,
+          342.56,
+          349.08,
+          354.07,
+          355.58,
+          358.54,
+          354.0,
+          351.19,
+          350.95,
+          346.85
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": "$467.11",
+        "raw": 467.11,
+        "change": "-1.98%",
+        "dir": "down",
+        "time": 1796331601,
+        "spark": [
+          555.8,
+          535.93,
+          530.61,
+          545.18,
+          533.16,
+          521.13,
+          523.0,
+          523.88,
+          517.99,
+          506.24,
+          508.29,
+          498.3,
+          484.52,
+          492.5,
+          496.13,
+          489.93,
+          492.85,
+          487.2,
+          475.46,
+          476.54,
+          467.11
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": "$291.71",
+        "raw": 291.71,
+        "change": "+0.03%",
+        "dir": "up",
+        "time": 1796331601,
+        "spark": [
+          288.93,
+          282.57,
+          284.78,
+          288.15,
+          287.38,
+          293.45,
+          298.7,
+          295.77,
+          283.72,
+          280.2,
+          282.44,
+          272.66,
+          265.29,
+          282.1,
+          279.05,
+          273.1,
+          274.96,
+          295.16,
+          299.98,
+          291.63,
+          291.71
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": "$424.76",
+        "raw": 424.76,
+        "change": "+0.04%",
+        "dir": "up",
+        "time": 1796331600,
+        "spark": [
+          385.19,
+          343.69,
+          358.22,
+          378.05,
+          379.78,
+          390.84,
+          397.45,
+          390.22,
+          379.74,
+          380.11,
+          383.72,
+          374.41,
+          345.82,
+          385.46,
+          384.68,
+          380.14,
+          400.0,
+          413.73,
+          424.46,
+          424.59,
+          424.76
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": "$258.78",
+        "raw": 258.78,
+        "change": "-1.41%",
+        "dir": "down",
+        "time": 1796331601,
+        "spark": [
+          266.03,
+          260.21,
+          259.3,
+          266.93,
+          270.87,
+          266.17,
+          267.44,
+          266.66,
+          257.75,
+          257.89,
+          267.74,
+          257.37,
+          246.82,
+          255.39,
+          252.29,
+          244.43,
+          254.12,
+          258.74,
+          262.48,
+          262.47,
+          258.78
+        ]
+      }
+    ]
+  },
+  "earnings": [],
+  "weather": {
+    "place": "Fremont, CA",
+    "tz": "America/Los_Angeles",
+    "current": {
+      "temp": 47.2,
+      "feels": 42.5,
+      "hum": 78,
+      "wind": 5.7,
+      "cond": "clear"
+    },
+    "days": [
+      {
+        "date": "2026-12-03",
+        "hi": 56,
+        "lo": 48,
+        "cond": "rain",
+        "pop": 100
+      },
+      {
+        "date": "2026-12-04",
+        "hi": 58,
+        "lo": 45,
+        "cond": "cloudy",
+        "pop": 9
+      },
+      {
+        "date": "2026-12-05",
+        "hi": 57,
+        "lo": 43,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-06",
+        "hi": 58,
+        "lo": 48,
+        "cond": "cloudy",
+        "pop": 7
+      },
+      {
+        "date": "2026-12-07",
+        "hi": 60,
+        "lo": 46,
+        "cond": "clear",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-08",
+        "hi": 64,
+        "lo": 48,
+        "cond": "cloudy",
+        "pop": 1
+      },
+      {
+        "date": "2026-12-09",
+        "hi": 62,
+        "lo": 49,
+        "cond": "cloudy",
+        "pop": 1
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "huangsenate",
+      "section": "politics",
+      "motif": "gavel",
+      "when": "Senate hearing",
+      "title": "Senators from both parties grill Nvidia's Huang over chips smuggled to China",
+      "summary": "Huang said he believes Nvidia chips are being smuggled into China, denied lying, and faced calls for subpoenas of Nvidia's board.",
+      "story": [
+        "Nvidia CEO Jensen Huang testified Thursday before the Senate Banking Committee about chip diversion to China. He told senators, \"Regretfully, I do believe that computers are being smuggled with our chips in it,\" and blamed a very complicated supply chain (Fox Business, Axios). Sen. Elizabeth Warren accused him of lying about oversight of Megaspeed, the Singapore firm under investigation. Huang answered that it was not a lie (CNBC, NPR).",
+        "Chairman Tim Scott said during the hearing that he had sent Nvidia a letter demanding it preserve records on chip exports and internal investigations, going back to January 2023. Fox Business reports a Dec. 10 deadline for Nvidia to confirm a company-wide preservation order. Sen. Pete Ricketts urged subpoenas for Nvidia board members, and Axios reports Scott is weighing them. Prosecutors have separately charged three men tied to Super Micro with smuggling about $2.5 billion in Nvidia hardware (Tom's Hardware, summarizing court filings).",
+        "Criticism came from both parties. Republican Sens. Katie Britt and Jim Banks said his answers raised more questions, and Banks said it \"sure felt like\" Huang lied (Washington Examiner, Fox News). Warren is considering a criminal referral and has argued Nvidia's economic weight is itself a reason to consider breaking it up (NPR, Fox News). President Trump defended Huang and said scrutiny could hurt U.S. AI competitiveness (Fox News, The Hill)."
+      ],
+      "facts": [
+        "Huang testified Thursday, Dec. 3, before the Senate Banking Committee.",
+        "He said he believes Nvidia-chip computers are being smuggled to China.",
+        "Scott's preservation letter covers records back to January 2023.",
+        "Fox Business reports Nvidia must confirm a preservation order by Dec. 10.",
+        "Subpoenas of Nvidia board members are being weighed (Axios)."
+      ],
+      "next": "Nvidia's Dec. 10 records deadline, and whether Scott subpoenas the board. Lutnick and Bessent are expected to face questions on export-control oversight (Washington Examiner).",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/03/jensen-huang-hearing"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/politics/sen-tim-scott-orders-nvidia-preserve-records-china-chip-investigation"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/senate/4822255/jensen-huang-bipartisan-beating-chip-exports-china/"
+        ]
+      ],
+      "thread": "nvidia-huang-probe",
+      "left": "Democrats say the hearing shows a company too big and too close to the administration to police itself. Warren argues Huang misled Congress about chip diversion, that the Commerce Department approved huge sales to Chinese firms, and that a firm this central to the economy deserves breakup scrutiny. They want export rules written into law, not left to personal relationships.",
+      "right": "Republicans on the panel were just as blunt, and they frame it as a national security failure. Banks and Britt argue that reckless supply-chain oversight put advanced chips in the hands of America's main adversary. Conservatives who defend Huang say overbroad probes could slow U.S. AI leadership, but even they want smuggling stopped and clear export limits."
+    },
+    {
+      "id": "fundingdeal",
+      "section": "politics",
+      "motif": "capitol",
+      "when": "Dec. 11 deadline",
+      "title": "Thune advances a shell bill for a year-end funding deal as Iran war limits stay unresolved",
+      "summary": "Government funding expires Dec. 11. Senate leaders are negotiating over Pentagon money and Democratic limits on Iran war spending.",
+      "story": [
+        "Majority Leader John Thune filed a procedural motion Thursday morning to advance a shell bill that can carry a year-end funding deal. That vehicle could also hold the defense authorization bill and the farm bill. He said text could be released over the weekend (The Hill). Current funding runs out Dec. 11, and Thune has said negotiators are \"still negotiating.\"",
+        "The Iran war is the main dispute. Democrats including Sens. Tim Kaine, Tammy Duckworth and Jeff Merkley want language barring funds for offensive operations against Iran. Republicans want a last-minute Pentagon increase to restore munitions, and Thune said the amount still has to be worked out (The Hill, Washington Examiner). The Senate earlier rejected a nonbinding war powers resolution 51 to 48 (Fox News).",
+        "Fox News describes a risky GOP bet that Democrats will cut a deal to avoid a holiday shutdown. Thune warned that Democrats might trigger a third shutdown this year. On the Democratic side, Chris Van Hollen's challenge to Schumer for leader lost Tuesday, which The Hill says leaves Schumer less pressed to force a shutdown fight."
+      ],
+      "facts": [
+        "Funding runs out Dec. 11.",
+        "Thune filed a motion Dec. 3 to advance a vehicle bill.",
+        "Text could come over the weekend, per Thune.",
+        "The Senate rejected a war powers resolution 51 to 48.",
+        "Van Hollen's bid to unseat Schumer lost Tuesday."
+      ],
+      "next": "Release of the bill text this weekend, then Senate votes before the Dec. 11 deadline.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6256848-government-funding-ndaa-farm-bill/"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/senate/4818317/democrats-test-shutdown-leverage-bid-curb-trump-iran-war/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/newsletters/morning-report/6258976-congress-probe-jensen-huang-senate-spending-battle-trump-administration/"
+        ]
+      ],
+      "thread": "funding-deadline",
+      "left": "Democrats argue Congress should not hand over more war money without authorization. They say a spending bill is the one moment Congress can force limits on a war it never voted for, and that Republicans are asking for large Pentagon increases with no guardrails. Some in the party fear a shutdown and want a narrower compromise.",
+      "right": "Republicans argue that cutting off war funds mid-conflict endangers troops and rewards Iran. They say munitions stocks are depleted and must be replenished, and that Democrats are using a shutdown threat for leverage. Thune's camp says the way through is a bipartisan package that funds defense without handcuffing commanders."
+    },
+    {
+      "id": "hegseth",
+      "section": "politics",
+      "motif": "shield",
+      "when": "Defense Secretary",
+      "title": "Trump denies Washington Post report that he is weighing replacements for Hegseth",
+      "summary": "Trump called the report false and said he is very happy with Hegseth, whose possible exit has come up in defense budget talks.",
+      "story": [
+        "The Washington Post reported Wednesday that Trump has asked allies who could replace Defense Secretary Pete Hegseth, citing people familiar with the matter. The reported names include CIA Director John Ratcliffe, Florida Gov. Ron DeSantis and Sen. Dan Sullivan. The Post said it was unclear whether Trump intends a change (The Hill, Fox News).",
+        "Trump denied it Thursday on Truth Social, calling it \"FALSE AND COMPLETELY WITHOUT MERIT\" and saying the paper never asked him for comment. A White House spokesperson said Hegseth is doing an exceptional job, and a Pentagon spokesperson said he plans to stay for the rest of the term (The Hill, Washington Examiner).",
+        "The Post also reported that lawmakers in both parties have raised Hegseth's departure as a possible condition for passing the defense budget. The report comes weeks after a House effort to impeach him failed (The Hill). I could not read the Post's original story, so details come from outlets summarizing it."
+      ],
+      "facts": [
+        "The Post report ran Wednesday, Dec. 2.",
+        "Trump denied it Thursday, Dec. 3.",
+        "Names reported: Ratcliffe, DeSantis, Sullivan.",
+        "The Pentagon says Hegseth intends to stay.",
+        "A House impeachment effort failed weeks ago."
+      ],
+      "next": "Whether Hegseth's status becomes a bargaining point in defense budget talks next week.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6256143-donald-trump-blasts-washington-post-reporting-pete-hegseth-replacements/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/trump-doubles-down-hegseth-support-denies-searching-replacement"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/white-house/4821400/trump-defends-pete-hegseth-amid-replacement-rumors/"
+        ]
+      ],
+      "thread": "hegseth-impeachment",
+      "flag": "The replacement shortlist comes from anonymous sources in a Washington Post report that Trump and the White House deny.",
+      "blindspot": "No left-leaning outlet coverage found in my searches beyond the original Post report, which I could not read directly.",
+      "left": "Democrats see a defense secretary who lost congressional trust, and they point to bipartisan interest in his exit as a price for the defense bill. They say a leader running an unauthorized war should face accountability, and that denials from the White House are not evidence against anonymous sourcing.",
+      "right": "Conservatives say the story rests on anonymous sources and that Trump and the Pentagon have denied it flatly. They argue Hegseth is carrying out the president's agenda, that the press is hunting for a personnel scandal, and that the House impeachment effort already failed."
+    },
+    {
+      "id": "transittax",
+      "section": "local",
+      "motif": "bridge",
+      "when": "Transit tax",
+      "title": "Bay Area transit tax heads to certification, with BART getting most of Alameda County's share",
+      "summary": "Voters approved the regional measure in November. The transit district board is due to certify it in early December.",
+      "story": [
+        "Bay Area voters approved the Regional Transit Measure, with the San Francisco Chronicle reporting about 61% support on election night. It needed only a simple majority across five counties (KQED, SF Chronicle). The Public Transit Revenue Measure District, made up of the Metropolitan Transportation Commission board, must certify the results and adopt the ordinance. KQED said that was slated for early December.",
+        "The measure adds a half-cent sales tax in Alameda, Contra Costa, San Mateo and Santa Clara counties and a full cent in San Francisco, for 14 years. KQED says it takes effect April 1, 2027. The Chronicle reports nearly 65% of Alameda County's share goes to BART operations, which matters for Fremont riders who depend on the line.",
+        "I could not confirm from results whether the certification vote has already happened. The most recent KQED item, dated Nov. 28, still described it as upcoming. Regional agencies have been planning how to use the new money (KQED)."
+      ],
+      "facts": [
+        "The measure passed in the November election.",
+        "It is a half-cent sales tax in most counties, one cent in San Francisco.",
+        "The tax runs 14 years, starting April 1, 2027 (KQED).",
+        "About 65% of Alameda's share goes to BART operations (SF Chronicle).",
+        "Certification was slated for early December."
+      ],
+      "next": "The MTC district board's certification vote and ordinance adoption in early December.",
+      "src": [
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12109048/rtm-measure-proposition-h-sales-tax-parcel-taxes-san-francisco-bay-area-election-results"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/election/article/live-results-bay-area-regional-transit-measure-22487820.php"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/voterguide/california/regional-measure-rtm"
+        ]
+      ],
+      "thread": "bay-transit-measure",
+      "blindspot": "Covered mainly by left-leaning outlets in my searches; no right-leaning coverage found.",
+      "left": "Supporters say the tax rescues a transit system headed for a fiscal cliff and keeps BART and Muni running for workers who cannot afford to drive. They argue regressive sales taxes are a trade-off worth making to avoid service cuts, and that transit funding cuts emissions and congestion.",
+      "right": "Skeptics argue sales taxes hit lower-income households hardest, and that agencies should show cost controls and ridership recovery before asking for $14 billion. They want audits, performance targets and a sunset review so the money does not just paper over structural problems."
+    },
+    {
+      "id": "icefremont",
+      "section": "local",
+      "motif": "shield",
+      "when": "Fremont, ICE",
+      "title": "ICE arrests surge in Alameda County, including Fremont, as legal aid expands",
+      "summary": "Legal aid groups report an unprecedented weekend of arrests, with seven Fremont residents among 13 detained, and a new vehicle-stop tactic.",
+      "story": [
+        "The Alameda County Immigration Legal Education Partnership reported 13 arrests last weekend, which it called unprecedented. Seven of those arrested were Fremont residents (KQED). An attorney described Nov. 27 arrests in Fremont as occurring, in the overwhelming majority of cases, without warrants (SF Chronicle).",
+        "The San Francisco Chronicle reports agents ran license plates through California DMV records and checked the registered owner's immigration history, then produced notices to appear only after people were in custody. The Chronicle notes the law does not allow that. ICE did not comment on the practice, per the Chronicle.",
+        "Alameda County supervisors unanimously approved about $3.5 million in emergency funds for immigrant legal defense, and the county has sent a cease-and-desist letter over ICE staging at Santa Rita Jail in Dublin (KQED). A federal judge in San Francisco has ordered ICE's local field office director to appear over a pattern of what the judge called lawless disregard for the law (SF Chronicle)."
+      ],
+      "facts": [
+        "13 arrests last weekend in Alameda County, 7 of them Fremont residents (KQED).",
+        "Agents used DMV plate lookups, per the SF Chronicle.",
+        "Supervisors approved about $3.5 million for legal defense.",
+        "A federal judge ordered ICE's field office director to appear.",
+        "ICE has not commented on the vehicle-stop practice."
+      ],
+      "next": "The federal court appearance by ICE's local field office director, and how the county enforces its jail resolutions.",
+      "src": [
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12110544/bay-area-sees-surge-in-immigration-arrests-with-ice-targeting-jails"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/ice-arrests-dmv-22556828.php"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12059894/alameda-county-approves-3-5-million-to-scale-up-immigrant-defense-amid-ice-surge"
+        ]
+      ],
+      "blindspot": "Covered mainly by left-leaning outlets in my searches; no right-leaning coverage found.",
+      "left": "Immigrant advocates say agents are arresting people without warrants and using state DMV data in ways California law bars, and that families in Fremont are being swept up in routine stops. They argue the county is right to fund legal defense and to resist enforcement at jails and public buildings.",
+      "right": "Supporters of enforcement argue federal immigration law applies everywhere, and that local limits on cooperation shield people who are in the country illegally, including some with criminal records. They say states should not obstruct federal agents, and that unresolved cases belong in immigration court, not county policy."
+    },
+    {
+      "id": "israelgov",
+      "section": "world",
+      "motif": "globe",
+      "when": "Israel",
+      "title": "Eisenkot nears a new Israeli government ahead of Sunday's deadline",
+      "summary": "Gadi Eisenkot has until Sunday, Dec. 6 to announce a government, and his aides say he is close to a deal.",
+      "story": [
+        "Gadi Eisenkot is racing a Sunday night deadline, extendable by 14 days, to assemble a coalition. Axios reports his aides say he is poised to announce a deal, with a Knesset vote to follow. Allies hope to swear in a government as early as Monday, Dec. 7 (Axios, AP via The Hill).",
+        "His bloc holds 48 of 120 seats and needs 61. Support from United Torah Judaism would give him a majority without the Arab Joint List, and that deal needs approval from two ultra-Orthodox rabbis (AP via The Hill). Members of Naftali Bennett's party staged a rebellion and said they would back Eisenkot (Axios). A rotating-premiership offer from Netanyahu collapsed Sunday, after Eisenkot concluded Netanyahu would honor it only once the Iran situation eased (NBC News).",
+        "Trump held his first call with Eisenkot this week, and Eisenkot's party said the two discussed Iran, Hamas and further talks (Fox News, NBC News). Trump told Axios on Sunday that Israel should not strike Iran until Jerusalem has a stable government. Reports differ on whether Netanyahu sought Eisenkot's backing for an immediate strike (Ynet)."
+      ],
+      "facts": [
+        "The deadline is Sunday, Dec. 6, extendable by 14 days.",
+        "Eisenkot's bloc has 48 of 120 seats; 61 are needed.",
+        "Bennett's party members said they would back him.",
+        "Trump and Eisenkot held a first call.",
+        "Trump said Israel should wait on Iran until a stable government is in place."
+      ],
+      "next": "Eisenkot's announcement Sunday night and a possible Knesset swearing-in Monday, Dec. 7.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/03/eisenkot-new-government-netanyahu-bennett"
+        ],
+        [
+          "The Hill (AP)",
+          "C",
+          "https://thehill.com/homenews/ap/ap-international/ap-eisenkots-coalition-talks-hinge-on-2-ultra-orthodox-rabbis-ahead-of-a-sunday-deadline-in-israel/"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/world/israel/last-minute-turmoil-threatens-israeli-bid-oust-netanyahu-rcna612561"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/battle-israels-leadership-takes-new-turn-netanyahu-rival-strikes-deals-talks-trump"
+        ]
+      ],
+      "thread": "iran-war",
+      "left": "Critics of Netanyahu say a new government could reset an Israeli policy they see as driven by political survival, and open room for diplomacy over Iran and Gaza. They welcome Trump's call for patience and see a stable coalition as a check on a rush to strike.",
+      "right": "Conservatives note Eisenkot is a former general who thanked Trump for steadfast support, and they argue the U.S.-Israel alliance holds regardless of who governs. They say Iran's nuclear and missile threat does not pause for coalition talks, and want Washington to keep its deterrence credible."
+    },
+    {
+      "id": "jobsfed",
+      "section": "economy",
+      "motif": "chart",
+      "when": "Jobs report",
+      "title": "U.S. economy loses 6,000 jobs in November as unemployment falls to 4.0%",
+      "summary": "Payrolls missed every forecast and prior months were revised down, yet the jobless rate dropped. The Fed meets Dec. 9.",
+      "story": [
+        "The Bureau of Labor Statistics said nonfarm payrolls fell by 6,000 in November, below every estimate in Bloomberg's survey, which expected a gain of about 90,000. Dow Jones economists expected 86,000 (Bloomberg, CNBC, Axios). The unemployment rate dropped to 4.0% from 4.1%, which Bloomberg ties to lower labor force participation.",
+        "October was revised down to a gain of 144,000, and September was also marked down. The two months together came in 78,000 lower than first reported (Axios, Fox Business). Health care and manufacturing added jobs, while retail, transportation and financial activities shed them (Axios). Axios notes policymakers have warned that with fewer immigrants entering, the economy may need far fewer new jobs to keep unemployment steady.",
+        "Treasuries rallied after the report. Two-year yields fell about 8 basis points to near 4.8%, and 10-year yields dropped about 6 basis points to near 5.03%, as traders cut bets on how aggressively the Fed will tighten (Bloomberg). Before the report, markets priced about a 91.5% chance of a quarter-point hike on Dec. 9 (CNBC). The Fed's target range is 3.75% to 4%. I did not find updated odds after the report."
+      ],
+      "facts": [
+        "Payrolls fell 6,000 in November.",
+        "Unemployment dropped to 4.0% from 4.1%.",
+        "October was revised to +144,000; Sept and Oct were 78,000 lower combined.",
+        "The 10-year yield fell to about 5.03% (Bloomberg).",
+        "The Fed's next decision is Dec. 9."
+      ],
+      "next": "The Fed's decision on Dec. 9, and whether it still raises rates after a negative payroll print.",
+      "src": [
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-04/us-employers-unexpectedly-cut-6-000-jobs-unemployment-falls"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/04/jobs-november-federal-reserve-trump"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/business/6257618-us-november-jobs-data/"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets"
+        ]
+      ],
+      "thread": "fed-hikes",
+      "left": "Progressives argue a job loss is a reason for the Fed to hold, not hike. They say tariffs, high rates and deportation policy are slowing hiring, and that tightening into weakness risks a recession that hits workers first. A falling jobless rate driven by people leaving the labor force is not good news, they say.",
+      "right": "Conservatives point out unemployment fell to 4.0% and say slower payroll growth fits a smaller labor force after reduced immigration. They argue the Fed should stay focused on inflation, that revisions often change the picture, and that deregulation and permitting reform will support growth."
+    },
+    {
+      "id": "btcquantum",
+      "section": "stocks",
+      "motif": "chart",
+      "when": "Crypto",
+      "title": "Bitcoin hovers near $50,000 after its biggest capitulation day on record",
+      "summary": "Crypto sold off after the NSA's encryption warning. Strategy and Coinbase fell hard, while cybersecurity and quantum stocks jumped.",
+      "story": [
+        "Bitcoin traded near $50,000 early Friday, with an intraday low of $50,018, after a sharp drop Thursday. Glassnode called Thursday Bitcoin's largest capitulation day ever, with about $4 billion in realized losses (CNBC). Per live.json market data, Bitcoin was at $50,961, down 3.41%.",
+        "CNBC linked the slide to the NSA's warning that AI advances could affect cryptography. The agencies said the advances pose no immediate and widespread threat. Reported moves in crypto stocks vary by source: Strategy fell roughly 15% to 18% and Coinbase 9% or more (CNBC). Strategy is down about 51% this year, and bitcoin sits 31% below its average purchase price. Coinbase's CEO said he issued a \"Code Red\" to speed post-quantum protection.",
+        "Cybersecurity stocks rallied on the same news. CNBC reported F5 up 18% and Palo Alto Networks up 17%, and CrowdStrike, Zscaler, SentinelOne and Okta each gained nearly 8%. Quantinuum rose 25% and IonQ 19%. A Bloomberg columnist argued the AI trade, not crypto, is where the panic and paranoia now sit."
+      ],
+      "facts": [
+        "Bitcoin was $50,961, down 3.41% in live.json data.",
+        "Glassnode: $4 billion in realized losses Thursday, a record.",
+        "Strategy is down about 51% this year (CNBC).",
+        "F5 rose 18% and Palo Alto 17% Thursday (CNBC).",
+        "Quantinuum rose 25%, IonQ 19%."
+      ],
+      "next": "Whether Bitcoin holds $50,000 this weekend, and how Strategy's leveraged position holds up.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/opinion/articles/2026-12-04/ai-trade-has-the-best-panic-and-paranoia-now-not-bitcoin"
+        ]
+      ],
+      "flag": "Reported declines for Strategy and Coinbase differ by source and time of day.",
+      "why": "Crypto is now trading as a bet on cryptographic security as well as risk appetite. A $50,000 break would be Bitcoin's first below that level in over two years."
+    },
+    {
+      "id": "chipselloff",
+      "section": "stocks",
+      "motif": "chart",
+      "when": "Chip selloff",
+      "title": "Chip and neocloud stocks slide after WSJ says OpenAI is missing revenue targets",
+      "summary": "Futures fell Friday morning on a report OpenAI ended November near $50 billion annualized, almost 20% under its target.",
+      "story": [
+        "S&P 500 futures fell Friday after the Wall Street Journal reported OpenAI is behind its internal revenue targets. CNBC, summarizing the Journal, says OpenAI ended November at about $50 billion in annualized revenue, nearly 20% below its fourth-quarter target and roughly flat since late September. Premarket, Arm fell 7.3%, AMD 5.7% and Nvidia about 4% (CNBC).",
+        "Neocloud stocks fell harder. CoreWeave dropped 7.5%, Nebius 7% and Iren 6% premarket (CNBC). Bloomberg tied the slide to the OpenAI report and Huang's testimony. The index levels in live.json were mixed early Friday: the S&P 500 +0.06%, the Dow -0.20% and the Nasdaq +0.34%.",
+        "Salesforce already fell more than 10% Thursday after guiding its current quarter below estimates, even as it beat on revenue and raised its full-year view. CNBC says its Agentforce work units rose to 7.2 billion from 4 billion. Bloomberg said the outlook failed to convince investors it can regain growth against AI competition."
+      ],
+      "facts": [
+        "The WSJ report put OpenAI near $50 billion annualized (via CNBC).",
+        "Premarket: Arm -7.3%, AMD -5.7%, Nvidia about -4%.",
+        "CoreWeave -7.5% and Nebius -7% premarket.",
+        "Salesforce fell over 10% on weak Q4 guidance.",
+        "These are early Friday moves, not closing prices."
+      ],
+      "next": "Whether the premarket losses hold at Friday's close, and OpenAI's response to the report.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise"
+        ]
+      ],
+      "thread": "ai-trade-selloff",
+      "flag": "Figures are premarket and come from a Journal report relayed by CNBC; I did not read the Journal piece.",
+      "why": "OpenAI's growth feeds demand forecasts for chips and data centers. A flat revenue line raises the question of whether AI spending commitments are sustainable."
+    },
+    {
+      "id": "pqcwarning",
+      "section": "engineering",
+      "motif": "chip",
+      "when": "Encryption",
+      "title": "NSA, CISA and eight tech firms urge faster post-quantum upgrades after an AI finding",
+      "summary": "Anthropic said an internal Claude model found a theoretical attack on the math under two NIST standards. Officials say no immediate threat.",
+      "story": [
+        "Anthropic disclosed that an internal Claude model helped identify a theoretical quantum algorithm that could solve math problems underlying two U.S. post-quantum standards, ML-KEM and ML-DSA. It shared results with outside cryptographers and the U.S. government before publishing (CNBC, Axios). The NSA, CISA and the Office of the National Cyber Director then warned that AI advances \"impact the security of some cryptography currently in use\" but do not present an immediate and widespread threat.",
+        "An outside group, the Cryptography Incident Review Group, said the method would need far more computing power than previously known attacks, which are already impractical (CNBC). Anthropic said the results \"do not have practical, real-world consequences for today's security systems.\" The agencies did not name the affected standards and urged migration to NIST's post-quantum algorithms with cryptographic agility.",
+        "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing the guidance (CNBC, Fox Business). Axios framed the finding as a real challenge to how long new standards stay secure, while the government and Anthropic stressed that no practical attack exists."
+      ],
+      "facts": [
+        "Affected standards: ML-KEM and ML-DSA (per CNBC).",
+        "Agencies: NSA, CISA, Office of the National Cyber Director.",
+        "Eight companies backed the guidance.",
+        "The attack is theoretical and needs far more compute than known attacks.",
+        "Advice: migrate to NIST PQC algorithms with crypto-agility."
+      ],
+      "next": "Peer review of Anthropic's papers and proofs, and any NIST response on the two standards.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://foxbusiness.com/technology/major-tech-companies-urge-immediate-action-following-alarming-nsa-advisory"
+        ]
+      ],
+      "thread": "post-quantum-warning",
+      "why": "Engineers have to treat cryptographic agility as a design requirement, since even new standards may not hold for decades. It also shows AI finding results in pure math."
+    },
+    {
+      "id": "cooling",
+      "section": "engineering",
+      "motif": "gear",
+      "when": "Chip cooling",
+      "title": "Microfluidic cooling aims to move liquid channels into AI chip packages",
+      "summary": "IEEE Spectrum describes Corintis cold plates that route coolant to a chip's hottest spots, with plans to etch channels into the package.",
+      "story": [
+        "IEEE Spectrum reports that Swiss company Corintis designs cold plates that steer liquid to the hottest parts of a processor. In a test with Microsoft, servers running Teams removed heat three times as efficiently as other existing cooling methods. The company also plans to etch channels into the chip package itself, moving cooling from the perimeter into the processor.",
+        "The pressure comes from rack power. TechCrunch reported that Nvidia's Rubin Ultra racks could draw up to 600 kilowatts, and that startup Alloy Enterprises is making copper cold plates by bonding stacked metal sheets, targeting memory and networking chips that account for about 20% of a server's cooling load. Amazon built its own in-row heat exchanger for Nvidia GPUs because other designs used too much floor space or water (CNBC).",
+        "The trade-off is manufacturing complexity. Channels inside packages raise yield and reliability questions, which the sources do not quantify. The pieces here predate this week, so treat them as background on a design direction, not breaking news."
+      ],
+      "facts": [
+        "Corintis reported 3x heat removal in a Microsoft test (IEEE Spectrum).",
+        "Rubin Ultra racks could reach 600 kW (TechCrunch).",
+        "Memory and networking chips are about 20% of server cooling load.",
+        "Amazon built its own in-row heat exchanger.",
+        "Target: channels etched into the chip package."
+      ],
+      "next": "Production trials of in-package cooling, and whether chipmakers adopt it in 2027 designs.",
+      "src": [
+        [
+          "IEEE Spectrum",
+          "C",
+          "https://spectrum.ieee.org/microfluidics-cooling-ai-chips-corintis"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2025/11/05/this-startups-metal-stacks-could-help-solve-ais-massive-heat-problem/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2025/07/09/amazon-web-services-builds-heat-exchanger-to-cool-nvidia-gpus-for-ai.html"
+        ]
+      ],
+      "flag": "These reports are older than this week; I found no new cooling announcement dated Dec. 3-4.",
+      "why": "As racks head toward hundreds of kilowatts, cooling limits how densely chips can be packed. Whoever solves heat removal sets the pace for AI data center buildout."
+    },
+    {
+      "id": "bennu",
+      "section": "science",
+      "motif": "flask",
+      "when": "Asteroid Bennu",
+      "title": "Bennu samples show phosphorus-carbon bonds that formed without life",
+      "summary": "A Nature paper reports methyl and ethyl phosphoesters in OSIRIS-REx samples, evidence of non-biological phosphorylation.",
+      "story": [
+        "A Nature paper in the Dec. 3 issue reports methyl and ethyl phosphoesters in samples from asteroid Bennu. Phosphoesters contain C-O-P bonds, which appear in molecules that store genetic information and carry energy. The authors say it is the first evidence of naturally occurring abiotic phosphorylation (Nature). A Nature news piece describes the amounts as trace.",
+        "The authors argue the elevated levels likely reflect how the molecules formed, not just how well they survived. They note the mineral schreibersite, an iron-nickel phosphide, has been identified in Bennu samples, which points to reactive phosphorus chemistry in the parent body. NASA earlier reported magnesium-sodium phosphates in the same samples and Space.com said that suggests Bennu's parent came from an ocean world.",
+        "The result is interpretive for origin-of-life questions. The search results show a single new paper and no independent replication. Earlier Bennu studies have also reported amino acids and nucleobases, so the sample keeps adding pieces to the picture of how life's ingredients could arrive on early Earth."
+      ],
+      "facts": [
+        "Published in Nature, Dec. 3 issue.",
+        "Finding: methyl and ethyl phosphoesters in Bennu samples.",
+        "Schreibersite is present in the samples.",
+        "Amounts are trace.",
+        "No independent replication found."
+      ],
+      "next": "Follow-up analyses of other Bennu samples and independent replication of the phosphoester result.",
+      "src": [
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11329-2"
+        ],
+        [
+          "Nature (news)",
+          "C",
+          "https://www.nature.com/articles/d41586-026-03611-0"
+        ],
+        [
+          "NASA",
+          "C",
+          "https://www.nasa.gov/missions/osiris-rex/surprising-phosphate-finding-in-nasas-osiris-rex-asteroid-sample/"
+        ],
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/nasa-osiris-rex-sample-return-phosphate-ocean-world"
+        ]
+      ],
+      "why": "Phosphorus bonds are hard to form without life or enzymes. Finding them in untouched space rock suggests chemistry on asteroids could have supplied this step to early Earth."
+    },
+    {
+      "id": "roman",
+      "section": "science",
+      "motif": "planet",
+      "when": "Roman telescope",
+      "title": "NASA will show the Roman Space Telescope's first images Monday in San Francisco",
+      "summary": "The reveal is Dec. 7 at 12:30 p.m. Pacific at the AGU meeting. Science operations are set to begin Jan. 1, 2027.",
+      "story": [
+        "NASA will release the Nancy Grace Roman Space Telescope's first images at the American Geophysical Union meeting in San Francisco on Monday, Dec. 7. The livestream starts at 3:30 p.m. Eastern, which is 12:30 p.m. Pacific, and images post to the Roman website at the same time (NASA).",
+        "Reporters registered with AGU can attend an embargoed preview at noon. NASA also plans a virtual community forum Dec. 8 from 1 to 3 p.m. Eastern on data access, commissioning status and the timeline to science operations. Commissioning continues past Dec. 8, and formal science operations are set to start Jan. 1, 2027 (NASA).",
+        "A September NASA update said the mission remained on track to release first science images by early 2027, so the December date is earlier than that earlier target."
+      ],
+      "facts": [
+        "Reveal: Monday, Dec. 7, 12:30 p.m. Pacific.",
+        "Venue: AGU meeting in San Francisco.",
+        "Community forum: Dec. 8, 1-3 p.m. Eastern.",
+        "Science operations begin Jan. 1, 2027.",
+        "Commissioning continues beyond Dec. 8."
+      ],
+      "next": "The Dec. 7 livestream and the Dec. 8 community forum.",
+      "src": [
+        [
+          "NASA Science",
+          "C",
+          "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/"
+        ],
+        [
+          "NASA",
+          "C",
+          "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/"
+        ]
+      ],
+      "why": "Roman is built for wide surveys of dark energy, exoplanets and galaxies. First images show whether the instruments perform as designed."
+    },
+    {
+      "id": "anthropicstock",
+      "section": "ai",
+      "motif": "mouse",
+      "when": "Anthropic IPO",
+      "title": "Anthropic shares rise 8% to $121.04, above their $111.50 debut price",
+      "summary": "The stock has swung widely since its Nov. 19 Nasdaq debut, falling under its IPO price and then recovering.",
+      "story": [
+        "Anthropic shares closed up 8% on Thursday at $121.04, above the $111.50 price at which they opened in November, CNBC reported. The IPO priced at $83 per share, and the company raised a record sum, though CNBC and other outlets give differing totals ($81.3 billion in one CNBC report, $93.5 billion in another account).",
+        "The path has been rough. Anthropic fell about 8.5% to 9% in its first full day of trading, Nov. 20, during a broad tech selloff in which Nvidia fell about 14% (CNBC, Axios). It slipped below its IPO price again around Nov. 24 (Axios), then rose almost 11% to $91.88 on Nov. 27 (Bloomberg).",
+        "I did not find Friday trading reports. The company is also in the news for the post-quantum finding that helped move crypto and security stocks this week."
+      ],
+      "facts": [
+        "Thursday close: $121.04, up 8% (CNBC).",
+        "IPO price: $83. Debut open: $111.50.",
+        "Nov. 27 close: $91.88 (Bloomberg).",
+        "First full day fell 8.5% to 9% on Nov. 20.",
+        "Reported IPO proceeds differ across outlets."
+      ],
+      "next": "Friday's trading, given the chip selloff on the OpenAI report.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/24/anthropic-stock-ipo-banks"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/20/anthropic-stock-ai-amd-nvidia.html"
+        ]
+      ],
+      "thread": "anthropic-ipo",
+      "flag": "Reported IPO proceeds differ across outlets ($81.3 billion vs $93.5 billion).",
+      "why": "Anthropic's volatility mirrors the broader AI trade, and its share price is now a public gauge of investor appetite for frontier labs."
+    },
+    {
+      "id": "cognition",
+      "section": "ai",
+      "motif": "automaton",
+      "when": "AI coding",
+      "title": "Cognition raises over $3 billion at a $78 billion valuation, three months after $48 billion",
+      "summary": "The Devin maker says annualized revenue passed $1.4 billion, up from about $900 million in September.",
+      "story": [
+        "Cognition, maker of the Devin coding agent, announced Thursday that it raised more than $3 billion at a $78 billion valuation. TechCrunch and Bloomberg both reported the round, led or joined by Avenir, Founders Fund, General Catalyst, Khosla Ventures and Lightspeed. The company says annualized revenue is now above $1.4 billion.",
+        "The valuation jumped from $48 billion in September, which followed a $26 billion valuation in May (TechCrunch). Bloomberg reports customers include Nvidia, Citigroup and Gap. Axios lists the deal in its Dec. 3 private-markets newsletter.",
+        "The raise lands the same week a WSJ report said OpenAI is missing revenue targets, which shows the funding split: coding agents are drawing capital even as some investors question the larger model businesses. Cognition's own announcement was not in the results, so the figures rest on press coverage."
+      ],
+      "facts": [
+        "More than $3 billion raised at $78 billion.",
+        "Valuation was $48 billion in September, $26 billion in May.",
+        "Run-rate revenue: over $1.4 billion, from about $900 million.",
+        "Customers include Nvidia, Citigroup and Gap (Bloomberg).",
+        "Figures come from press reports, not Cognition's statement."
+      ],
+      "next": "Whether competitors including Cursor-owned Grok Build respond with pricing or model changes.",
+      "src": [
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round"
+        ]
+      ],
+      "why": "Coding agents are one of the few AI products with clear revenue growth, and valuations here are rising faster than at the large model labs."
+    },
+    {
+      "id": "flu",
+      "section": "health",
+      "motif": "heart",
+      "when": "Flu season",
+      "title": "Flu is rising early, with 16 states at high or very high levels",
+      "summary": "CDC data for the week ending Nov. 21 show hospitalizations climbing, especially in the South, as an early H1N1 season takes hold.",
+      "story": [
+        "NBC News reports flu activity is high or very high in 16 states, with hospitalizations climbing in much of the country, especially the South. In the week before Thanksgiving almost 14,000 people were hospitalized for flu, about 20% more than the week before. An expert said the season is one to three weeks ahead of last year (NBC News).",
+        "Estimates of illnesses differ. CNN puts it at about 3.7 million U.S. cases so far, while NBC cites at least 4.6 million. The season is driven by a mutated H1N1 virus (NBC News). CNN notes the CDC has said little publicly on flu this season, and several outlets report worry among public health experts about the agency's reliability.",
+        "For infants, the RSV antibody is typically recommended from October through March (CNN). Measles also remains in the news, with 6,039 confirmed U.S. cases this year per NBC and a first U.S. congenital measles newborn death in Wisconsin."
+      ],
+      "facts": [
+        "16 states report high or very high flu levels (NBC).",
+        "Nearly 14,000 flu hospitalizations in the week before Thanksgiving.",
+        "Season is 1-3 weeks ahead of last year, per an expert.",
+        "Case estimates: 3.7 million (CNN) vs 4.6 million (NBC).",
+        "Driven by a mutated H1N1 strain."
+      ],
+      "next": "The next CDC FluView report, and holiday travel effects over the coming weeks.",
+      "src": [
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/health/health-news/flu-cases-rising-2026-explained-rcna612041"
+        ],
+        [
+          "CNN",
+          "LL",
+          "https://www.cnn.com/2026/11/24/health/flu-season-vaccines-cdc"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/health/health-news/wisconsin-congenital-measles-baby-death-pregnant-mother-rcna612255"
+        ]
+      ],
+      "flag": "Case-count estimates differ between CNN and NBC.",
+      "why": "An early, intense flu season stresses hospitals during the holidays, and it is not too late to get vaccinated."
+    }
+  ],
+  "briefs": [
+    "John Bolton is due to be sentenced Friday in Greenbelt, Md.; prosecutors want five years and he asks for no jail time, and I found no outcome yet (NPR, NBC News).",
+    "Newsom plans an executive order to help agencies prepare for AI safety laws before lawmakers pass them, CalMatters and KQED report.",
+    "Trump signed 63 pardons and commutations Thursday, the White House said (NBC News).",
+    "OpenAI reversed its planned Cursor cutoff after a new SpaceX agreement that keeps its models in Grok Build, formerly Cursor (TechCrunch).",
+    "Russia struck Kyiv and other Ukrainian cities in daylight, and peace talks show no sign of a breakthrough (NBC News).",
+    "U.S. measles cases passed 6,000 this year, with 15 deaths reported by state health departments (NBC News)."
+  ]
+}
