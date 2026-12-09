@@ -1,0 +1,1323 @@
+{
+  "updatedAt": "2026-12-09T00:04:17Z",
+  "label": "Afternoon edition",
+  "summary": "Keanu, **Congress has until Friday, Dec. 11 to avoid a shutdown**, and Thune says senators are \"not there yet\" while House Republicans offered a stopgap to March 19 (The Hill, NBC News, Fox News). The Fed is expected to raise rates a quarter point Wednesday even though **payrolls fell 6,000 in November** (CNBC, Bloomberg, Axios). Tesla analysts cut targets after the SpaceX talks collapsed, with Baird downgrading to neutral (CNBC), and S&P Global put Nvidia on CreditWatch over governance (CNBC). Stocks bounced modestly Tuesday after Monday's tech rout, per CNBC's live blog. Locally, the Chronicle says **ICE is using DMV plate checks** in Bay Area arrests, and Newsom plans an AI executive order as the new Legislature opens (SF Chronicle, KQED, CalMatters). Microsoft's Brad Smith asked Congress for **AI safety law in 2027** (CNBC), while Amodei's slowdown push draws fire from both sides (TechCrunch, Fox News). In Israel, Eisenkot has a coalition near 47 seats and needs a Knesset vote (NPR, Fox News, Axios). NASA showed **the Roman telescope's first images** Monday (NASA, Space.com).",
+  "alerts": [
+    {
+      "text": "Government funding runs out Friday, Dec. 11; the Senate has no deal yet and the House has a March 19 stopgap.",
+      "level": "high",
+      "story": "fundingdeal"
+    },
+    {
+      "text": "The Fed decides Wednesday, Dec. 9, and Nvidia's 10-Q is expected the same week; S&P put Nvidia on CreditWatch and Tesla was downgraded by Baird.",
+      "level": "watch",
+      "story": "fedhike"
+    },
+    {
+      "text": "Chronicle reports ICE is using DMV plate checks in Bay Area arrests; Newsom plans an AI executive order this week.",
+      "level": "watch",
+      "story": "icebay"
+    },
+    {
+      "text": "Nasdaq announces its index reconstitution after the close Dec. 11; Anthropic joins the Nasdaq-100 Dec. 21.",
+      "level": "info",
+      "story": "anthnasdaq"
+    }
+  ],
+  "highlights": [
+    {
+      "story": "fundingdeal",
+      "text": "Shutdown deadline is Friday; Thune lacks a deal and House offers a March stopgap."
+    },
+    {
+      "story": "fedhike",
+      "text": "Fed expected to hike Wednesday despite 6,000 jobs lost in November."
+    },
+    {
+      "story": "tesla",
+      "text": "Tesla analysts cut targets after SpaceX merger talks collapse."
+    },
+    {
+      "story": "aipolicy",
+      "text": "Microsoft's Brad Smith asks Congress for AI safety law in 2027."
+    },
+    {
+      "story": "roman",
+      "text": "NASA's Roman telescope reveals first images, led by Carina Nebula mosaic."
+    }
+  ],
+  "stat": {
+    "label": "Measles cases in 2026",
+    "value": "6,943",
+    "note": "CDC tally via The Hill; more than double all of 2025"
+  },
+  "markets": {
+    "asOf": "Tue Dec 8, 7:56 AM ET",
+    "wrap": "Markets data below is from this morning's snapshot. Wall Street fell Monday as the **Nasdaq lost 1.49% to 23,826.04**, the S&P 500 dropped 1.02% and the Dow fell 0.67% (CNBC). Tesla sank 10.36% after the SpaceX talks ended and Nvidia fell about 5.7% (CNBC, Bloomberg). Tuesday coverage showed a modest rebound led by tech, with the Dow up about 300 points in CNBC's live blog, but I found no final closing figures. The Fed decides Wednesday, with a **quarter-point hike** priced near 95% (CNBC, Fox Business).",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": "7,222.54",
+        "raw": 7222.54,
+        "change": "-1.02%",
+        "dir": "down",
+        "time": 1796679459,
+        "spark": [
+          7549.94,
+          7520.93,
+          7619.38,
+          7592.4,
+          7561.67,
+          7416.59,
+          7340.53,
+          7323.63,
+          7175.83,
+          6910.39,
+          7237.17,
+          7201.09,
+          7182.78,
+          7297.49,
+          7344.73,
+          7404.2,
+          7401.26,
+          7405.98,
+          7297.07,
+          7222.54
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "price": "50,420.61",
+        "raw": 50420.61,
+        "change": "-0.67%",
+        "dir": "down",
+        "time": 1796680103,
+        "spark": [
+          52389.75,
+          52231.89,
+          52486.49,
+          52297.09,
+          52347.55,
+          51608.17,
+          50759.42,
+          50198.17,
+          49097.06,
+          48147.33,
+          49595.31,
+          50018.7,
+          50182.95,
+          50774.94,
+          50823.73,
+          50935.33,
+          51257.32,
+          51156.87,
+          50760.79,
+          50420.61
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "price": "23,826.03",
+        "raw": 23826.035,
+        "change": "-1.49%",
+        "dir": "down",
+        "time": 1796681759,
+        "spark": [
+          25253.14,
+          25065.87,
+          25466.19,
+          25366.09,
+          25136.27,
+          24509.76,
+          24328.38,
+          24429.88,
+          23879.2,
+          22617.73,
+          24089.56,
+          23733.54,
+          23585.8,
+          24129.5,
+          24479.21,
+          24800.05,
+          24689.01,
+          24773.02,
+          24186.78,
+          23826.04
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "name": "10-yr Treasury",
+        "price": "5.00%",
+        "raw": 5.004,
+        "change": "-0.36%",
+        "dir": "down",
+        "time": 1796673592,
+        "spark": [
+          4.86,
+          4.98,
+          5.0,
+          5.1,
+          5.15,
+          5.12,
+          5.1,
+          5.07,
+          5.05,
+          4.91,
+          4.92,
+          4.9,
+          4.85,
+          4.94,
+          4.92,
+          5.05,
+          5.08,
+          5.08,
+          5.02,
+          5.0
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "price": "$82.43",
+        "raw": 82.43,
+        "change": "+1.03%",
+        "dir": "up",
+        "time": 1796734603,
+        "spark": [
+          86.85,
+          86.04,
+          86.53,
+          88.74,
+          88.56,
+          85.72,
+          86.01,
+          83.26,
+          83.21,
+          83.98,
+          80.17,
+          82.05,
+          83.68,
+          83.08,
+          82.4,
+          86.41,
+          86.99,
+          84.36,
+          83.15,
+          81.59,
+          82.43
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "Bitcoin",
+        "price": "$47,511",
+        "raw": 47510.95,
+        "change": "+0.23%",
+        "dir": "up",
+        "time": 1796735207,
+        "spark": [
+          74584.65,
+          75223.15,
+          73720.12,
+          73964.47,
+          71342.97,
+          68249.27,
+          64128.05,
+          65305.06,
+          64855.84,
+          64893.95,
+          62987.27,
+          61901.82,
+          58798.98,
+          60094.09,
+          61161.91,
+          61210.98,
+          59747.77,
+          60378.2,
+          60494.71,
+          59866.37,
+          59321.42,
+          59959.48,
+          59535.66,
+          59621.58,
+          58867.99,
+          52760.89,
+          45358.29,
+          43018.34,
+          46408.95,
+          47403.43,
+          47510.95
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": "$130.87",
+        "raw": 130.87,
+        "change": "-5.72%",
+        "dir": "down",
+        "time": 1796677200,
+        "spark": [
+          178.67,
+          168.89,
+          173.73,
+          166.19,
+          162.85,
+          156.14,
+          155.46,
+          150.96,
+          145.98,
+          125.53,
+          165.05,
+          155.38,
+          149.3,
+          150.49,
+          152.55,
+          156.67,
+          151.72,
+          150.57,
+          138.81,
+          130.87
+        ],
+        "note": "Fell after the delayed 10-Q filing and the Huang probe (CNBC, Bloomberg)."
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": "$349.46",
+        "raw": 349.46,
+        "change": "+1.04%",
+        "dir": "up",
+        "time": 1796677201,
+        "spark": [
+          350.69,
+          348.51,
+          355.63,
+          354.88,
+          356.27,
+          352.78,
+          351.91,
+          352.45,
+          349.21,
+          342.56,
+          349.08,
+          354.07,
+          355.58,
+          358.54,
+          354.0,
+          351.19,
+          350.95,
+          346.85,
+          345.87,
+          349.46
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": "$458.57",
+        "raw": 458.57,
+        "change": "+1.90%",
+        "dir": "up",
+        "time": 1796677201,
+        "spark": [
+          545.18,
+          533.16,
+          521.13,
+          523.0,
+          523.88,
+          517.99,
+          506.24,
+          508.29,
+          498.3,
+          484.52,
+          492.5,
+          496.13,
+          489.93,
+          492.85,
+          487.2,
+          475.46,
+          476.54,
+          467.11,
+          450.0,
+          458.57
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": "$287.75",
+        "raw": 287.75,
+        "change": "+0.90%",
+        "dir": "up",
+        "time": 1796677201,
+        "spark": [
+          288.15,
+          287.38,
+          293.45,
+          298.7,
+          295.77,
+          283.72,
+          280.2,
+          282.44,
+          272.66,
+          265.29,
+          282.1,
+          279.05,
+          273.1,
+          274.96,
+          295.16,
+          299.98,
+          291.63,
+          291.71,
+          285.39,
+          287.75
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": "$368.12",
+        "raw": 368.12,
+        "change": "-10.36%",
+        "dir": "down",
+        "time": 1796677200,
+        "spark": [
+          378.05,
+          379.78,
+          390.84,
+          397.45,
+          390.22,
+          379.74,
+          380.11,
+          383.72,
+          374.41,
+          345.82,
+          385.46,
+          384.68,
+          380.14,
+          400.0,
+          413.73,
+          424.46,
+          424.59,
+          424.76,
+          410.65,
+          368.12
+        ],
+        "note": "Fell after Tesla and SpaceX ended merger talks over valuation (CNBC, Fox Business)."
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": "$255.26",
+        "raw": 255.26,
+        "change": "+0.29%",
+        "dir": "up",
+        "time": 1796677201,
+        "spark": [
+          266.93,
+          270.87,
+          266.17,
+          267.44,
+          266.66,
+          257.75,
+          257.89,
+          267.74,
+          257.37,
+          246.82,
+          255.39,
+          252.29,
+          244.43,
+          254.12,
+          258.74,
+          262.48,
+          262.47,
+          258.78,
+          254.52,
+          255.26
+        ]
+      }
+    ]
+  },
+  "earnings": [],
+  "weather": {
+    "place": "Fremont, CA",
+    "tz": "America/Los_Angeles",
+    "current": {
+      "temp": 41.7,
+      "feels": 36.5,
+      "hum": 61,
+      "wind": 2.3,
+      "cond": "clear"
+    },
+    "days": [
+      {
+        "date": "2026-12-07",
+        "hi": 62,
+        "lo": 39,
+        "cond": "clear",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-08",
+        "hi": 65,
+        "lo": 40,
+        "cond": "partly",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-09",
+        "hi": 66,
+        "lo": 46,
+        "cond": "clear",
+        "pop": 1
+      },
+      {
+        "date": "2026-12-10",
+        "hi": 64,
+        "lo": 51,
+        "cond": "cloudy",
+        "pop": 8
+      },
+      {
+        "date": "2026-12-11",
+        "hi": 58,
+        "lo": 50,
+        "cond": "drizzle",
+        "pop": 8
+      },
+      {
+        "date": "2026-12-12",
+        "hi": 58,
+        "lo": 46,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-13",
+        "hi": 58,
+        "lo": 46,
+        "cond": "partly",
+        "pop": 0
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "fundingdeal",
+      "section": "politics",
+      "motif": "capitol",
+      "thread": "funding-deadline",
+      "when": "Shutdown Friday",
+      "title": "Funding runs out Friday as Senate seeks a megabill and House offers a March stopgap",
+      "summary": "Thune says senators are \"not there yet\" while House Republicans released a narrow bill funding the government until March 19.",
+      "story": [
+        "Government funding expires Friday, Dec. 11, and no deal has been announced. Senate Majority Leader John Thune said Tuesday senators are \"not there yet\" on a package, and that he spoke with Schumer Monday night (The Hill). He wants one bill that combines a stopgap with the defense authorization, FISA surveillance renewal and the farm bill. House Republicans released a narrower bill that extends most funding at current levels until March 19 (NBC News, The Hill, Fox News). Sources differ on whether funding lapses Friday night or early Saturday.",
+        "The main fight is over the Iran war. Sens. Tim Kaine, Tammy Duckworth and Jeff Merkley wrote an amendment that would bar federal funds for offensive operations against Iran without congressional authorization, with self-defense exemptions. The Hill and the Washington Examiner report that Republicans may trade some non-Iran defense money, such as replenishing munitions, for including some of that language. The Hill also reports bipartisan worry about FISA 702, which needs renewal, and House Appropriations Chair Tom Cole said it \"ain't going to work\" to put so much in one bill. The administration also wants a $1.5 trillion defense budget, which Democrats call a nonstarter.",
+        "Republicans have framed the Democratic demand as dangerous. Secretary of State Marco Rubio argued that cutting off Iran operations would put troops at risk and embolden Tehran (Fox News). Thune called a demand to ban any war funding \"short-sighted\" (The Hill). ABC News reported that Trump threatened to pull troops from around the world if the government shuts down. Fox News described the Senate GOP strategy as a risky bet that Democrats will strike a funding deal before the holidays.",
+        "What it means: a shutdown would hit federal workers and services just before the holidays. The likeliest outcome analysts cite is another stopgap, but the House and Senate Republican plans differ, so Friday is a real deadline."
+      ],
+      "flag": "Sources differ on whether funding lapses late Friday or early Saturday; no final deal found as of Tuesday afternoon.",
+      "facts": [
+        "Funding lapses at the end of Friday, Dec. 11 without new action.",
+        "Thune said senators are \"not there yet\" on a package (The Hill).",
+        "House Republicans released a stopgap funding most programs until March 19 (NBC News, The Hill).",
+        "Thune wants defense, FISA and farm bills bundled in; Cole objects.",
+        "Kaine, Duckworth and Merkley want to bar funds for offensive Iran operations."
+      ],
+      "left": "Congress, not the president, holds the power of war and the purse. Democrats say a war with open-ended costs and no authorization vote should not get a blank check, and a funding bill is the one lever left. They argue the amendment has self-defense exemptions, so it protects troops while forcing a debate Republicans keep avoiding. If Republicans want a shutdown averted, they can accept the language.",
+      "right": "Republicans argue that cutting off funds mid-conflict endangers service members and signals weakness to Iran, exactly as Rubio says. They see a shutdown over war limits as a gift to an adversary and a political loser for Democrats. Many want the defense bill and munitions replenishment handled together, and say a clean stopgap keeps the government open while the real argument happens in the regular process.",
+      "next": "Watch for Senate text of the megabill and whether the House passes its March stopgap before Friday.",
+      "src": [
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/house/6266374-house-proposes-march-stopgap"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/newsletters/morning-report/6265119-congress-government-shutdown-supreme-court-voter-id-mississippi-redistricting/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/"
+        ],
+        [
+          "ABC News",
+          "LL",
+          "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/11/20/nx-s1-6043190/fight-over-funding-for-iran-war-could-put-the-government-at-risk-of-a-shutdown"
+        ]
+      ]
+    },
+    {
+      "id": "nvcongress",
+      "section": "politics",
+      "motif": "gavel",
+      "thread": "nvidia-huang-probe",
+      "when": "Huang fallout",
+      "title": "Vance says Huang testimony shows Congress should toughen chip export controls",
+      "summary": "Senators weigh board subpoenas and Nvidia must preserve records by Dec. 10 as the administration says Huang is not under investigation.",
+      "story": [
+        "Vice President JD Vance said Nvidia CEO Jensen Huang's Senate testimony shows Congress should strengthen chip export controls, CNBC reported Monday. Huang testified that Vance called him and offered to give Nvidia's board assurances about his return as CEO. Vance said he only told Huang he is not under investigation by the Justice Department. The accounts differ, and CNBC and Axios both note the dispute.",
+        "Senate Banking Chair Tim Scott has ordered Nvidia and its board to preserve records tied to the probe, with confirmation due Dec. 10, Fox Business reported. The committee also authorized Scott to subpoena Commerce Secretary Howard Lutnick if he does not appear voluntarily (Axios). Board-member subpoenas have been discussed but not authorized, per Axios.",
+        "Lawmakers from both parties were sharply critical. A Republican House member accused Huang of \"willful blindness\" on chips and national security, and Sen. Kevin Cramer said Huang is too cozy with China (CNBC). TechCrunch summarized the hearing in one word: \"Yikes.\"",
+        "The stakes are both political and financial. Nvidia's delayed quarterly filing and the congressional pressure are weighing on the stock (see the Nvidia story below)."
+      ],
+      "flag": "The two accounts of Vance's call to Huang conflict and are not independently confirmed.",
+      "facts": [
+        "Vance says the hearing supports tougher export controls (CNBC, Dec. 7).",
+        "Huang says Vance offered board assurances; Vance says he only said Huang is not under DOJ investigation.",
+        "Sen. Tim Scott wants Nvidia's confirmation of record preservation by Dec. 10 (Fox Business).",
+        "Banking Committee authorized a Lutnick subpoena if he does not appear voluntarily (Axios).",
+        "Board-member subpoenas were discussed, not authorized (Axios)."
+      ],
+      "left": "Progressives see a case for the oversight Democrats have long asked for: a powerful tech firm may have let controlled chips reach China, and the administration appears to be too close to the company. They want subpoenas, hearings and clear export rules that do not depend on a CEO's relationships. The Vance call raises questions about political influence over a corporate probe.",
+      "right": "Conservatives split. National-security hawks say Huang's answers confirm what they feared about China exposure and back stronger controls, as Vance does. Others argue Congress should not turn a corporate governance dispute into a political spectacle, and that the administration was right to clarify that no DOJ probe exists. Both camps want chips kept from Beijing.",
+      "next": "Nvidia's 10-Q is due Wednesday, Dec. 9, and Tim Scott's record-preservation deadline is Dec. 10; the Lutnick hearing is set for Dec. 17.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/03/jensen-huang-hearing"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/politics/sen-tim-scott-orders-nvidia-preserve-records-china-chip-investigation"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+        ]
+      ]
+    },
+    {
+      "id": "hegseth",
+      "section": "politics",
+      "motif": "swords",
+      "thread": "hegseth-impeachment",
+      "when": "Hegseth future",
+      "title": "Trump calls Post report on replacing Hegseth false as lawmakers tie his job to the defense budget",
+      "summary": "The Post says Trump asked allies about successors; the White House and Pentagon deny it.",
+      "story": [
+        "The Washington Post reported around Dec. 2 that Trump quietly asked aides and allies about possible replacements for Defense Secretary Pete Hegseth during his Thanksgiving stay at Mar-a-Lago, The Hill and Fox News report. Names floated include CIA Director John Ratcliffe, Florida Gov. Ron DeSantis and Sen. Dan Sullivan. Trump called the report \"FALSE AND COMPLETELY WITHOUT MERIT\" on Truth Social and said he is \"very happy\" with Hegseth.",
+        "The Pentagon said Hegseth intends to stay \"for the entirety of President Trump's term in office,\" and White House communications director Steven Cheung also denied the report. The Post itself said it was unclear whether Trump intends to make a change.",
+        "Pressure on Hegseth is building. Former Defense Secretary Leon Panetta called him a \"liability\" and urged Trump to replace him, and his former chief of staff Joe Kasper called for his resignation (The Hill). A House impeachment effort failed in November. Lawmakers are frustrated that Hegseth will not detail the Iran war's rising costs, and some reportedly said his exit could be a condition for passing the $1.5 trillion defense request.",
+        "Analysts are pessimistic about the budget. AEI's Todd Harrison said his base expectation is nothing happens on the defense budget, and a continuing resolution into next year is likelier."
+      ],
+      "flag": "The replacement report rests on the Post; the White House and Pentagon deny it.",
+      "facts": [
+        "The Post reported Trump asked about replacing Hegseth; Trump denies it.",
+        "Names floated include Ratcliffe, DeSantis and Sullivan (per the Post).",
+        "A House impeachment effort failed in November.",
+        "Panetta and Kasper have urged Hegseth to go.",
+        "AEI's Todd Harrison expects a continuing resolution, not a new defense budget."
+      ],
+      "left": "Democrats say Hegseth's refusal to explain the Iran war's costs and the turmoil around him are reasons enough to tie any defense increase to accountability. They note even some Republicans privately say passing the budget is harder with him in charge.",
+      "right": "Republicans note Trump publicly backs Hegseth and call the Post report anonymous-source speculation. They argue the Pentagon is carrying out the administration's agenda against a hostile press and Democrats seeking a scalp as a bargaining chip over the budget.",
+      "next": "Watch for how the defense budget request plays in the Dec. 11 funding talks.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6256143-donald-trump-blasts-washington-post-reporting-pete-hegseth-replacements/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/trump-doubles-down-hegseth-support-denies-searching-replacement"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/white-house/4821400/trump-defends-pete-hegseth-amid-replacement-rumors/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/defense/6258514-leon-panetta-pete-hegseth-liability/"
+        ]
+      ]
+    },
+    {
+      "id": "icebay",
+      "section": "local",
+      "motif": "shield",
+      "thread": "ice-bay-area",
+      "when": "Bay Area ICE",
+      "title": "Chronicle: ICE is using DMV plate checks to find Bay Area arrest targets",
+      "summary": "The Chronicle reviewed 24 arrest reports and says federal judges have ordered at least 44 releases in the Northern District in six weeks.",
+      "story": [
+        "The San Francisco Chronicle reports that ICE agents are picking out a vehicle, running its plate against California DMV records, then checking the registered owner's immigration history. The paper reviewed 24 arrest reports that show agents used DMV registration data to trigger an arrest. Attorneys say the checks often look spontaneous, and some of those detained have pending asylum cases.",
+        "Over the past six weeks, federal judges in the Northern District of California have ordered the release of at least 44 people, the Chronicle reports. In 26 of those cases, judges found ICE lacked a valid warrant before taking the person into custody. One San Francisco federal judge ordered ICE's local field office director to appear in court to answer for \"a pattern of lawless disregard\" for immigration rules.",
+        "The Chronicle notes limits. The reports appear to involve manual checks on specific vehicles, not automated readers scanning every plate, and many records give no reason a plate was run. The paper could not verify attorneys' suspicion of profiling. Lawyers at La Raza Centro Legal say they file a habeas petition for every vehicle-arrest case they get.",
+        "For Fremont and the East Bay, the practical point is legal: habeas petitions are working in court, but the DMV data pipeline itself has not been challenged directly in the reporting reviewed."
+      ],
+      "blindspot": "Only San Francisco Chronicle coverage was found; no right-leaning outlet reporting on this story turned up.",
+      "facts": [
+        "The Chronicle reviewed 24 ICE arrest reports using DMV registration data.",
+        "At least 44 people were ordered released in six weeks in the Northern District of California.",
+        "In 26 releases, judges cited the lack of a valid arrest warrant.",
+        "A federal judge ordered ICE's local field office director to court over a \"pattern of lawless disregard\".",
+        "The Chronicle could not verify profiling claims."
+      ],
+      "left": "Civil-liberties advocates say turning DMV records into an arrest tool breaks the promise that driver data is for driving. They point to court releases as evidence of warrantless, dragnet-style enforcement and want California to block DMV data sharing with federal immigration agents.",
+      "right": "Immigration restrictionists argue that checking a plate and an owner's status is ordinary police work with lawfully held records, aimed at people already subject to removal. They see habeas releases on technical warrant grounds as procedural wins, not proof that those released have a right to stay.",
+      "next": "Watch for further habeas rulings and any state action on DMV data sharing as the new Legislature opens.",
+      "src": [
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/ice-arrests-dmv-22556828.php"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/bayarea/article/uc-berkeley-student-ice-22522172.php"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/bayarea/article/ice-agent-arrest-video-22546439.php"
+        ]
+      ]
+    },
+    {
+      "id": "newsomai",
+      "section": "local",
+      "motif": "scroll",
+      "thread": "ai-pacing",
+      "when": "Sacramento",
+      "title": "California's new Legislature is sworn in as Newsom plans an AI executive order",
+      "summary": "Democrats hold a record supermajority, and Newsom says he will order agencies to prepare for AI safety bills before Becerra takes over Jan. 4.",
+      "story": [
+        "California lawmakers took the oath Monday, Dec. 7, for the 2027-28 session, KQED and CalMatters report. Democrats hold a record 68 Assembly seats and 32 of 40 Senate seats, according to the reporting, and Republicans have their smallest presence in 150 years. KQED notes it is the most diverse Legislature the state has elected.",
+        "Gov. Gavin Newsom said he will issue an executive order to \"amplify\" a package of draft AI safety bills, CalMatters reported. CalMatters reports the order would direct the Office of Emergency Services and other agencies to prepare so the state can act quickly once the bills pass. Neither report confirms it has been signed yet. Xavier Becerra takes over as governor Jan. 4, and the SF Chronicle reports Newsom says a special session on AI is likely under Becerra.",
+        "A bigger caucus can mean more friction. KQED notes the record Democratic majority will test the divide between progressives and the unofficial moderate caucus, and CalMatters commentary says raising taxes remains politically hard despite the supermajority.",
+        "For Bay Area tech workers and employers, the AI package is the thing to watch because it could add safety-incident reporting and shutdown requirements for frontier developers."
+      ],
+      "flag": "The new executive order had not been confirmed as signed in the sources found.",
+      "facts": [
+        "Lawmakers were sworn in Monday, Dec. 7 (KQED).",
+        "Reports cite 68 Assembly Democrats and 32 of 40 Senate seats.",
+        "Newsom said he will issue an executive order amplifying AI safety bills (CalMatters).",
+        "Becerra takes over as governor Jan. 4.",
+        "The SF Chronicle reports Newsom says an AI special session is likely under Becerra."
+      ],
+      "left": "Supporters say California should lead where Washington will not, and an executive order that readies agencies is a responsible way to move fast. A large Democratic majority gives them the votes to write incident reporting, independent verification and shutdown authority into law.",
+      "right": "Critics argue that preparing agencies for bills that have not passed puts the executive ahead of the Legislature, and that heavy AI rules could push California's best employers and engineers elsewhere. They also note unions and tech companies are already pulling the package in opposite directions.",
+      "next": "Watch for Newsom's order this week and Becerra's inauguration on Jan. 4.",
+      "src": [
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12112296/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass"
+        ],
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12112885/californias-most-diverse-set-of-lawmakers-take-office-today"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/newsom-becerra-ai-special-session-22559295.php"
+        ]
+      ]
+    },
+    {
+      "id": "israelgov",
+      "section": "world",
+      "motif": "scroll",
+      "thread": "iran-war",
+      "when": "Israel vote",
+      "title": "Eisenkot says he has formed a government; ultra-Orthodox backing is unsettled",
+      "summary": "A confidence vote is expected this week, but Eisenkot sits near 47 seats and still lacks a final deal with United Torah Judaism.",
+      "story": [
+        "Israeli opposition leader Gadi Eisenkot announced Sunday, Dec. 6, that he has formed a new government and will seek a Knesset confidence vote in the coming days, Axios and NBC News reported. The aim is to replace Prime Minister Benjamin Netanyahu. Fox News reported that as of midday Sunday he sat at just 47 seats, short of the 61 needed.",
+        "The ultra-Orthodox question is open. Eisenkot said he had not reached a deal with the Haredi parties and would keep talking, per NBC. Axios reports some rabbis inside United Torah Judaism support joining while others oppose it. Without UTJ, he would have to seek a vote on a minority government that relies on Arab party support. Several members of his own party have signaled they might oppose a government that keeps military exemptions.",
+        "Separately, Axios reported an Israeli minister falsely claimed an Iran strike was imminent, and a White House official called it an attempt to \"manufacture a war.\" The U.S. has urged Israel to hold off on new Iran strikes until a new government is formed (Axios, The Hill).",
+        "If the vote fails, Eisenkot's mandate expires and Netanyahu stays caretaker prime minister."
+      ],
+      "flag": "No scheduled vote date was confirmed; seat counts differ across reports (47 to 48).",
+      "facts": [
+        "Eisenkot announced Dec. 6 that he formed a government.",
+        "Fox News counted 47 seats Sunday; 61 are needed for a majority.",
+        "UTJ has not made a final decision (Axios).",
+        "A minority government would rely on Arab party support.",
+        "Failure leaves Netanyahu as caretaker prime minister."
+      ],
+      "left": "Progressives see a chance to end Netanyahu's rule after the election and his claims that it was stolen. They want a government that can negotiate on Iran and Gaza and view the Haredi military exemptions as the price of a fragile coalition worth watching closely.",
+      "right": "Conservatives note Eisenkot lacks a majority and may depend on Arab parties, which they say makes a durable government and a firm Iran policy unlikely. They argue a rushed vote during a regional war risks instability, and that Netanyahu's camp has accused Eisenkot of exactly that.",
+      "next": "Watch for the Knesset confidence vote, expected this week but not yet scheduled.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline"
+        ]
+      ]
+    },
+    {
+      "id": "iranhormuz",
+      "section": "world",
+      "motif": "ship",
+      "thread": "iran-war",
+      "when": "Hormuz",
+      "title": "Hormuz blockade drags on as a U.S. F-16 is downed by friendly fire",
+      "summary": "CENTCOM says another U.S. aircraft mistakenly targeted the F-16 Dec. 4; talks with Iran remain stalled.",
+      "story": [
+        "A U.S. F-16 went down near the Strait of Hormuz on Dec. 4, and the pilot was rescued by a drone boat, Fox News and The Hill reported. CENTCOM has since said a preliminary assessment found the jet was mistakenly targeted by another U.S. aircraft, and the investigation is ongoing. CENTCOM tied the incident to multiple drone and missile threats the IRGC launched toward shipping and U.S. forces.",
+        "The U.S. naval blockade continues. Fox News reports that since July U.S. forces have redirected 166 vessels and disabled seven that refused to comply, and CENTCOM says more than 4,000 commercial vessels have transited under U.S. protection. On Nov. 30, CENTCOM said an aircraft destroyed an IRGC sea drone before it could lay mines.",
+        "Diplomacy is stalled. The Hill reports Iran's Supreme National Security Council head threatened to break the blockade, though experts and a former CENTCOM deputy commander doubt Iran can. Axios reports the Trump administration is urging Israel to wait on any new Iran strikes until a new Israeli government forms.",
+        "The friendly-fire loss adds to scrutiny of the war's costs while Congress argues over funding."
+      ],
+      "flag": "The friendly-fire finding is preliminary.",
+      "facts": [
+        "The F-16 went down Dec. 4 near the Strait of Hormuz; the pilot was rescued.",
+        "CENTCOM's preliminary assessment says another U.S. aircraft mistakenly targeted it.",
+        "166 vessels redirected and seven disabled under the blockade since July (Fox News).",
+        "A U.S. aircraft destroyed an IRGC mine-laying sea drone on Nov. 30.",
+        "Talks with Iran are stalled."
+      ],
+      "left": "Critics say the friendly-fire loss and open-ended blockade show a war without a clear endpoint or congressional authorization. They want diplomacy restarted through mediators and say Congress should use the funding fight to set limits.",
+      "right": "Supporters say the blockade is working, with thousands of ships transiting under U.S. protection, and that Iran's threats are mostly bluster. They view the friendly-fire incident as a tragic accident in a high-tempo operation, not a reason to retreat and give Tehran leverage.",
+      "next": "Watch for the CENTCOM friendly-fire investigation and whether the Hormuz talks restart.",
+      "src": [
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/us/us-aircraft-mistakenly-targeted-f-16-forcing-pilot-eject-near-strait-hormuz-officials-say"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/international/6249815-iran-threatens-break-hormuz-blockade-data-centers/"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://axios.com/2026/12/07/netanyahu-defense-minister-falsely-claims-iran-attack"
+        ]
+      ]
+    },
+    {
+      "id": "fedhike",
+      "section": "economy",
+      "motif": "coins",
+      "thread": "fed-hikes",
+      "when": "Fed Wednesday",
+      "title": "Fed expected to raise rates Wednesday despite a surprise drop in November payrolls",
+      "summary": "Markets price about a 96% chance of a quarter-point hike to 4.00%-4.25% after inflation ran at 3.8%.",
+      "story": [
+        "The Federal Reserve meets Dec. 8-9 and is widely expected to raise its policy rate by a quarter point, to 4.00%-4.25%, CNBC reported. Traders put the odds near 96% on CME's FedWatch tool. A CNBC survey of economists was unanimous on 25 basis points, and two-thirds see another hike in January or March.",
+        "The surprise is the jobs report. Payrolls fell 6,000 in November against forecasts of a gain of about 86,000 to 90,000, while unemployment dipped to 4% from 4.1%, Bloomberg and CNBC reported. Revisions erased 78,000 jobs from the prior two months. Axios argued nothing in the report is enough to change the Fed's plan.",
+        "Inflation is the driver. The Washington Examiner reported the Fed's preferred PCE gauge rose 3.8% over the year through October. Fox Business notes Chair Kevin Warsh's Fed already hiked in September, and Gov. Christopher Waller floated a larger 50-basis-point move. Fox Business also reported investor Bill Ackman warns more hikes could cause a recession.",
+        "Economists are split. Goldman's Lindsay Rosner argues the Fed has little choice but to keep tightening, while Moody's Mark Zandi says this is not the time for more hikes (CNBC)."
+      ],
+      "facts": [
+        "The Fed meets Dec. 8-9; a quarter-point hike would set 4.00%-4.25%.",
+        "Payrolls fell 6,000 in November; unemployment is 4% (Bloomberg, CNBC).",
+        "PCE inflation was 3.8% year over year in October (Washington Examiner).",
+        "Traders now see two more hikes in 2027, down from three (CNBC).",
+        "The 10-year Treasury yield is near 5.00%."
+      ],
+      "left": "Progressive economists argue that raising rates as payrolls shrink risks a self-inflicted slowdown, hurting workers and borrowers while much of the price pressure comes from war and tariff supply shocks the Fed cannot fix. They want patience and fresh data first.",
+      "right": "Conservatives and many hawks say inflation near 4% after years above target erodes family budgets, and the Fed must finish the job. They see one weak jobs print, with unemployment falling, as noise, and note that Warsh promised to deliver on price stability.",
+      "next": "The Fed decision and Warsh's press conference land Wednesday, Dec. 9.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/04/payrolls-fed-rates-inflation-immigration"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "http://www.washingtonexaminer.com/policy/finance-and-economy/4810543/inflation-october-fed-preferred-gauge-affordability-woes/"
+        ]
+      ]
+    },
+    {
+      "id": "tesla",
+      "section": "stocks",
+      "motif": "chart",
+      "thread": "spacex-tesla-merger",
+      "when": "Tesla -10%",
+      "title": "Tesla and SpaceX end merger talks; Tesla falls 10% in regular trading",
+      "summary": "Both companies said they could not agree on valuation and other terms and dissolved their special committees.",
+      "story": [
+        "Tesla and SpaceX said in SEC filings Monday, Dec. 7, that they ended merger talks after failing to agree on terms, with valuation the central obstacle, CNBC, Fox Business and Bloomberg reported. Both companies dissolved their special committees. Tesla shares fell 10.36% in regular trading Monday, and SpaceX shares slipped 2.89%.",
+        "CNBC's David Faber reported sources saying the talks included a possible premium of 10% to 30% on Tesla stock, but the sides could not agree. An analyst firm, Yorkville Ives, wrote that Tesla would have needed a valuation above $475 a share. William Blair analysts suggested regulatory scrutiny was likely a factor because SpaceX is a Pentagon contractor and Tesla builds in Shanghai.",
+        "Musk had said in October there was a lot of merit to combining the companies but that he was a conflicted party. No Musk statement on the collapse turned up in the reports. On Tuesday premarket Tesla was down about another 1.4% (CNBC). Baird downgraded Tesla to neutral and cut its price target to $375 from $475, and JPMorgan cut its target to $380 from $430 (CNBC). Dan Ives still expects a merger at some point, and Wolfe Research read the outcome as positive for SpaceX.",
+        "Tesla now faces pressure to show a new growth driver without the SpaceX tie-up. TechCrunch argued the merger \"was never going to add up\"."
+      ],
+      "why": "Tesla had run up on merger hopes, so the collapse removed a catalyst and led Monday's tech selloff. Investors will now judge Tesla on its own growth plans.",
+      "facts": [
+        "Both companies filed to end talks Dec. 7.",
+        "Tesla fell 10.36% Monday; SpaceX fell 2.89% (CNBC).",
+        "Sources cited a possible 10% to 30% premium on Tesla.",
+        "Analysts point to regulatory scrutiny as a likely hurdle (William Blair).",
+        "Baird downgraded Tesla to neutral; JPMorgan cut its target to $380 (CNBC)."
+      ],
+      "next": "Watch whether Tesla stabilizes after analyst downgrades and whether Musk comments on future talks.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/07/tesla-stock-spacex-merger-talks-end.html"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+        ]
+      ]
+    },
+    {
+      "id": "nvidiastock",
+      "section": "stocks",
+      "motif": "chip",
+      "thread": "ai-trade-selloff",
+      "when": "Nvidia 10-Q",
+      "title": "Nvidia slides again as its delayed 10-Q and Huang probe weigh on AI stocks; S&P flags credit risk",
+      "summary": "Nvidia fell about 5.7% Monday after flagging material weaknesses, and S&P Global put it on CreditWatch.",
+      "story": [
+        "Nvidia fell about 5.7% Monday, Bloomberg and CNBC reported, extending a rout after the company said Dec. 4 it needed more time to file its quarterly 10-Q. Shares fell 25% in November, their worst month since 2022, and 7.8% in Friday's regular session (CNBC).",
+        "In the filing, Nvidia said it \"identified material weaknesses\" in internal control over financial reporting and said its board commissioned an outside investigation on Nov. 8 that also reviews possible export-control violations (CNBC, Axios). Bloomberg reported Nvidia is also reviewing certain shipments of controlled products in Taiwan. Axios reports the company has until Wednesday to file, and that missing the deadline could start a process that could lead to Nasdaq delisting, though not immediately.",
+        "S&P Global placed Nvidia on CreditWatch over governance concerns, warning of a possible downgrade within 90 days (CNBC). Analysts are split. Bernstein's Stacy Rasgon called the shares extremely inexpensive but warned investors may react sharply to news (CNBC). Tuesday's midday coverage had Nvidia up about 1.6% premarket while retail buyers kept buying (CNBC). Reports conflict on the filing: Axios says the company has until Wednesday, while others say it missed a Dec. 4 deadline.",
+        "Bitcoin, meanwhile, hit its lowest level in nearly three years Saturday at $40,876 before rebounding to about $48,000 Monday, CNBC reported."
+      ],
+      "why": "Nvidia anchors the AI trade, so accounting doubts and a political probe hit chip, cloud and crypto-linked names together. The Wednesday filing is the next test.",
+      "facts": [
+        "Nvidia fell about 5.7% Monday (Bloomberg, CNBC).",
+        "The stock dropped 25% in November and 7.8% on Friday.",
+        "The 10-Q is expected around Wednesday, Dec. 9 (Axios); reports conflict on the exact deadline.",
+        "Nvidia cited material weaknesses and a Taiwan shipment review.",
+        "Bitcoin fell to $40,876 Saturday and rebounded to about $48,000 Monday (CNBC).",
+        "S&P Global put Nvidia on CreditWatch (CNBC)."
+      ],
+      "next": "Nvidia's 10-Q is due Wednesday, Dec. 9.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
+        ]
+      ],
+      "flag": "Reports conflict on whether the 10-Q deadline was Dec. 4 or Wednesday, Dec. 9."
+    },
+    {
+      "id": "inference",
+      "section": "engineering",
+      "motif": "chip",
+      "when": "Inference chips",
+      "title": "Inference boom pushes chipmakers to split prefill and decode across different hardware",
+      "summary": "Nvidia pairs Rubin GPUs for prefill with Groq-derived LPUs for decode, and rivals are copying the split.",
+      "story": [
+        "IEEE Spectrum reports that Nvidia is dividing AI inference between two kinds of silicon. Vera Rubin GPUs handle prefill, the compute-heavy stage that reads the prompt. The Groq 3 language processing unit, which relies on large on-chip SRAM, handles decode, the memory-bound stage that generates tokens one at a time.",
+        "The Groq 3 LPX rack packs 256 LPUs and is designed to sit alongside a Vera Rubin NVL72 rack, according to Spectrum. CNBC reported Nvidia's Groq deal at $20 billion, though a Reuters figure of $17 billion was also reported. Nvidia said Groq racks would come online this year.",
+        "Others follow the same split. Spectrum reports AWS is pairing Trainium for prefill with Cerebras systems for decode, and startup Tensordyne claims its design beats the Rubin-plus-Groq combination on power, a claim not independently verified in the sources found.",
+        "Spectrum frames the shift as inference demand forcing a rethink of both chips and memory."
+      ],
+      "why": "Splitting the two phases lets each chip do what it does best, which can cut cost and energy per token. It also lowers Nvidia's single-chip dependence if rivals match the split.",
+      "facts": [
+        "Rubin GPUs handle prefill; Groq 3 LPUs handle decode (IEEE Spectrum).",
+        "A Groq 3 LPX rack holds 256 LPUs.",
+        "CNBC puts the Groq deal at $20 billion; Reuters reported $17 billion.",
+        "AWS is pairing Trainium with Cerebras for the same split.",
+        "Tensordyne's power claims are unverified."
+      ],
+      "next": "Watch for the first Groq-based rack deployments later this year.",
+      "src": [
+        [
+          "IEEE Spectrum",
+          "C",
+          "https://spectrum.ieee.org/nvidia-groq-3"
+        ],
+        [
+          "IEEE Spectrum",
+          "C",
+          "https://spectrum.ieee.org/inference-hardware-revolution"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/08/24/nvidia-says-groq-racks-will-be-online-this-year-after-20-billion-deal.html"
+        ],
+        [
+          "IEEE Spectrum",
+          "C",
+          "https://spectrum.ieee.org/tensordyne-inference-claim"
+        ]
+      ]
+    },
+    {
+      "id": "pqc",
+      "section": "engineering",
+      "motif": "shield",
+      "thread": "post-quantum-warning",
+      "when": "Lattice crypto",
+      "title": "Anthropic's lattice papers are theoretical, but experts say keep migrating to post-quantum crypto",
+      "summary": "Reviewers call the attack far too inefficient to threaten ML-KEM or ML-DSA, yet the news helped push bitcoin to a three-year low.",
+      "story": [
+        "Anthropic published lattice-cryptography research in late November describing an algorithm that attacks some of the math behind the post-quantum standards ML-KEM and ML-DSA faster than known methods, but only at very large key sizes, MIT Technology Review reported. The company said the results have no practical consequences for today's systems.",
+        "Chris Peikert, a developer of lattice cryptography who was in an independent review group with early access, said the techniques are far too inefficient to change the security assessment of the structured-lattice standards (MIT Technology Review). The 21-member Cryptography Incident Review Group called the attack's scale \"galactic.\" The attack also needs large-scale quantum computation.",
+        "Anthropic and the review group both recommend continuing the move to post-quantum cryptography. Anthropic said the results lower long-term confidence in structured lattices, a limited signal. Anthropic reportedly found no improved attacks on unstructured lattices, which supports schemes like FrodoKEM. IEEE Spectrum said cryptographers were alarmed by the secrecy, and MIT Technology Review reports Reuters says the NSA is weighing limits on how AI labs do cryptography research.",
+        "Markets reacted anyway: CNBC links the weekend's crypto selloff to an NSA post-quantum warning and a joint Anthropic-OpenAI statement."
+      ],
+      "why": "No standardized system is broken, but the episode shows AI labs can now produce credible cryptanalysis, which raises the urgency of migrating off RSA and elliptic-curve keys.",
+      "facts": [
+        "Anthropic's attack targets structured lattices at very large parameters.",
+        "Peikert said the techniques are far too inefficient to threaten the standards.",
+        "Both Anthropic and reviewers urge continued migration.",
+        "The NSA is reportedly weighing limits on AI-lab cryptography research (per MIT Technology Review citing Reuters).",
+        "Bitcoin fell to $40,876 Saturday before rebounding (CNBC)."
+      ],
+      "next": "Watch for NSA guidance and further reviews of the lattice papers.",
+      "src": [
+        [
+          "MIT Technology Review",
+          "C",
+          "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+        ],
+        [
+          "IEEE Spectrum",
+          "C",
+          "https://spectrum.ieee.org/rsa-cryptography-ai-nsa"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/03/post-quantum-security-cryptography-ai-hackers"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+        ]
+      ]
+    },
+    {
+      "id": "roman",
+      "section": "science",
+      "motif": "satellite",
+      "when": "Roman images",
+      "title": "NASA releases the Roman Space Telescope's first images, led by a Carina Nebula mosaic",
+      "summary": "Administrator Jared Isaacman showed seven images Monday at AGU in San Francisco.",
+      "story": [
+        "NASA released the first images from the Nancy Grace Roman Space Telescope on Dec. 7 at the American Geophysical Union meeting in San Francisco. Space.com and NASA say seven new views were shown, led by the Carina Nebula Complex.",
+        "The Carina image covers roughly 19,000 square light-years and was assembled in about nine hours. NASA Administrator Jared Isaacman said it shows 2.5 million stars. It includes Gum 31, a bubble carved by massive stars, and its infrared view sees through dust that blocks optical telescopes. NASA says earlier telescopes would have needed more than a month to cover such an area at similar resolution.",
+        "Other images include a Beta Carinae coronagraph sequence, the Fornax A galaxies, a deep field around Abell 3128 and a 300-million-star mosaic of the Milky Way's core. The Carina view previews the Galactic Plane Survey, which will cover 691 square degrees in 22.5 days.",
+        "Roman is still commissioning, with full science operations expected by Jan. 1, 2027. NASA's release calls the largest image more than 10 billion pixels, while Monday's reports cited other sizes."
+      ],
+      "why": "Roman's wide field makes it a survey machine, so one pass can do what took many pointings. Its dark-energy and exoplanet programs depend on this mapping power.",
+      "facts": [
+        "Images were released Dec. 7 at AGU in San Francisco.",
+        "The Carina mosaic covers about 19,000 square light-years.",
+        "It was assembled in about nine hours (NASA).",
+        "The Galactic Plane Survey will cover 691 square degrees in 22.5 days.",
+        "Full science operations are expected by Jan. 1, 2027."
+      ],
+      "next": "Roman's full science operations are expected to begin by Jan. 1, 2027.",
+      "src": [
+        [
+          "NASA",
+          "C",
+          "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+        ],
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+        ],
+        [
+          "NASA Science",
+          "C",
+          "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
+        ]
+      ]
+    },
+    {
+      "id": "gaia",
+      "section": "science",
+      "motif": "planet",
+      "when": "Gaia DR4",
+      "title": "Gaia's fourth data release adds 23 dormant black holes, including a record 37-solar-mass one",
+      "summary": "The release covers 2.8 billion stars and points to thousands of possible giant planets.",
+      "story": [
+        "The European Space Agency's Gaia mission released its fourth dataset, adding 23 dormant black holes, including the most massive stellar-mass one known at about 37 times the Sun, Nature and Space.com report. Before this, Gaia had found only three.",
+        "Gaia finds them by tracking the orbital wobble of visible companion stars pulled by an unseen partner. The mission mapped billions of stars until it ran out of propellant and was switched off in March 2025. Space.com says the release contains 2.8 billion stars, along with thousands of candidate exoplanets.",
+        "The 37-solar-mass object puzzles theorists. Stars that form such black holes would normally lose mass as they evolve, so the resulting holes should not exceed about 20 solar masses, according to the reporting.",
+        "The primary Gaia collaboration paper was not found in the search results, so figures come from press coverage."
+      ],
+      "why": "Dormant black holes are invisible unless they have a companion, so Gaia gives the first population sample. Heavier-than-expected ones challenge models of stellar mass loss.",
+      "facts": [
+        "Gaia DR4 adds 23 dormant black holes.",
+        "The record holder is about 37 solar masses.",
+        "Gaia had found three before this release.",
+        "The release includes 2.8 billion stars.",
+        "Gaia was switched off in March 2025."
+      ],
+      "next": "Watch for follow-up papers that test how the 37-solar-mass black hole formed.",
+      "src": [
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/d41586-026-03929-9"
+        ],
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/milky-way-biggest-stellar-mass-black-hole-gaia"
+        ],
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video"
+        ]
+      ]
+    },
+    {
+      "id": "aipolicy",
+      "section": "ai",
+      "motif": "scroll",
+      "thread": "ai-pacing",
+      "when": "AI safety law",
+      "title": "Microsoft's Brad Smith asks Congress for AI safety law in 2027 as Amodei pushes a slowdown",
+      "summary": "Microsoft's president says AI is \"slipping beyond our control\" while the Trump administration argues a slowdown would help China.",
+      "story": [
+        "Microsoft President Brad Smith asked Congress on Tuesday to pass AI safety legislation in 2027, saying AI is \"slipping beyond our control\" (CNBC). The call adds a big-tech voice to a push by AI lab chiefs for rules on frontier models.",
+        "Last week Anthropic CEO Dario Amodei said the company delayed pretraining of its next model by at least six weeks, from November to January, and moved more than 100 technical employees to alignment, security and safeguard work (CNBC, TechCrunch). He said the delay was not a response to a specific incident. He wants a mandatory block on training or deploying models that cross capability thresholds without matching safety gains, plus a 60 to 90 day waiting period, and Anthropic will test a 14-day version itself (TechCrunch, Axios).",
+        "Critics disagree from both directions. CivAI's Andrew Yoon called the proposals too fast, and LawAI's Charlie Bullock said Anthropic's lobbying fits a company that wants little oversight (TechCrunch). David Sacks called the plan regulatory capture, and the Trump administration argues a slowdown benefits China (Fox News, TechCrunch). Amodei himself said a global pause that includes China is unlikely (Fox News).",
+        "What it means: the debate is moving from lab statements toward specific bills in Congress and Sacramento."
+      ],
+      "why": "Frontier labs are now asking for binding rules, which could set waiting periods and capability gates for every major model release. The politics will shape release schedules and costs.",
+      "facts": [
+        "Microsoft's Brad Smith asked Congress for AI safety legislation in 2027 (CNBC).",
+        "Anthropic delayed pretraining its next model from November to January (CNBC, TechCrunch).",
+        "Amodei proposes a 60 to 90 day waiting period; Anthropic will test 14 days.",
+        "David Sacks calls the plan regulatory capture (TechCrunch).",
+        "Amodei says a global pause including China is unlikely (Fox News)."
+      ],
+      "left": "Progressives say the labs themselves are warning that the technology may outrun control, so voluntary pledges are not enough. They back binding capability thresholds, outside safety evaluators and waiting periods, as California is exploring. They argue that a race with no rules risks harms to workers and the public that no company will price in on its own.",
+      "right": "Conservatives and the administration argue that slowing U.S. labs hands the lead to China, which will not pause. Critics like David Sacks see big incumbents writing rules that lock out smaller rivals. They prefer targeted measures against specific harms, federal preemption of state patchworks and speed in building American compute and models.",
+      "next": "Watch for the California AI bill package once the Legislature convenes and any federal bill text in early 2027.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://foxnews.com/live-news/ai-tech-race-boom-innovation-us-china-december-7"
+        ]
+      ]
+    },
+    {
+      "id": "anthnasdaq",
+      "section": "ai",
+      "motif": "coins",
+      "thread": "anthropic-ipo",
+      "when": "Nasdaq-100",
+      "title": "Anthropic will join the Nasdaq-100 on Dec. 21 under fast-entry rules",
+      "summary": "Nasdaq announced the addition Dec. 3; J.P. Morgan estimates more than $12 billion of demand from index funds.",
+      "story": [
+        "Anthropic will join the Nasdaq-100 before the market opens Monday, Dec. 21, through the index's fast-entry process, CNBC and Bloomberg reported. Nasdaq said the full annual reconstitution results, including other additions and removals, come after the close Dec. 11.",
+        "Fast entry lets newly listed firms join after as few as 15 trading days. Anthropic is the second company to use it, after SpaceX. CNBC had earlier reported the addition would not come until after Dec. 18, and the Dec. 21 date supersedes that.",
+        "JPMorgan analyst Min Moon estimated more than $12 billion of demand for the shares from index buying, per Bloomberg. Anthropic listed in November.",
+        "The listing comes while Anthropic has pushed back pretraining of its next model by at least six weeks, to January, TechCrunch reported."
+      ],
+      "why": "Index inclusion forces passive funds to buy, which can support the stock, but it also ties Anthropic to the Nasdaq's AI-driven swings.",
+      "facts": [
+        "Addition takes effect before the open on Dec. 21.",
+        "The reconstitution results come after the close Dec. 11.",
+        "Anthropic is the second fast-entry company after SpaceX.",
+        "JPMorgan estimates over $12 billion of demand (Bloomberg).",
+        "Anthropic delayed its next model's pretraining to January (TechCrunch)."
+      ],
+      "next": "Nasdaq announces its full reconstitution after the close on Dec. 11; Anthropic joins Dec. 21.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        ]
+      ]
+    },
+    {
+      "id": "measles",
+      "section": "health",
+      "motif": "heart",
+      "when": "Measles alert",
+      "title": "CDC issues its first measles health alert in over a year as cases near 7,000",
+      "summary": "The alert warns of more cases over the holidays; 17 deaths have been reported this year.",
+      "story": [
+        "The CDC issued its first measles health alert in more than a year on Friday, Dec. 4, The Hill and NBC News report. A Thursday CDC tally counted 6,943 confirmed cases this year, more than double the 2,289 counted for all of 2025. The alert warns more cases are expected as people travel and gather for the holidays.",
+        "NBC cites 17 deaths reported this year, including children from Indiana, New York and Wisconsin; an earlier NBC article said state health departments reported 15 deaths, 12 confirmed by the CDC, so the count may have grown. The alert said 97% of confirmed cases were among unvaccinated people or those with unknown status, and it warned about pregnant women and newborns. NBC also reported the first U.S. congenital measles death of a newborn in Wisconsin.",
+        "The U.S. lost measles elimination status in November after the virus circulated for more than a year, per NBC and CNN. CDC Director Erica Schwartz laid out a five-point plan but said regaining status is unlikely in 2027 or 2028 (The Hill).",
+        "Flu is rising too: 17 states report high or very high activity (The Hill)."
+      ],
+      "why": "Measles spreads easily in low-vaccination pockets, and holiday travel raises exposure risk. Checking MMR status before travel is the practical step.",
+      "facts": [
+        "6,943 confirmed measles cases in 2026 per the CDC's Thursday tally.",
+        "17 deaths reported this year per NBC; earlier counts were lower.",
+        "97% of cases were unvaccinated or unknown status.",
+        "The U.S. lost elimination status in November.",
+        "17 states report high or very high flu activity."
+      ],
+      "next": "Watch for the CDC's weekly measles count and holiday-travel outbreaks.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/healthcare/6261357-cdc-measles-health-alert-cases-rise/"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/health/health-news/measles-cdc-alert-pregnancy-deaths-cases-us-rcna612826"
+        ],
+        [
+          "CNN",
+          "LL",
+          "https://www.cnn.com/2026/11/13/health/us-measles-elimination-status"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/25/measles-elimination-poll-government-ipsos"
+        ]
+      ]
+    }
+  ],
+  "briefs": [
+    "BART picked developers for 643 homes, 176 of them affordable, on Fremont Station land; the developers hope for approval in 2027 and construction in 2028 (SF Chronicle).",
+    "Wealthy Silicon Valley enclaves and some I-680 towns rejected the regional transit tax that passed with about 63% overall (SF Chronicle, KQED).",
+    "Kushner said territory will be easier to resolve once the post-war relationship with Russia is defined, with Russia still demanding all of Donbas (CNN).",
+    "A CNBC survey found economists unanimous on a quarter-point Fed hike this week and two-thirds expecting another by March (CNBC).",
+    "WSJ reported OpenAI ended November about 20% short of its revenue target, near $50 billion annualized (CNBC, Bloomberg).",
+    "S&P Global put Nvidia on CreditWatch over governance concerns (CNBC)."
+  ]
+}

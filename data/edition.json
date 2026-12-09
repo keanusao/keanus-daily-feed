@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-08T14:06:42Z",
-  "label": "Morning edition",
-  "summary": "Keanu, **Congress has until Friday, Dec. 11 to avoid a shutdown**, and Iran war limits still divide the parties (The Hill, Washington Examiner, Fox News). The Fed is expected to raise rates a quarter point Wednesday even though **payrolls fell 6,000 in November** (CNBC, Bloomberg, Axios). Wall Street fell Monday, with the Nasdaq down 1.49%, Tesla down 10.36% after **Tesla and SpaceX ended merger talks**, and Nvidia down about 5.7% (CNBC, Bloomberg, Fox Business). Nvidia's delayed 10-Q is due Wednesday, and Sen. Tim Scott wants records preserved by Dec. 10 (CNBC, Axios, Fox Business). Bitcoin hit a three-year low of $40,876 Saturday after the AI cryptography scare, then rebounded to about $48,000 (CNBC). Locally, the Chronicle says **ICE is using DMV plate checks** in Bay Area arrests, and California's new Legislature opened as Newsom plans an AI executive order (SF Chronicle, KQED, CalMatters). In Israel, Eisenkot says he formed a government but sits near 47 seats (Axios, NBC News, Fox News). NASA showed **the Roman telescope's first images** Monday, and Gaia's release added 23 dormant black holes (NASA, Space.com, Nature). The CDC issued its first measles alert in over a year with 6,943 cases this year (The Hill, NBC News).",
+  "updatedAt": "2026-12-09T00:04:17Z",
+  "label": "Afternoon edition",
+  "summary": "Keanu, **Congress has until Friday, Dec. 11 to avoid a shutdown**, and Thune says senators are \"not there yet\" while House Republicans offered a stopgap to March 19 (The Hill, NBC News, Fox News). The Fed is expected to raise rates a quarter point Wednesday even though **payrolls fell 6,000 in November** (CNBC, Bloomberg, Axios). Tesla analysts cut targets after the SpaceX talks collapsed, with Baird downgrading to neutral (CNBC), and S&P Global put Nvidia on CreditWatch over governance (CNBC). Stocks bounced modestly Tuesday after Monday's tech rout, per CNBC's live blog. Locally, the Chronicle says **ICE is using DMV plate checks** in Bay Area arrests, and Newsom plans an AI executive order as the new Legislature opens (SF Chronicle, KQED, CalMatters). Microsoft's Brad Smith asked Congress for **AI safety law in 2027** (CNBC), while Amodei's slowdown push draws fire from both sides (TechCrunch, Fox News). In Israel, Eisenkot has a coalition near 47 seats and needs a Knesset vote (NPR, Fox News, Axios). NASA showed **the Roman telescope's first images** Monday (NASA, Space.com).",
   "alerts": [
     {
-      "text": "Government funding runs out at midnight Friday, Dec. 11, and no deal on Iran war limits has been announced.",
+      "text": "Government funding runs out Friday, Dec. 11; the Senate has no deal yet and the House has a March 19 stopgap.",
       "level": "high",
       "story": "fundingdeal"
     },
     {
-      "text": "The Fed decides Wednesday, Dec. 9, and Nvidia's late 10-Q is due the same day; both land the same day and your tech names are already down.",
+      "text": "The Fed decides Wednesday, Dec. 9, and Nvidia's 10-Q is expected the same week; S&P put Nvidia on CreditWatch and Tesla was downgraded by Baird.",
       "level": "watch",
       "story": "fedhike"
     },
     {
-      "text": "ICE DMV plate checks in the Bay Area are drawing court releases, and Newsom plans an AI executive order this week.",
+      "text": "Chronicle reports ICE is using DMV plate checks in Bay Area arrests; Newsom plans an AI executive order this week.",
       "level": "watch",
       "story": "icebay"
     },
@@ -27,7 +27,7 @@
   "highlights": [
     {
       "story": "fundingdeal",
-      "text": "Shutdown deadline is Friday; Iran war limits and a megabill split Congress."
+      "text": "Shutdown deadline is Friday; Thune lacks a deal and House offers a March stopgap."
     },
     {
       "story": "fedhike",
@@ -35,11 +35,11 @@
     },
     {
       "story": "tesla",
-      "text": "Tesla falls 10% after SpaceX merger talks collapse over valuation."
+      "text": "Tesla analysts cut targets after SpaceX merger talks collapse."
     },
     {
-      "story": "icebay",
-      "text": "Chronicle: ICE uses DMV plate checks in Bay Area arrests."
+      "story": "aipolicy",
+      "text": "Microsoft's Brad Smith asks Congress for AI safety law in 2027."
     },
     {
       "story": "roman",
@@ -53,7 +53,7 @@
   },
   "markets": {
     "asOf": "Tue Dec 8, 7:56 AM ET",
-    "wrap": "Wall Street fell Monday as the **Nasdaq lost 1.49% to 23,826.04**, the S&P 500 dropped 1.02% and the Dow fell 0.67% (CNBC). Tesla sank 10.36% after the SpaceX merger talks ended, and Nvidia fell about 5.7% as its delayed 10-Q and the Huang probe kept weighing on AI stocks (CNBC, Bloomberg). Treasury yields held near 5% as investors waited for the Fed's decision Wednesday, where a **quarter-point hike** is priced at about 96% (CNBC). Bitcoin hit $40,876 Saturday, its lowest in nearly three years, and rebounded to about $48,000 (CNBC).",
+    "wrap": "Markets data below is from this morning's snapshot. Wall Street fell Monday as the **Nasdaq lost 1.49% to 23,826.04**, the S&P 500 dropped 1.02% and the Dow fell 0.67% (CNBC). Tesla sank 10.36% after the SpaceX talks ended and Nvidia fell about 5.7% (CNBC, Bloomberg). Tuesday coverage showed a modest rebound led by tech, with the Dow up about 300 points in CNBC's live blog, but I found no final closing figures. The Fed decides Wednesday, with a **quarter-point hike** priced near 95% (CNBC, Fox Business).",
     "indices": [
       {
         "symbol": "^GSPC",
@@ -515,26 +515,36 @@
       "motif": "capitol",
       "thread": "funding-deadline",
       "when": "Shutdown Friday",
-      "title": "Funding runs out Friday as Congress argues over Iran war limits and a megabill",
-      "summary": "Thune pulled a Monday procedural vote while House and Senate Republicans split over a clean stopgap versus a larger package.",
+      "title": "Funding runs out Friday as Senate seeks a megabill and House offers a March stopgap",
+      "summary": "Thune says senators are \"not there yet\" while House Republicans released a narrow bill funding the government until March 19.",
       "story": [
-        "Government funding expires at midnight Friday, Dec. 11, and no deal has been announced. The Hill reports Senate Majority Leader John Thune cancelled a procedural vote scheduled for Monday afternoon that would have advanced a short-term stopgap, while talks continue. Senate leaders are weighing a megabill that would bundle the stopgap with the annual defense authorization bill, a farm package and other items. House Republicans are reportedly preparing their own clean continuing resolution (The Hill, Washington Examiner).",
-        "The main fight is over the Iran war. Sens. Tim Kaine, Tammy Duckworth and Jeff Merkley wrote an amendment that would bar federal funds for offensive operations against Iran without congressional authorization, with self-defense exemptions. The Hill and the Washington Examiner report that Republicans may trade some non-Iran defense money, such as replenishing munitions, for including some of that language. The administration also wants a $1.5 trillion defense budget, which Democrats call a nonstarter.",
+        "Government funding expires Friday, Dec. 11, and no deal has been announced. Senate Majority Leader John Thune said Tuesday senators are \"not there yet\" on a package, and that he spoke with Schumer Monday night (The Hill). He wants one bill that combines a stopgap with the defense authorization, FISA surveillance renewal and the farm bill. House Republicans released a narrower bill that extends most funding at current levels until March 19 (NBC News, The Hill, Fox News). Sources differ on whether funding lapses Friday night or early Saturday.",
+        "The main fight is over the Iran war. Sens. Tim Kaine, Tammy Duckworth and Jeff Merkley wrote an amendment that would bar federal funds for offensive operations against Iran without congressional authorization, with self-defense exemptions. The Hill and the Washington Examiner report that Republicans may trade some non-Iran defense money, such as replenishing munitions, for including some of that language. The Hill also reports bipartisan worry about FISA 702, which needs renewal, and House Appropriations Chair Tom Cole said it \"ain't going to work\" to put so much in one bill. The administration also wants a $1.5 trillion defense budget, which Democrats call a nonstarter.",
         "Republicans have framed the Democratic demand as dangerous. Secretary of State Marco Rubio argued that cutting off Iran operations would put troops at risk and embolden Tehran (Fox News). Thune called a demand to ban any war funding \"short-sighted\" (The Hill). ABC News reported that Trump threatened to pull troops from around the world if the government shuts down. Fox News described the Senate GOP strategy as a risky bet that Democrats will strike a funding deal before the holidays.",
         "What it means: a shutdown would hit federal workers and services just before the holidays. The likeliest outcome analysts cite is another stopgap, but the House and Senate Republican plans differ, so Friday is a real deadline."
       ],
-      "flag": "No deal or vote outcome after Monday was found; the situation may have changed.",
+      "flag": "Sources differ on whether funding lapses late Friday or early Saturday; no final deal found as of Tuesday afternoon.",
       "facts": [
-        "Funding lapses at midnight Friday, Dec. 11 without new action.",
-        "Thune cancelled a Monday procedural vote on a stopgap (The Hill).",
-        "Kaine, Duckworth and Merkley want to bar funds for offensive Iran operations.",
-        "The White House wants a $1.5 trillion defense budget; Democrats call it a nonstarter.",
-        "House Republicans are preparing a separate clean stopgap (The Hill)."
+        "Funding lapses at the end of Friday, Dec. 11 without new action.",
+        "Thune said senators are \"not there yet\" on a package (The Hill).",
+        "House Republicans released a stopgap funding most programs until March 19 (NBC News, The Hill).",
+        "Thune wants defense, FISA and farm bills bundled in; Cole objects.",
+        "Kaine, Duckworth and Merkley want to bar funds for offensive Iran operations."
       ],
       "left": "Congress, not the president, holds the power of war and the purse. Democrats say a war with open-ended costs and no authorization vote should not get a blank check, and a funding bill is the one lever left. They argue the amendment has self-defense exemptions, so it protects troops while forcing a debate Republicans keep avoiding. If Republicans want a shutdown averted, they can accept the language.",
       "right": "Republicans argue that cutting off funds mid-conflict endangers service members and signals weakness to Iran, exactly as Rubio says. They see a shutdown over war limits as a gift to an adversary and a political loser for Democrats. Many want the defense bill and munitions replenishment handled together, and say a clean stopgap keeps the government open while the real argument happens in the regular process.",
-      "next": "Watch for released megabill text and a Senate vote before the Friday, Dec. 11 midnight deadline.",
+      "next": "Watch for Senate text of the megabill and whether the House passes its March stopgap before Friday.",
       "src": [
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/house/6266374-house-proposes-march-stopgap"
+        ],
         [
           "The Hill",
           "C",
@@ -554,16 +564,6 @@
           "NPR",
           "LL",
           "https://www.npr.org/2026/11/20/nx-s1-6043190/fight-over-funding-for-iran-war-could-put-the-government-at-risk-of-a-shutdown"
-        ],
-        [
-          "Washington Examiner",
-          "LR",
-          "https://www.washingtonexaminer.com/news/senate/4822444/congress-megabill-government-funding-ndaa-farm-bill-shutdown-deadline/"
-        ],
-        [
-          "Fox News",
-          "R",
-          "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble"
         ]
       ]
     },
@@ -908,8 +908,8 @@
       "story": [
         "Tesla and SpaceX said in SEC filings Monday, Dec. 7, that they ended merger talks after failing to agree on terms, with valuation the central obstacle, CNBC, Fox Business and Bloomberg reported. Both companies dissolved their special committees. Tesla shares fell 10.36% in regular trading Monday, and SpaceX shares slipped 2.89%.",
         "CNBC's David Faber reported sources saying the talks included a possible premium of 10% to 30% on Tesla stock, but the sides could not agree. An analyst firm, Yorkville Ives, wrote that Tesla would have needed a valuation above $475 a share. William Blair analysts suggested regulatory scrutiny was likely a factor because SpaceX is a Pentagon contractor and Tesla builds in Shanghai.",
-        "Musk had said in October there was a lot of merit to combining the companies but that he was a conflicted party. No Musk statement on the collapse turned up in the reports. One analyst said a deal could still happen later, but is clearly off for now (CNBC).",
-        "Tesla now faces pressure to show a new growth driver without the SpaceX tie-up."
+        "Musk had said in October there was a lot of merit to combining the companies but that he was a conflicted party. No Musk statement on the collapse turned up in the reports. On Tuesday premarket Tesla was down about another 1.4% (CNBC). Baird downgraded Tesla to neutral and cut its price target to $375 from $475, and JPMorgan cut its target to $380 from $430 (CNBC). Dan Ives still expects a merger at some point, and Wolfe Research read the outcome as positive for SpaceX.",
+        "Tesla now faces pressure to show a new growth driver without the SpaceX tie-up. TechCrunch argued the merger \"was never going to add up\"."
       ],
       "why": "Tesla had run up on merger hopes, so the collapse removed a catalyst and led Monday's tech selloff. Investors will now judge Tesla on its own growth plans.",
       "facts": [
@@ -917,14 +917,19 @@
         "Tesla fell 10.36% Monday; SpaceX fell 2.89% (CNBC).",
         "Sources cited a possible 10% to 30% premium on Tesla.",
         "Analysts point to regulatory scrutiny as a likely hurdle (William Blair).",
-        "Both special committees were dissolved."
+        "Baird downgraded Tesla to neutral; JPMorgan cut its target to $380 (CNBC)."
       ],
-      "next": "Watch for Tesla's reaction in trading Tuesday and any Musk comment on future talks.",
+      "next": "Watch whether Tesla stabilizes after analyst downgrades and whether Musk comments on future talks.",
       "src": [
         [
           "CNBC",
           "C",
           "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/07/tesla-stock-spacex-merger-talks-end.html"
         ],
         [
           "Fox Business",
@@ -940,6 +945,11 @@
           "TechCrunch",
           "C",
           "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
         ]
       ]
     },
@@ -949,21 +959,22 @@
       "motif": "chip",
       "thread": "ai-trade-selloff",
       "when": "Nvidia 10-Q",
-      "title": "Nvidia slides again as its delayed 10-Q and Huang probe weigh on AI stocks",
-      "summary": "Nvidia fell about 5.7% Monday after flagging material weaknesses; its filing is due Wednesday.",
+      "title": "Nvidia slides again as its delayed 10-Q and Huang probe weigh on AI stocks; S&P flags credit risk",
+      "summary": "Nvidia fell about 5.7% Monday after flagging material weaknesses, and S&P Global put it on CreditWatch.",
       "story": [
         "Nvidia fell about 5.7% Monday, Bloomberg and CNBC reported, extending a rout after the company said Dec. 4 it needed more time to file its quarterly 10-Q. Shares fell 25% in November, their worst month since 2022, and 7.8% in Friday's regular session (CNBC).",
         "In the filing, Nvidia said it \"identified material weaknesses\" in internal control over financial reporting and said its board commissioned an outside investigation on Nov. 8 that also reviews possible export-control violations (CNBC, Axios). Bloomberg reported Nvidia is also reviewing certain shipments of controlled products in Taiwan. Axios reports the company has until Wednesday to file, and that missing the deadline could start a process that could lead to Nasdaq delisting, though not immediately.",
-        "Analysts are split. Bernstein's Stacy Rasgon called the shares extremely inexpensive but warned investors may react sharply to news (CNBC). The broader AI trade is also under pressure from a WSJ report on OpenAI's revenue.",
+        "S&P Global placed Nvidia on CreditWatch over governance concerns, warning of a possible downgrade within 90 days (CNBC). Analysts are split. Bernstein's Stacy Rasgon called the shares extremely inexpensive but warned investors may react sharply to news (CNBC). Tuesday's midday coverage had Nvidia up about 1.6% premarket while retail buyers kept buying (CNBC). Reports conflict on the filing: Axios says the company has until Wednesday, while others say it missed a Dec. 4 deadline.",
         "Bitcoin, meanwhile, hit its lowest level in nearly three years Saturday at $40,876 before rebounding to about $48,000 Monday, CNBC reported."
       ],
       "why": "Nvidia anchors the AI trade, so accounting doubts and a political probe hit chip, cloud and crypto-linked names together. The Wednesday filing is the next test.",
       "facts": [
         "Nvidia fell about 5.7% Monday (Bloomberg, CNBC).",
         "The stock dropped 25% in November and 7.8% on Friday.",
-        "The 10-Q is due Wednesday, Dec. 9 (Axios).",
+        "The 10-Q is expected around Wednesday, Dec. 9 (Axios); reports conflict on the exact deadline.",
         "Nvidia cited material weaknesses and a Taiwan shipment review.",
-        "Bitcoin fell to $40,876 Saturday and rebounded to about $48,000 Monday (CNBC)."
+        "Bitcoin fell to $40,876 Saturday and rebounded to about $48,000 Monday (CNBC).",
+        "S&P Global put Nvidia on CreditWatch (CNBC)."
       ],
       "next": "Nvidia's 10-Q is due Wednesday, Dec. 9.",
       "src": [
@@ -986,8 +997,14 @@
           "CNBC",
           "C",
           "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
         ]
-      ]
+      ],
+      "flag": "Reports conflict on whether the 10-Q deadline was Dec. 4 or Wednesday, Dec. 9."
     },
     {
       "id": "inference",
@@ -1161,44 +1178,50 @@
       ]
     },
     {
-      "id": "openairev",
+      "id": "aipolicy",
       "section": "ai",
-      "motif": "automaton",
-      "thread": "ai-trade-selloff",
-      "when": "OpenAI revenue",
-      "title": "WSJ: OpenAI ended November about 20% short of its revenue target",
-      "summary": "The company is near $50 billion annualized revenue, roughly flat from two months earlier, with a sluggish GPT-6.2 debut blamed.",
+      "motif": "scroll",
+      "thread": "ai-pacing",
+      "when": "AI safety law",
+      "title": "Microsoft's Brad Smith asks Congress for AI safety law in 2027 as Amodei pushes a slowdown",
+      "summary": "Microsoft's president says AI is \"slipping beyond our control\" while the Trump administration argues a slowdown would help China.",
       "story": [
-        "The Wall Street Journal reported Dec. 4 that OpenAI ended November at about $50 billion in annualized revenue, roughly 20% below its internal fourth-quarter target, CNBC and Bloomberg reported. The figure was essentially flat from two months earlier, and the WSJ attributed much of the miss to a sluggish debut for GPT-6.2.",
-        "Markets reacted. CNBC says neocloud and chip stocks fell sharply, with Oracle down almost 9% and Nvidia down 7% that day. Bloomberg tied the report to a global AI selloff.",
-        "OpenAI told CNBC through a source that broader trend lines remain strong amid growing consumer monetization and that internal targets can be volatile. In an internal memo, Greg Brockman said top-line revenue is the company's most important business metric and that free and cheap ChatGPT tiers are staying. OpenAI had earlier told investors revenue hit $50 billion at the end of September, below a widely reported $68 billion.",
-        "Microsoft has taken steps to diversify away from OpenAI, though Azure still supplies much of its compute."
+        "Microsoft President Brad Smith asked Congress on Tuesday to pass AI safety legislation in 2027, saying AI is \"slipping beyond our control\" (CNBC). The call adds a big-tech voice to a push by AI lab chiefs for rules on frontier models.",
+        "Last week Anthropic CEO Dario Amodei said the company delayed pretraining of its next model by at least six weeks, from November to January, and moved more than 100 technical employees to alignment, security and safeguard work (CNBC, TechCrunch). He said the delay was not a response to a specific incident. He wants a mandatory block on training or deploying models that cross capability thresholds without matching safety gains, plus a 60 to 90 day waiting period, and Anthropic will test a 14-day version itself (TechCrunch, Axios).",
+        "Critics disagree from both directions. CivAI's Andrew Yoon called the proposals too fast, and LawAI's Charlie Bullock said Anthropic's lobbying fits a company that wants little oversight (TechCrunch). David Sacks called the plan regulatory capture, and the Trump administration argues a slowdown benefits China (Fox News, TechCrunch). Amodei himself said a global pause that includes China is unlikely (Fox News).",
+        "What it means: the debate is moving from lab statements toward specific bills in Congress and Sacramento."
       ],
-      "flag": "The revenue target and shortfall come from the WSJ; OpenAI has not confirmed the figures.",
-      "why": "OpenAI's growth underpins huge data-center commitments across Oracle, Nvidia and others, so a stall changes the math for the whole AI buildout.",
+      "why": "Frontier labs are now asking for binding rules, which could set waiting periods and capability gates for every major model release. The politics will shape release schedules and costs.",
       "facts": [
-        "WSJ: OpenAI's annualized revenue is about $50 billion, about 20% below target.",
-        "The figure is roughly flat from two months earlier.",
-        "Oracle fell almost 9% and Nvidia about 7% on the report (CNBC).",
-        "Brockman said top-line revenue is the key metric.",
-        "OpenAI says trend lines remain strong."
+        "Microsoft's Brad Smith asked Congress for AI safety legislation in 2027 (CNBC).",
+        "Anthropic delayed pretraining its next model from November to January (CNBC, TechCrunch).",
+        "Amodei proposes a 60 to 90 day waiting period; Anthropic will test 14 days.",
+        "David Sacks calls the plan regulatory capture (TechCrunch).",
+        "Amodei says a global pause including China is unlikely (Fox News)."
       ],
-      "next": "Watch for OpenAI's next revenue update and any GPT-6.2 fixes.",
+      "left": "Progressives say the labs themselves are warning that the technology may outrun control, so voluntary pledges are not enough. They back binding capability thresholds, outside safety evaluators and waiting periods, as California is exploring. They argue that a race with no rules risks harms to workers and the public that no company will price in on its own.",
+      "right": "Conservatives and the administration argue that slowing U.S. labs hands the lead to China, which will not pause. Critics like David Sacks see big incumbents writing rules that lock out smaller rivals. They prefer targeted measures against specific harms, federal preemption of state patchworks and speed in building American compute and models.",
+      "next": "Watch for the California AI bill package once the Legislature convenes and any federal bill text in early 2027.",
       "src": [
         [
           "CNBC",
           "C",
-          "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+          "https://cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
         ],
         [
-          "Bloomberg",
+          "TechCrunch",
           "C",
-          "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+          "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
         ],
         [
-          "CNBC",
+          "Axios",
           "C",
-          "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+          "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://foxnews.com/live-news/ai-tech-race-boom-innovation-us-china-december-7"
         ]
       ]
     },
@@ -1290,10 +1313,11 @@
     }
   ],
   "briefs": [
-    "Gaia's DR4 release also includes thousands of candidate exoplanets (Space.com).",
     "BART picked developers for 643 homes, 176 of them affordable, on Fremont Station land; the developers hope for approval in 2027 and construction in 2028 (SF Chronicle).",
     "Wealthy Silicon Valley enclaves and some I-680 towns rejected the regional transit tax that passed with about 63% overall (SF Chronicle, KQED).",
     "Kushner said territory will be easier to resolve once the post-war relationship with Russia is defined, with Russia still demanding all of Donbas (CNN).",
-    "A CNBC survey found economists unanimous on a quarter-point Fed hike this week and two-thirds expecting another by March (CNBC)."
+    "A CNBC survey found economists unanimous on a quarter-point Fed hike this week and two-thirds expecting another by March (CNBC).",
+    "WSJ reported OpenAI ended November about 20% short of its revenue target, near $50 billion annualized (CNBC, Bloomberg).",
+    "S&P Global put Nvidia on CreditWatch over governance concerns (CNBC)."
   ]
 }
