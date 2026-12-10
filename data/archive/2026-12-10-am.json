@@ -1,0 +1,1156 @@
+{
+  "updatedAt": "2026-12-10T14:06:24Z",
+  "label": "Morning edition",
+  "summary": "Keanu, **funding runs out at the end of Friday** and the Senate has not yet voted on the House stopgap through March 19 (The Hill, Fox News, Washington Examiner). Senate Democrats blocked Thune's bigger package 45-50, and they want language barring new offensive strikes on Iran (The Hill, NBC News). Trump rejected calls to pull troops from the Iran war, and a draft Pentagon memo would suspend Ukraine support in a shutdown, which Republican Sen. Tillis called \"disgusting, dangerous and deadly\" (The Hill, NBC News). The Fed raised rates to 4%-4.25% on a 12-0 vote and signaled two more hikes in 2027, and **November CPI lands this morning** (CNBC, Fox Business, Bloomberg). Locally, **a federal judge ordered ICE's Bay Area chief to testify** about arrests that followed DMV plate lookups, a practice the Chronicle says reached Pleasanton and Livermore (SF Chronicle, KTVU). Israel's Knesset votes today on Gadi Eisenkot's government (NPR, Axios). On the markets, Tesla fell 4.3% after the SpaceX merger collapsed and Microsoft lost 4% in a software pullback, while indexes closed flat (CNBC, live data). Nvidia's 10-Q disclosed federal probes and **Huang testifies in a classified hearing today** (CNBC, The Hill). In AI, Google opened its Gemini agent to OpenAI and Anthropic models (Axios, CNBC), and Ramp data shows **token use up 89% with flat spending** (TechCrunch). BepiColombo's two orbiters separated at Mercury (Space.com).",
+  "alerts": [
+    {
+      "text": "Government funding lapses at the end of Friday, Dec. 11, and the Senate has not yet voted on the House stopgap.",
+      "level": "high",
+      "story": "fundingdeal"
+    },
+    {
+      "text": "November CPI is out this morning and could move the S&P 500 by about 1.2% either way, with Nvidia, Microsoft and Tesla on your watchlist.",
+      "level": "watch",
+      "story": "fedcpi"
+    },
+    {
+      "text": "A judge has ordered ICE's Bay Area field office director to testify, reportedly Dec. 14, about arrests in towns near Fremont.",
+      "level": "watch",
+      "story": "icebay"
+    },
+    {
+      "text": "Fremont Station parking and bike access stay reduced through February 2027 for track rebuilding, BART says.",
+      "level": "info"
+    }
+  ],
+  "highlights": [
+    {
+      "story": "fundingdeal",
+      "text": "Senate Democrats blocked Thune's package 45-50; funding lapses Friday unless the Senate takes up the House stopgap."
+    },
+    {
+      "story": "fedcpi",
+      "text": "The Fed hiked to 4%-4.25% and signaled two more hikes; November CPI lands this morning."
+    },
+    {
+      "story": "icebay",
+      "text": "A federal judge ordered ICE's Bay Area chief to explain arrests that followed DMV plate lookups."
+    },
+    {
+      "story": "nvidiahuang",
+      "text": "Nvidia disclosed SEC, DOJ and Commerce probes as Huang faces a classified House hearing."
+    },
+    {
+      "story": "jevons",
+      "text": "Ramp data shows AI token use up 89% since July while total spending stays flat."
+    }
+  ],
+  "stat": {
+    "label": "Nvidia vs. its October record",
+    "value": "-44%",
+    "note": "Per CNBC, as probes and a House hearing add pressure."
+  },
+  "markets": {
+    "asOf": "Wed Dec 9, 9:45 PM ET",
+    "wrap": "Stocks swung during Warsh's press conference and finished **roughly flat**, with the Nasdaq up 0.16% (CNBC). Microsoft fell 3.98% in a software pullback that also hit Adobe and Salesforce (CNBC). Tesla dropped another 4.30% after SpaceX merger talks ended (CNBC, Axios), and Nvidia rose 2.28% after filing its delayed 10-Q (CNBC). Futures pointed lower Thursday as traders waited for **November CPI** (CNBC, Bloomberg).",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": "7,258.07",
+        "raw": 7258.07,
+        "change": "+0.01%",
+        "dir": "up",
+        "time": 1796853162,
+        "spark": [
+          7520.93,
+          7619.38,
+          7592.4,
+          7561.67,
+          7416.59,
+          7340.53,
+          7323.63,
+          7175.83,
+          6910.39,
+          7237.17,
+          7201.09,
+          7182.78,
+          7297.49,
+          7344.73,
+          7404.2,
+          7401.26,
+          7405.98,
+          7297.07,
+          7222.54,
+          7257.08,
+          7258.07
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "price": "50,735.17",
+        "raw": 50735.17,
+        "change": "-0.01%",
+        "dir": "down",
+        "time": 1796853179,
+        "spark": [
+          52231.89,
+          52486.49,
+          52297.09,
+          52347.55,
+          51608.17,
+          50759.42,
+          50198.17,
+          49097.06,
+          48147.33,
+          49595.31,
+          50018.7,
+          50182.95,
+          50774.94,
+          50823.73,
+          50935.33,
+          51257.32,
+          51156.87,
+          50760.79,
+          50420.61,
+          50738.8,
+          50735.17
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "price": "24,063.38",
+        "raw": 24063.383,
+        "change": "+0.16%",
+        "dir": "up",
+        "time": 1796854559,
+        "spark": [
+          25065.87,
+          25466.19,
+          25366.09,
+          25136.27,
+          24509.76,
+          24328.38,
+          24429.88,
+          23879.2,
+          22617.73,
+          24089.56,
+          23733.54,
+          23585.8,
+          24129.5,
+          24479.21,
+          24800.05,
+          24689.01,
+          24773.02,
+          24186.78,
+          23826.04,
+          24026.11,
+          24063.38
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "name": "10-yr Treasury",
+        "price": "4.94%",
+        "raw": 4.937,
+        "change": "-1.34%",
+        "dir": "down",
+        "time": 1796846395,
+        "spark": [
+          4.86,
+          4.98,
+          5.0,
+          5.1,
+          5.15,
+          5.12,
+          5.1,
+          5.07,
+          5.05,
+          4.91,
+          4.92,
+          4.9,
+          4.85,
+          4.94,
+          4.92,
+          5.05,
+          5.08,
+          5.08,
+          5.02,
+          5.0,
+          5.0,
+          4.94
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "price": "$81.67",
+        "raw": 81.67,
+        "change": "-0.41%",
+        "dir": "down",
+        "time": 1796870712,
+        "spark": [
+          86.85,
+          86.04,
+          86.53,
+          88.74,
+          88.56,
+          85.72,
+          86.01,
+          83.26,
+          83.21,
+          83.98,
+          80.17,
+          82.05,
+          83.68,
+          83.08,
+          82.4,
+          86.41,
+          86.99,
+          84.36,
+          83.15,
+          81.59,
+          82.29,
+          82.01,
+          81.67
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "Bitcoin",
+        "price": "$48,914",
+        "raw": 48913.99,
+        "change": "-3.00%",
+        "dir": "down",
+        "time": 1796871315,
+        "spark": [
+          73720.12,
+          73964.47,
+          71342.97,
+          68249.27,
+          64128.05,
+          65305.06,
+          64855.84,
+          64893.95,
+          62987.27,
+          61901.82,
+          58798.98,
+          60094.09,
+          61161.91,
+          61210.98,
+          59747.77,
+          60378.2,
+          60494.71,
+          59866.37,
+          59321.42,
+          59959.48,
+          59535.66,
+          59621.58,
+          58867.99,
+          52760.89,
+          45358.29,
+          43018.34,
+          46408.95,
+          47403.43,
+          47297.52,
+          48913.99
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": "$132.82",
+        "raw": 132.82,
+        "change": "+2.28%",
+        "dir": "up",
+        "time": 1796850001,
+        "spark": [
+          168.89,
+          173.73,
+          166.19,
+          162.85,
+          156.14,
+          155.46,
+          150.96,
+          145.98,
+          125.53,
+          165.05,
+          155.38,
+          149.3,
+          150.49,
+          152.55,
+          156.67,
+          151.72,
+          150.57,
+          138.81,
+          130.87,
+          129.86,
+          132.82
+        ],
+        "note": "Rebounded from an early drop after filing its delayed 10-Q (CNBC)."
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": "$352.27",
+        "raw": 352.27,
+        "change": "-0.50%",
+        "dir": "down",
+        "time": 1796850001,
+        "spark": [
+          348.51,
+          355.63,
+          354.88,
+          356.27,
+          352.78,
+          351.91,
+          352.45,
+          349.21,
+          342.56,
+          349.08,
+          354.07,
+          355.58,
+          358.54,
+          354.0,
+          351.19,
+          350.95,
+          346.85,
+          345.87,
+          349.46,
+          354.05,
+          352.27
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": "$457.89",
+        "raw": 457.89,
+        "change": "-3.98%",
+        "dir": "down",
+        "time": 1796850001,
+        "spark": [
+          533.16,
+          521.13,
+          523.0,
+          523.88,
+          517.99,
+          506.24,
+          508.29,
+          498.3,
+          484.52,
+          492.5,
+          496.13,
+          489.93,
+          492.85,
+          487.2,
+          475.46,
+          476.54,
+          467.11,
+          450.0,
+          458.57,
+          476.88,
+          457.89
+        ],
+        "note": "Led a software pullback; Adobe and Salesforce also fell (CNBC)."
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": "$282.54",
+        "raw": 282.54,
+        "change": "-0.71%",
+        "dir": "down",
+        "time": 1796850001,
+        "spark": [
+          287.38,
+          293.45,
+          298.7,
+          295.77,
+          283.72,
+          280.2,
+          282.44,
+          272.66,
+          265.29,
+          282.1,
+          279.05,
+          273.1,
+          274.96,
+          295.16,
+          299.98,
+          291.63,
+          291.71,
+          285.39,
+          287.75,
+          284.55,
+          282.54
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": "$349.02",
+        "raw": 349.02,
+        "change": "-4.30%",
+        "dir": "down",
+        "time": 1796850000,
+        "spark": [
+          379.78,
+          390.84,
+          397.45,
+          390.22,
+          379.74,
+          380.11,
+          383.72,
+          374.41,
+          345.82,
+          385.46,
+          384.68,
+          380.14,
+          400.0,
+          413.73,
+          424.46,
+          424.59,
+          424.76,
+          410.65,
+          368.12,
+          364.7,
+          349.02
+        ],
+        "note": "Extended losses after SpaceX merger talks ended Monday (CNBC, Axios)."
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": "$257.55",
+        "raw": 257.55,
+        "change": "-0.72%",
+        "dir": "down",
+        "time": 1796850001,
+        "spark": [
+          270.87,
+          266.17,
+          267.44,
+          266.66,
+          257.75,
+          257.89,
+          267.74,
+          257.37,
+          246.82,
+          255.39,
+          252.29,
+          244.43,
+          254.12,
+          258.74,
+          262.48,
+          262.47,
+          258.78,
+          254.52,
+          255.26,
+          259.43,
+          257.55
+        ]
+      }
+    ]
+  },
+  "earnings": [],
+  "weather": {
+    "place": "Fremont, CA",
+    "tz": "America/Los_Angeles",
+    "current": {
+      "temp": 52.9,
+      "feels": 46.7,
+      "hum": 47,
+      "wind": 6.1,
+      "cond": "clear"
+    },
+    "days": [
+      {
+        "date": "2026-12-08",
+        "hi": 66,
+        "lo": 39,
+        "cond": "partly",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-09",
+        "hi": 66,
+        "lo": 41,
+        "cond": "clear",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-10",
+        "hi": 59,
+        "lo": 42,
+        "cond": "cloudy",
+        "pop": 2
+      },
+      {
+        "date": "2026-12-11",
+        "hi": 56,
+        "lo": 43,
+        "cond": "drizzle",
+        "pop": 15
+      },
+      {
+        "date": "2026-12-12",
+        "hi": 57,
+        "lo": 44,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-13",
+        "hi": 58,
+        "lo": 44,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-14",
+        "hi": 61,
+        "lo": 45,
+        "cond": "partly",
+        "pop": 0
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "fundingdeal",
+      "section": "politics",
+      "motif": "capitol",
+      "when": "Deadline Friday",
+      "title": "Senate Democrats block Thune's funding package as a Friday shutdown looms",
+      "summary": "The House passed a stopgap through March 19, but Senate Democrats blocked a larger bundle 45-50 and the Senate has not yet voted on the House bill.",
+      "story": [
+        "Senate Democrats on Wednesday blocked Majority Leader John Thune's procedural vote on a broad package, 45-50, short of the 60 needed. The Hill called the vehicle a \"shell bill\"; Fox News and the Washington Examiner also covered the vote. Government funding runs out at the end of Friday, Dec. 11. The House had already passed a stopgap, 344-74 by most counts (344-77 in one report), that funds the government through March 19, 2027 and includes full-year bills for military construction-VA and the legislative branch (The Hill, Washington Examiner, NBC News).",
+        "Thune wanted to attach the defense authorization bill, the farm bill and a FISA extension. Democrats said they lacked details of the final package and want any defense money to bar new offensive strikes on Iran. They have signaled they could accept the House stopgap and push the NDAA and farm bill into 2027 (The Hill). Sen. John Kennedy said, \"We'll probably end up doing the House CR; it's my best guess.\"",
+        "The White House is involved in the Iran language talks and is urging both sides to avoid a shutdown (The Hill). Trump has threatened to pull troops from Asia, Europe and Africa and cut foreign aid if there is a shutdown (The Hill, NBC News). The Hill's reporting found no confirmed Senate vote on the House bill for Thursday, so the timing could still change."
+      ],
+      "facts": [
+        "Senate cloture on Thune's shell bill failed 45-50 on Wednesday; 60 votes were needed.",
+        "The House stopgap runs to March 19, 2027 and passed 344-74 (one report says 344-77).",
+        "The deadline is the end of Friday, Dec. 11 (one outlet cited Dec. 11 directly).",
+        "Democrats want language barring new offensive strikes on Iran in any defense money.",
+        "Thune's package would have carried the NDAA, farm bill and a FISA extension."
+      ],
+      "next": "Watch for a Senate vote on the House stopgap before midnight Friday, Dec. 11.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/senate-dems-block-government-funding-package-just-days-before-shutdown-deadline"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/house/4828345/house-passes-funding-plan-senate-megabill-stalls-friday-shutdown/"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-supreme-court-deportations-congress-shutdown-live-updates-rcna613652"
+        ]
+      ],
+      "thread": "funding-deadline",
+      "left": "Democrats say they cannot sign a blank check. They have not seen the final text of a package that would fund a war Congress never authorized, and they argue the naval blockade in the Strait of Hormuz is itself an act of war. A clean stopgap that keeps the lights on through March 19 is a fair compromise, and they note the House passed it by a huge bipartisan margin. In their telling, the shutdown threat comes from a White House that wants to use troops and Ukraine aid as leverage.",
+      "right": "Republicans argue that Democrats are risking a shutdown to extract policy limits on a sitting commander in chief during active hostilities. Thune says a bigger package that carries the defense bill, the farm bill and FISA is how Congress should finish its year, and that stripping it down only postpones hard work. Conservatives add that the House already did its job on a bipartisan basis, so the Senate minority is the one holding up a vote on the funding bill the Senate can pass at any time."
+    },
+    {
+      "id": "iranpowers",
+      "section": "politics",
+      "motif": "swords",
+      "when": "War powers",
+      "title": "Trump rejects calls to pull troops from Iran as Democrats press for strike limits",
+      "summary": "Trump says troops stay because Iran cannot have a nuclear weapon, while Democrats push to bar new offensive strikes in the funding deal.",
+      "story": [
+        "President Trump said Wednesday he will not withdraw U.S. troops from the Iran war, arguing on Truth Social that the United States is winning and that Iran cannot be allowed a nuclear weapon, The Hill reported. The comments came as Democrats pushed to include a measure in the funding deal that would defund offensive military operations against Iran. Sen. Tammy Duckworth is leading the Senate Democratic side of those talks (The Hill).",
+        "Democrats have argued that the naval blockade in the Strait of Hormuz is an act of war and should be covered by the restriction. Negotiators had roughly 30 hours of floor time to settle language, and Thune delayed a procedural vote after Democrats objected (The Hill). Separately, House Republicans blocked a Democratic effort led by Rep. Al Green to impeach Trump over military operations against Iran (The Hill).",
+        "The diplomatic track is stalled. Fox News reported on Dec. 8 that Iran's parliamentary speaker, Mohammad Bagher Ghalibaf, said he ordered commanders to fire on U.S. vessels that crossed a designated point during talks led by Vice President Vance, which ended after 21 hours without a deal. The ceasefire Trump announced April 7 followed the U.S. and Israeli operations that began Feb. 28. Whether a ceasefire currently holds could not be confirmed from the reporting found."
+      ],
+      "facts": [
+        "Trump said Wednesday that troops will stay in the Iran war.",
+        "Democrats want funding language barring new offensive strikes on Iran.",
+        "Democrats say the Hormuz blockade counts as an act of war.",
+        "House Republicans blocked an Al Green resolution to impeach Trump.",
+        "Fox News reported Iran's Ghalibaf said he ordered fire on U.S. vessels during talks that ended with no deal."
+      ],
+      "next": "Watch whether negotiators land Iran language in the funding deal before Friday midnight.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6269300-democrats-block-shutdown-deal/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/iran-negotiator-ordered-us-warship-strike-amid-vance-talks-target-immediately"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/house/4828345/house-passes-funding-plan-senate-megabill-stalls-friday-shutdown/"
+        ]
+      ],
+      "thread": "iran-war",
+      "flag": "Whether a ceasefire is currently in effect could not be confirmed; the Fox News Islamabad item is dated Dec. 8 and describes the April talks.",
+      "left": "Democrats argue that the Constitution gives Congress the power to declare war and that months of fighting with no authorization is a failure Congress must correct. Tying limits on new offensive strikes to must-pass spending is the one lever the minority has. They say the Hormuz blockade is a use of force, and that a president who threatens to pull troops from allies to win a budget fight is not a steady hand on national security.",
+      "right": "Republicans say Iran attacked shipping, targeted U.S. forces and cannot be trusted with a nuclear weapon, so the president needs room to respond. Restricting offensive action by statute, they argue, tells Tehran which pressure Washington will not apply, and it ties the hands of commanders in the middle of a war. They see the funding fight as Democrats using a shutdown to win a war-powers vote they have lost repeatedly on the floor."
+    },
+    {
+      "id": "ukrainememo",
+      "section": "politics",
+      "motif": "shield",
+      "when": "Ukraine aid",
+      "title": "Pentagon draft memo would halt Ukraine support if the government shuts down",
+      "summary": "Senators from both parties criticized a draft memo that would suspend Pentagon support for Ukraine in a shutdown.",
+      "story": [
+        "Defense Secretary Pete Hegseth has prepared a memo that would suspend all Pentagon activities in support of Ukraine if the government shuts down Friday, The Hill reported. The Wall Street Journal, as relayed by The Hill, reported the draft would also stop support and withdraw troops from Europe if Congress does not agree on a spending deal. A senior Pentagon official confirmed that the memo would take effect in a shutdown (The Hill). The memo is unsigned.",
+        "Trump wrote on Truth Social that a shutdown would force troop moves from Asia, Europe and Africa, and NBC News reported he also threatened to cut Ukraine aid (NBC News). Sen. Thom Tillis, a Republican, called the threats \"disgusting, dangerous and deadly.\" Democratic Sens. Gary Peters and Richard Blumenthal called the plan irresponsible, and Sen. Chris Coons called it a dysfunctional negotiating tactic (The Hill). Rep. Brian Fitzpatrick called the threats to cut aid \"incredibly irresponsible\" (The Hill).",
+        "Separately, The Hill reported Zelensky doubts Trump wants Ukraine to win the war with Russia. NPR noted Putin used his year-end news conference this week to claim Russian gains and boast of his nuclear arsenal, and that U.S.-led talks to end the war remain deadlocked."
+      ],
+      "facts": [
+        "Hegseth has an unsigned draft memo suspending Pentagon support for Ukraine in a shutdown.",
+        "A senior Pentagon official confirmed it would take effect if the government shuts down.",
+        "Sen. Thom Tillis (R-N.C.) called the threats \"disgusting, dangerous and deadly.\"",
+        "Trump said a shutdown would force troop moves from Asia, Europe and Africa.",
+        "U.S.-led talks to end the war in Ukraine remain deadlocked, per NPR."
+      ],
+      "next": "Watch whether the memo is signed if funding lapses at midnight Friday.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/defense/6267347-senators-slam-ukraine-aid-cuts/"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/defense/6269107-zelensky-doubts-trump-wants-ukraine-win/"
+        ]
+      ],
+      "thread": "ukraine-us-rift",
+      "blindspot": "Coverage found came from NBC News and The Hill; no right-leaning outlet coverage of the memo turned up in searches.",
+      "left": "Democrats say the memo shows how the administration treats allies and Congress as bargaining chips. Cutting off support for a country under daily missile attack, and floating troop withdrawals from Europe and Asia, turns a budget fight into a gift for Moscow. Republican critics such as Tillis make the same point, which Democrats see as proof that this is not a partisan complaint.",
+      "right": "Supporters of the White House say the memo is contingency planning that any department does when appropriations lapse, and it has not been signed. They argue that a shutdown caused by Senate Democrats is what would endanger Ukraine support, and that responsibility for avoiding it sits with the minority blocking a stopgap. Many conservatives also want allies to carry more of the burden, so they see pressure on Europe as leverage, not recklessness."
+    },
+    {
+      "id": "icebay",
+      "section": "local",
+      "motif": "scales",
+      "when": "Bay Area",
+      "title": "Federal judge orders ICE's Bay Area chief to testify on arrests and DMV plate checks",
+      "summary": "Judge Vince Chhabria wants ICE's local field office director to answer questions about a pattern of arrests he calls lawless.",
+      "story": [
+        "U.S. District Judge Vince Chhabria in San Francisco ordered ICE's Bay Area field office director to appear in court to answer questions about whether ICE has directed agents to arrest undocumented immigrants without legal justification, the San Francisco Chronicle reported. KTVU reported that the judge cited paperwork appearing only after detention and wrote that the records \"raise the alarming possibility that ICE backdated the warrants to paper over unlawful arrests.\" KTVU named Sergio Albarran as the official ordered to testify on Dec. 14.",
+        "The Chronicle reported that ICE agents have repeatedly arrested Latino immigrants after running a vehicle's license plate through California DMV records and then checking the owner's immigration history. According to the Chronicle, an Alameda County legal aid network counted seven vehicle stops that ended in arrests in Pleasanton and Livermore on a single Tuesday. KTVU said judges ordered the release of two men named in the case, Fredy Abimael Lopez Perez of San Rafael and Villicana of East Palo Alto.",
+        "A DHS spokesperson told KTVU that officers use reasonable suspicion to investigate immigration status and probable cause to make arrests. The Tri-Valley arrests are close to Fremont, and the DMV data practice is a state-level privacy question as well as a federal one."
+      ],
+      "facts": [
+        "Judge Chhabria ordered ICE's Bay Area field office director to answer questions in court.",
+        "KTVU named acting director Sergio Albarran and a Dec. 14 testimony date; another KTVU version named a replacement.",
+        "The Chronicle describes arrests that follow DMV license-plate lookups.",
+        "Seven vehicle stops ending in arrests were counted in Pleasanton and Livermore on one Tuesday, per a legal aid network.",
+        "DHS says officers use reasonable suspicion for inquiries and probable cause for arrests."
+      ],
+      "next": "Watch the Dec. 14 hearing, if the date holds.",
+      "src": [
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/ice-arrests-dmv-22556828.php"
+        ],
+        [
+          "KTVU",
+          "C",
+          "https://www.ktvu.com/news/judge-san-francisco-alleges-ice-backdating-arrest-warrants"
+        ]
+      ],
+      "thread": "ice-bay-area",
+      "flag": "The hearing date and the identity of the official come from KTVU and differ between versions of the report; the Chronicle did not give a date in the text found.",
+      "blindspot": "Covered mainly by center and left-leaning outlets; no right-leaning coverage found.",
+      "left": "Civil liberties advocates say the case shows how federal agents turn state data into a dragnet. Running plates against DMV records and checking immigration history on people who were never suspected of a crime, they argue, is warrantless surveillance. A judge's finding that records may have been backdated, if it holds up, suggests the problem goes beyond a few bad stops and is a question of whether arrests were lawful at all.",
+      "right": "The administration says its officers follow the law and need to identify people who are in the country illegally, using the tools that exist. Conservatives argue that California's sanctuary policies force agents into street stops because the state will not cooperate on jail transfers, and that agents working an enforcement mission should not have to defend every stop before a judge. They also point out that the court has so far reviewed a handful of cases, not a proven pattern."
+    },
+    {
+      "id": "israelgov",
+      "section": "world",
+      "motif": "globe",
+      "when": "Israel vote",
+      "title": "Israel's Knesset votes on Eisenkot's new government",
+      "summary": "Gadi Eisenkot has a coalition deal with United Torah Judaism and a Knesset confidence vote set for Thursday.",
+      "story": [
+        "Israel's parliament is expected to vote Thursday, Dec. 10, on a government led by Gadi Eisenkot, which would end Benjamin Netanyahu's time as prime minister, NPR and Axios reported. Eisenkot signed a coalition deal with the ultra-Orthodox United Torah Judaism party on Wednesday and is set to be sworn in after a confidence vote, expected around 11 a.m. ET (Axios).",
+        "The two Arab parties, Ra'am and the Joint List, are staying out of the government, but their leaders have said they will back Eisenkot to keep Netanyahu from returning, Axios reported. That outside support makes the minority government workable and keeps the vote close. Netanyahu is pressuring members of Eisenkot's party to defect and has said the government is being formed by \"terror supporters,\" Axios reported.",
+        "Axios also reported that Defense Minister Israel Katz accused Eisenkot of rushing his announcement to head off a planned strike on Iran, which Eisenkot denied. The incoming government has pledged a major break from Netanyahu's foreign and national security policies (Axios). The budget is the next big test, because missing the deadline would trigger early elections."
+      ],
+      "facts": [
+        "The confidence vote is set for Thursday, Dec. 10.",
+        "Eisenkot signed a coalition deal with United Torah Judaism on Wednesday.",
+        "Ra'am and the Joint List say they will back him from outside the coalition.",
+        "Katz accused Eisenkot of rushing his announcement to stop an Iran strike; Eisenkot denied it.",
+        "Missing the budget deadline would trigger early elections."
+      ],
+      "next": "Watch the Knesset vote result today and the budget deadline that follows.",
+      "src": [
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/israeli-president-picks-netanyahu-rival-form-government-coalition-battle-looms"
+        ]
+      ],
+      "thread": "iran-war",
+      "left": "Progressives see a chance for a reset. A government that breaks with Netanyahu's coalition could change how Israel handles the Iran war, Gaza and its relations with Washington. They note that the Arab parties are backing it from outside to block a Netanyahu comeback, and they read that as a sign the old coalition's grip is weakening.",
+      "right": "Conservatives and Netanyahu's allies argue that a government that depends on Arab party votes is fragile and will struggle to make hard security decisions in wartime. The charge that Eisenkot rushed his announcement to stop an Iran strike, which he denies, reflects fear that a weak coalition will hesitate. Supporters of Israel on the right also worry about how the new government treats the U.S.-Israel alliance when Iran's nuclear program is still unresolved."
+    },
+    {
+      "id": "fedcpi",
+      "section": "economy",
+      "motif": "coins",
+      "when": "CPI today",
+      "title": "Fed hikes to 4%-4.25% and November CPI lands this morning",
+      "summary": "The Fed voted 12-0 to hike and signaled two more hikes in 2027; markets are bracing for the inflation report.",
+      "story": [
+        "The Federal Reserve voted 12-0 on Wednesday to raise its benchmark rate a quarter point to 4%-4.25%, and its projections show at least two more hikes in 2027, CNBC and Fox Business reported. Chair Kevin Warsh said he does not think inflation has gotten worse and that the decision was independent of the White House: \"Independent does not mean isolated\" (CNBC, Fox Business).",
+        "The November CPI report is out Thursday morning. The Dow Jones consensus, per CNBC, is a 0.1% monthly decline in headline CPI and a 0.2% rise in core, with year-over-year readings of 3.7% headline and 2.9% core. Options pricing implies about a 1.2% swing in the S&P 500 either way. Futures were lower early Thursday, with S&P 500 futures down 0.9% and Nasdaq-100 futures down 1.1% (CNBC). Bloomberg reported the Treasury rally faded as the inflation test approached. I could not find the actual CPI figures in sources at the time of writing.",
+        "The Hill reported Trump lambasted the Fed over the hike. Fox Business described him as criticizing the board and praising Warsh in earlier rounds, and CNBC reported an aide, Natalie Harp, emailed Fed governors demanding lower rates. Fox Business reported that much of recent inflation has been attributed to the Iran war and higher energy prices."
+      ],
+      "facts": [
+        "The Fed raised rates to 4%-4.25% on a 12-0 vote.",
+        "Officials signaled at least two more hikes in 2027.",
+        "Consensus for November CPI: headline -0.1% m/m, core +0.2%; 3.7% and 2.9% y/y.",
+        "The 10-year Treasury yield was 4.94% in the latest quote.",
+        "CPI is due Thursday morning; its result was not available in sources at time of writing."
+      ],
+      "next": "Watch the CPI print and market reaction today, then the Fed's next meeting.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-10/treasury-rally-fizzles-as-fed-s-inflation-fight-faces-cpi-test"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6267747-live-updates-trump-congress-government-shutdown-fed-interest-rates/"
+        ]
+      ],
+      "thread": "fed-hikes",
+      "flag": "The November CPI figures were not available in sources found; the numbers above are the consensus forecast.",
+      "left": "Critics on the left argue that raising rates into a war-driven energy shock hurts working families and housing without fixing the cause. If inflation comes from oil and shipping disruption, higher borrowing costs will not lower it, and they will raise costs for mortgages, credit cards and small businesses. They also note the rate path adds recession risk during a shutdown fight.",
+      "right": "Many conservatives back a Fed that fights inflation even when the president disagrees. They argue that price stability is the foundation for growth, and that cutting rates with CPI near 3.7% would repeat the mistakes of the 1970s. Some on the right want Trump to leave Warsh alone, since a central bank seen as yielding to the White House would push long-term rates higher, not lower."
+    },
+    {
+      "id": "nvidiahuang",
+      "section": "stocks",
+      "motif": "chip",
+      "when": "Nvidia probes",
+      "title": "Nvidia's 10-Q details federal probes as Huang faces a House hearing",
+      "summary": "Nvidia disclosed SEC, DOJ and Commerce probes tied to Megaspeed and export compliance; Huang testifies in a classified hearing today.",
+      "story": [
+        "Nvidia filed its delayed 10-Q on Wednesday, saying the SEC, Justice Department and Commerce Department are investigating matters related to Megaspeed and export control compliance, CNBC reported. The filing also says the SEC and multiple state authorities are investigating the company, and that the board commissioned an outside review on Nov. 8 into whether CEO Jensen Huang's relationship with Alice Huang led to legal or policy violations (CNBC). Nvidia said it cannot estimate a possible loss.",
+        "Jensen Huang is scheduled to testify Thursday at a classified hearing of the House Intelligence Committee, The Hill and CNBC reported. Last week he testified in closed-door sessions, and NBC News reported Nvidia's top lawyer told lawmakers he cannot explain why Huang took personal devices to China. Prosecutors in the Southern District of New York charged a Chinese executive with conspiracy to divert Nvidia technology to China, the first known prosecution tied to diverted Nvidia GPUs (CNBC).",
+        "Huang's salary through fiscal 2028 was cut to $1 and he forfeited unvested stock valued at about $189 million when he resigned in November, CNBC reported; CNBC headlines say he has since returned to lead the company. Per CNBC, the stock is down 44% from its October record. Today's quote in live.json is $132.82, up 2.28% on Wednesday after an early drop."
+      ],
+      "facts": [
+        "The 10-Q says the SEC, DOJ and Commerce are probing Megaspeed-related and export matters.",
+        "Nvidia's board began an outside review on Nov. 8.",
+        "Huang testifies Thursday in a classified House Intelligence hearing.",
+        "A Chinese executive was charged in New York with diverting Nvidia technology.",
+        "The stock is down 44% from its October record, per CNBC."
+      ],
+      "next": "Watch what leaks from Huang's classified hearing and any further SEC or DOJ action.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/technology/6270265-nvidia-ceo-house-intelligence-classified-briefing/"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+        ]
+      ],
+      "thread": "nvidia-huang-probe",
+      "flag": "Huang's current role is described inconsistently: CNBC reports he resigned in November and also reports his return; check Nvidia's own filing.",
+      "why": "Nvidia anchors the AI trade, and its governance risk now includes export law, the SEC and congressional scrutiny at once. A shareholder cannot size the possible loss, because the company itself says it cannot. The stock is far below its October peak, so every new disclosure matters for the whole group of AI-linked names."
+    },
+    {
+      "id": "teslamsft",
+      "section": "stocks",
+      "motif": "chart",
+      "when": "Tech slide",
+      "title": "Tesla extends its slide and Microsoft drops about 4% as software sells off",
+      "summary": "Tesla fell again after SpaceX merger talks ended; Microsoft led a software pullback while indexes closed flat.",
+      "story": [
+        "Tesla and SpaceX ended merger talks Monday because their special committees could not agree on terms, including valuation, CNBC, Axios and Fox Business reported. Tesla fell 10.36% on Monday, and live.json shows it down another 4.30% Wednesday to $349.02. Per CNBC, talks had included a possible premium of 10% to 30% on Tesla's stock. Baird downgraded Tesla to neutral and cut its target; Dan Ives said he would be \"very surprised if this eventually doesn't happen\" (CNBC).",
+        "Microsoft fell 3.98% Wednesday to $457.89 as software stocks pulled back, with Adobe also down more than 4% and Salesforce down about 3%, CNBC reported. Alphabet slipped 0.71% and Amazon 0.72%. Nvidia rose 2.28% after an early drop. The S&P 500 closed little changed and the Nasdaq rose 0.16% after stocks swung on Warsh's press conference (CNBC).",
+        "Markets now wait on Thursday's CPI. Bloomberg reported inflation data has overtaken the Fed decision as the top risk for traders. Bitcoin is down 3.00% to $48,914 and WTI crude is $81.67 (live.json)."
+      ],
+      "facts": [
+        "Tesla fell 4.30% Wednesday to $349.02 after a 10.36% drop Monday.",
+        "Microsoft fell 3.98% to $457.89 as software lagged.",
+        "Nvidia rose 2.28% to $132.82.",
+        "S&P 500 +0.01%, Dow -0.01%, Nasdaq +0.16% at last quote.",
+        "The 10-year yield was 4.94%; WTI crude was $81.67."
+      ],
+      "next": "Watch CPI-day trading and whether Tesla and SpaceX revive talks.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-09/inflation-replaces-fed-rate-move-as-stock-traders-biggest-worry"
+        ]
+      ],
+      "thread": "spacex-tesla-merger",
+      "flag": "CNBC's intraday reading of Microsoft (down more than 4%) differs slightly from the closing quote used here.",
+      "why": "Tesla's drop shows how much of its price rested on the merger story. Microsoft's decline fits a broader debate about whether AI will help or hurt software firms. With the 10-year near 4.94% and CPI due, valuations are sensitive to any inflation surprise."
+    },
+    {
+      "id": "quantumneutral",
+      "section": "engineering",
+      "motif": "atom",
+      "when": "Quantum",
+      "title": "Neutral-atom machines are moving toward error-corrected quantum computing",
+      "summary": "Microsoft and Atom Computing plan a 50-logical-qubit machine for early 2027, and new papers report logical qubits on neutral atoms.",
+      "story": [
+        "IEEE Spectrum reports that Microsoft and Atom Computing will deliver a machine called Magne to the Export and Investment Fund of Denmark and the Novo Nordisk Foundation. Magne is planned to have 50 logical qubits built from about 1,200 physical qubits and should be operational by early 2027. The article is a plan, not a confirmed delivery.",
+        "The field has moved quickly. QuEra, with Harvard, MIT and the University of Maryland, showed in 2023 that logical qubit operations can outperform operations on bare physical qubits; Microsoft and Atom Computing reproduced the result in 2024 (IEEE Spectrum). A Nature paper describes a fault-tolerant neutral-atom architecture with reconfigurable arrays of up to 448 atoms, and a Nature-family paper from Infleqtion reports up to a 15-fold reduction in error rates with logical qubits.",
+        "These are physics and architecture results, not products. A logical qubit combines many physical qubits so errors can be detected and fixed, and 50 logical qubits is still small. The claim to check is whether error rates stay low when the number of logical qubits grows."
+      ],
+      "facts": [
+        "Magne is planned to have 50 logical qubits from about 1,200 physical qubits.",
+        "Delivery is expected by early 2027.",
+        "QuEra showed a logical-qubit advantage in 2023; Microsoft and Atom Computing repeated it in 2024.",
+        "A Nature paper describes arrays of up to 448 neutral atoms for fault-tolerant processing.",
+        "Infleqtion reported a 15-fold error reduction with logical qubits."
+      ],
+      "next": "Watch for Magne's start-up in early 2027 and independent error-rate data.",
+      "src": [
+        [
+          "IEEE Spectrum",
+          "C",
+          "https://spectrum.ieee.org/neutral-atom-quantum-computing"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-025-09848-5"
+        ]
+      ],
+      "why": "Error-corrected machines matter because useful quantum chemistry and materials work needs reliable logical qubits, and neutral atoms are a leading route. For anyone tracking encryption, the logical-qubit count is also the number to watch for the post-quantum timeline."
+    },
+    {
+      "id": "splitinference",
+      "section": "engineering",
+      "motif": "gear",
+      "when": "Inference",
+      "title": "Nvidia and Cerebras split inference work, and Nvidia ships open Nemotron 4 models",
+      "summary": "A multiyear deal assigns prompt processing to Nvidia systems and token generation to Cerebras.",
+      "story": [
+        "Nvidia and Cerebras announced a multiyear partnership on Dec. 1 to speed up agentic inference, CNBC reported. Nvidia's systems would handle prompt processing and Cerebras would handle token generation, coordinated by Nvidia's open-source Dynamo software. Cerebras stock rose 17% on the news (CNBC).",
+        "The same day Nvidia announced Nemotron 4, a family of open-weight models aimed at coding and agents, and said the Super model will launch first in early 2027, CNBC reported. The announcement came with Huang back at the helm.",
+        "The design splits the two phases of inference. Prompt processing is compute-heavy, while generating tokens one at a time is limited by memory bandwidth, which is where Cerebras's wafer-scale chips are aimed. No performance numbers were in the coverage found, so treat the speed claims as company statements."
+      ],
+      "facts": [
+        "The partnership was announced Dec. 1.",
+        "Nvidia handles prompt processing; Cerebras handles token generation.",
+        "Dynamo is the open-source software that coordinates the two.",
+        "Cerebras stock rose 17% on the news.",
+        "Nemotron 4 Super is due in early 2027."
+      ],
+      "next": "Watch for benchmarks and customer deployments once the combined system ships.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+        ]
+      ],
+      "why": "Splitting inference across chip types is a sign that one GPU design no longer fits every stage of agent workloads. It also shows Nvidia partnering with a rival chip startup, which fits a market where inference cost is under pressure."
+    },
+    {
+      "id": "bepicolombo",
+      "section": "science",
+      "motif": "planet",
+      "when": "Mercury",
+      "title": "BepiColombo's two orbiters separate at Mercury",
+      "summary": "The European-Japanese mission became the second spacecraft from Earth to reach orbit around Mercury.",
+      "story": [
+        "The two orbiters of the European-Japanese BepiColombo mission separated in orbit around Mercury on Dec. 9, Space.com reported. The mission is the second spacecraft from Earth to reach Mercury orbit, after NASA's Messenger. NASA's science site featured a BepiColombo image of Mercury's northern region as its Dec. 4 picture of the day.",
+        "BepiColombo launched with two spacecraft stacked together, one from the European Space Agency and one from Japan's space agency. Separating them lets each study the planet from a different orbit. Space.com's coverage focused on the separation event.",
+        "Mercury is hard to reach because a spacecraft has to shed a lot of speed to be captured by the Sun's gravity well. The coverage found did not list science results from the new orbits, which are still to come."
+      ],
+      "facts": [
+        "The separation happened Dec. 9.",
+        "It is the second mission to reach Mercury orbit.",
+        "Two orbiters, one European and one Japanese, will study the planet from different orbits.",
+        "NASA's picture of the day on Dec. 4 was a BepiColombo image of Mercury's north.",
+        "Science results from the new orbits were not reported yet."
+      ],
+      "next": "Watch for the first science returns from the two separate orbits.",
+      "src": [
+        [
+          "Space.com",
+          "C",
+          "https://space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today"
+        ],
+        [
+          "NASA",
+          "C",
+          "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
+        ]
+      ],
+      "why": "Two orbiters let scientists compare Mercury's magnetic field, surface and exosphere from different vantage points at the same time, which one spacecraft cannot do. The mission also tests how to operate close to the Sun."
+    },
+    {
+      "id": "romancoronagraph",
+      "section": "science",
+      "motif": "satellite",
+      "when": "Roman",
+      "title": "Roman's coronagraph shows it can suppress starlight, a step toward imaging planets",
+      "summary": "NASA's first Roman images included a test of the instrument built to block a star's glare.",
+      "story": [
+        "NASA released the first seven science images from the Nancy Grace Roman Space Telescope on Dec. 7 at the American Geophysical Union meeting in San Francisco, NASA and Space.com reported. One entry was a video from the Coronagraph Instrument showing the starlight of Beta Carinae blocked, a test of the technique that would eventually be used to image planets (NASA).",
+        "The other images included a billion-pixel mosaic of the Carina Nebula Complex assembled in 9 hours, the core of the Large Magellanic Cloud, the galaxy Fornax A, the cluster Abell 3128, a Milky Way core mosaic of about 300 million stars and an Orion Nebula mosaic (NASA). Roman launched Aug. 30, and science operations are due to start in a few weeks.",
+        "Science magazine covered the release as the telescope's first sweeping views. The coronagraph is a technology demonstration, so the result shows the starlight can be suppressed in flight, not that planets have been found."
+      ],
+      "facts": [
+        "Roman's first images came out Dec. 7 at the AGU meeting.",
+        "The coronagraph video blocked the light of Beta Carinae.",
+        "The Carina mosaic is about a billion pixels and took 9 hours.",
+        "Roman launched Aug. 30.",
+        "Science operations start in a few weeks."
+      ],
+      "next": "Watch for the start of Roman's science operations in the coming weeks.",
+      "src": [
+        [
+          "NASA",
+          "C",
+          "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+        ],
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+        ],
+        [
+          "Science",
+          "C",
+          "https://www.science.org/content/article/nasa-s-roman-telescope-reveals-its-first-sweeping-views"
+        ]
+      ],
+      "flag": "Space.com and NASA describe some image details differently, so figures like pixel counts are approximate.",
+      "why": "Blocking a star's glare is the hardest part of directly imaging planets. A working coronagraph in orbit gives future missions a tested method. The wide-field images also show how fast Roman can map large sky areas."
+    },
+    {
+      "id": "geminiminis",
+      "section": "ai",
+      "motif": "mouse",
+      "when": "Gemini agents",
+      "title": "Google's Gemini agent goes global and opens to OpenAI and Anthropic models",
+      "summary": "Gemini minis debut in private preview and the business agent can call rival models.",
+      "story": [
+        "Google began a worldwide rollout of its Gemini agent on Dec. 9 and added \"minis,\" assistants that get their own corporate email and work across Microsoft 365 and Slack, Axios, CNBC and TechCrunch reported. Axios reported the agent will support models from OpenAI and Anthropic alongside Gemini, with OpenAI models in preview starting next week. An automatic mode lets Gemini pick the most efficient model.",
+        "Personal minis debuted in private preview Wednesday, and team collaboration features arrive in coming weeks, per the coverage. TechCrunch reported the launch landed the same day Meta's Muse came to Messenger.",
+        "Ramp data cited in coverage showed that in November OpenAI token spend fell 6.2% while Anthropic's rose 5.5%, and total AI spend rose only 0.6% (TechCrunch)."
+      ],
+      "facts": [
+        "Gemini's agent began a worldwide rollout Dec. 9.",
+        "Minis can have corporate email and work in Microsoft 365 and Slack.",
+        "OpenAI models come to the agent in preview next week.",
+        "Personal minis are in private preview.",
+        "Ramp: OpenAI spend -6.2%, Anthropic +5.5% in November."
+      ],
+      "next": "Watch OpenAI model availability in Gemini next week.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+        ]
+      ],
+      "flag": "Details of the Ramp figures come from TechCrunch's summary; Ramp covers its own customer base only.",
+      "why": "A platform that lets customers choose among rival models treats models as interchangeable parts. That favors whoever owns the workflow and the customer relationship, and it raises pressure on model makers to compete on price and quality."
+    },
+    {
+      "id": "jevons",
+      "section": "ai",
+      "motif": "wave",
+      "when": "AI spending",
+      "title": "Ramp data: AI token use is surging but spending is flat",
+      "summary": "Usage is up 89% since late July while average price per token fell 47%, leaving spending flat.",
+      "story": [
+        "TechCrunch reported Dec. 9 that research from Citadel Securities and Ramp suggests the Jevons paradox argument for AI is weakening. Since late July overall token spending has held steady even though consumption rose 89%, because the average price paid per token fell 47%. Ramp's lead economist, Ara Kharazian, said demand is not waning but it is unclear how much revenue AI companies can extract from it.",
+        "A typical firm's AI spending grows 23.6% a month in its first year, but by month 18 growth falls to 6.8% a month, per Ramp. Axios reported Ramp's token price index was down 48% from its February peak of $1.22 per million tokens. TechCrunch's Nov. 6 piece found token spend grew only 1.5% across August and September.",
+        "These figures come from Ramp's corporate customers and are not a full market measure. They matter because Anthropic's IPO and Nvidia's valuation both depend on spending growth continuing."
+      ],
+      "facts": [
+        "Token consumption is up 89% since late July.",
+        "Average price per token is down 47%.",
+        "Total spending has been flat since late July.",
+        "Firm spending growth slows from 23.6% a month in year one to 6.8% by month 18.",
+        "Ramp's data covers only its own customers."
+      ],
+      "next": "Watch the next Ramp AI Index reading and AI company revenue updates.",
+      "src": [
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/30/ai-prices-tokens-markets"
+        ]
+      ],
+      "thread": "ai-pacing",
+      "why": "If prices fall as fast as usage rises, model makers do not grow revenue even when demand booms. That is a central question for AI infrastructure spending and for valuations across the AI trade."
+    },
+    {
+      "id": "measlesflu",
+      "section": "health",
+      "motif": "heart",
+      "when": "Measles and COVID",
+      "title": "States count more measles deaths than the CDC dashboard as respiratory illness rises",
+      "summary": "A new proposed definition would count measles deaths within 30 days; a COVID variant nicknamed Perijove spreads.",
+      "story": [
+        "The Council of State and Territorial Epidemiologists proposed a national definition of measles-related death that counts deaths within 30 days of illness, or later when complications such as pneumonia are involved, NPR reported. The CDC said it is reviewing the proposal. The CDC dashboard lists 12 deaths this year while states have reported 17 (NPR).",
+        "NBC News reported the CDC issued its first health alert for clinicians on measles in more than a year, and that Indiana reported a child's congenital measles death on Dec. 4, the second such death in the U.S. since outbreaks began last year. Critics said the alert said little about measles in pregnancy.",
+        "Axios reported emergency room visits for flu, COVID and RSV are rising and that the CDC forecasts at least an 85% chance of a national increase in flu hospital visits. A COVID variant nicknamed Perijove (PJ.2.1) is spreading; its mutations may make it more contagious, but there is no evidence yet that it is more severe."
+      ],
+      "facts": [
+        "The proposed definition counts deaths within 30 days of illness.",
+        "The CDC dashboard shows 12 measles deaths; states report 17.",
+        "The CDC issued its first measles alert for clinicians in over a year.",
+        "The CDC sees at least an 85% chance of rising flu hospital visits.",
+        "Perijove (PJ.2.1) has no evidence yet of greater severity."
+      ],
+      "next": "Watch the CDC's decision on the death definition and holiday-season respiratory data.",
+      "src": [
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/health/health-news/measles-cdc-alert-pregnancy-deaths-cases-us-rcna612826"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/07/covid-perijove-variant-flu-wave-sick"
+        ]
+      ],
+      "why": "A consistent death definition changes how serious the measles outbreak looks and how fast the public hears about it. With flu and COVID rising before the holidays, up-to-date vaccines and staying home when sick matter."
+    }
+  ],
+  "briefs": [
+    "Fremont Station parking, bike access and pedestrian paths stay limited through February 2027 for track rebuilding (BART).",
+    "AWS and Anthropic said Claude can run on-premises for the first time through AWS AI Factories, using a new Nitro version that keeps customer data from both companies (TechCrunch).",
+    "House Republicans blocked Rep. Al Green's effort to impeach Trump over Iran military operations (The Hill).",
+    "Starship's next launch could come as early as Dec. 16, and the Geminid meteor shower peaks around 11:30 p.m. Dec. 13 (Space.com, NASA).",
+    "Per NPR's roundup, the Houthis claimed an aerial attack on a Riyadh skyscraper that injured at least 13 people (NPR)."
+  ]
+}
