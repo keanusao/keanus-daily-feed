@@ -1,0 +1,1254 @@
+{
+  "updatedAt": "2026-12-11T14:07:51Z",
+  "label": "Morning edition",
+  "summary": "Keanu, **stocks had their worst day since early November** as the Dow fell 3.13% to 49,148.59 on AI funding fears and Fed hike bets (CNBC, Fox Business, Bloomberg). The spark was Nscale pausing construction of its West Virginia data center for Anthropic while it hunts for financing, and Nvidia is reportedly being asked for a bridge loan (TechCrunch, CNBC, Axios). Nvidia is down 5.46% on your watchlist after lawmakers left Jensen Huang's classified House session unsatisfied, with Rep. Jim Himes calling it a \"massive counterintelligence failure\" (CNBC, The Hill). November CPI held at 3.7% a day after the Fed raised rates to 4%-4.25% and projected two more hikes in 2027 (CNBC, Fox Business). In Washington, **Thune says a Friday shutdown is all but averted** as the Senate takes up the House stopgap funding the government through March 19, though it needs every senator's consent to vote before midnight (ABC News, The Hill, Washington Examiner). Trump rejected pulling troops from Iran while Democrats try to bar offensive funding, and Rubio would not rule out European troop cuts either way (The Hill, Fox News). Locally, **a federal judge wants ICE's Bay Area chief in court** over arrests built on DMV plate checks, and Newsom plans an AI executive order (SF Chronicle, CalMatters, KQED). Gadi Eisenkot is now Israel's prime minister after a 58-50 Knesset vote (Axios, Fox News, NPR). In science, a Nature study finds a weaker Atlantic current is **unlikely to cool most of Europe**, and NASA's Roman telescope images show a 10-gigapixel Milky Way core (CNN, Gizmodo, Space.com). Anthropic and OpenAI are **restricting crypto research and speeding encryption upgrades** (CNBC, TechCrunch).",
+  "alerts": [
+    {
+      "text": "The shutdown deadline is 11:59 p.m. tonight; the Senate needs every senator's consent to vote in time, or a brief lapse is possible.",
+      "level": "high",
+      "story": "fundingdeal"
+    },
+    {
+      "text": "Nvidia is $125.57, down 5.46%, and most of the watchlist fell 3% to 6% in the AI selloff, and futures pointed lower early Friday.",
+      "level": "watch",
+      "story": "selloff"
+    },
+    {
+      "text": "Judge Chhabria wants ICE's Bay Area chief in court later this month over DMV plate-check arrests; the exact date is unconfirmed.",
+      "level": "watch",
+      "story": "icebay"
+    },
+    {
+      "text": "Insiders can sell up to 303 million Anthropic shares starting Dec. 15 (CNBC).",
+      "level": "info"
+    }
+  ],
+  "highlights": [
+    {
+      "story": "fundingdeal",
+      "text": "Senate votes Friday on the House stopgap through March 19, and Thune says a shutdown is all but averted."
+    },
+    {
+      "story": "selloff",
+      "text": "Dow drops 1,586 points, its worst day since early November, on AI funding and Fed fears."
+    },
+    {
+      "story": "nscale",
+      "text": "Nscale pauses Anthropic's West Virginia data center while it chases financing, rattling AI stocks."
+    },
+    {
+      "story": "icebay",
+      "text": "A federal judge orders ICE's Bay Area chief to court over DMV plate-check arrests."
+    },
+    {
+      "story": "israelgov",
+      "text": "Eisenkot sworn in as Israel's prime minister after a 58-50 vote, ending Netanyahu's tenure."
+    }
+  ],
+  "stat": {
+    "label": "Dow, Thursday",
+    "value": "-1,586.58",
+    "note": "Worst day since early November (CNBC)"
+  },
+  "markets": {
+    "asOf": "Fri Dec 11, 3:59 AM ET",
+    "wrap": "The **Dow lost 3.13% Thursday, its worst day since early November**, as the S&P 500 fell about 2.9% and the Nasdaq about 3% (CNBC, Fox Business). Bloomberg tied the rout to sticky inflation that reinforces Fed hike bets and to AI financing fears. Nscale's pause on an Anthropic-linked data center in West Virginia hit neocloud names and Caterpillar (CNBC, TechCrunch). Broadcom rose after a strong report, and Treasury yields fell Friday as investors sought safety (CNBC, Bloomberg). **Futures pointed lower early Friday**, though Bloomberg and CNBC readings differ.",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": "7,046.57",
+        "raw": 7046.57,
+        "change": "-2.91%",
+        "dir": "down",
+        "time": 1796938007,
+        "spark": [
+          7619.38,
+          7592.4,
+          7561.67,
+          7416.59,
+          7340.53,
+          7323.63,
+          7175.83,
+          6910.39,
+          7237.17,
+          7201.09,
+          7182.78,
+          7297.49,
+          7344.73,
+          7404.2,
+          7401.26,
+          7405.98,
+          7297.07,
+          7222.54,
+          7257.08,
+          7258.07,
+          7046.57
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "price": "49,148.60",
+        "raw": 49148.6,
+        "change": "-3.13%",
+        "dir": "down",
+        "time": 1796936400,
+        "spark": [
+          52486.49,
+          52297.09,
+          52347.55,
+          51608.17,
+          50759.42,
+          50198.17,
+          49097.06,
+          48147.33,
+          49595.31,
+          50018.7,
+          50182.95,
+          50774.94,
+          50823.73,
+          50935.33,
+          51257.32,
+          51156.87,
+          50760.79,
+          50420.61,
+          50738.8,
+          50735.17,
+          49148.59
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "price": "23,334.34",
+        "raw": 23334.34,
+        "change": "-3.03%",
+        "dir": "down",
+        "time": 1796940959,
+        "spark": [
+          25466.19,
+          25366.09,
+          25136.27,
+          24509.76,
+          24328.38,
+          24429.88,
+          23879.2,
+          22617.73,
+          24089.56,
+          23733.54,
+          23585.8,
+          24129.5,
+          24479.21,
+          24800.05,
+          24689.01,
+          24773.02,
+          24186.78,
+          23826.04,
+          24026.11,
+          24063.38,
+          23334.34
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "name": "10-yr Treasury",
+        "price": "4.93%",
+        "raw": 4.929,
+        "change": "-0.16%",
+        "dir": "down",
+        "time": 1796932796,
+        "spark": [
+          4.98,
+          5.0,
+          5.1,
+          5.15,
+          5.12,
+          5.1,
+          5.07,
+          5.05,
+          4.91,
+          4.92,
+          4.9,
+          4.85,
+          4.94,
+          4.92,
+          5.05,
+          5.08,
+          5.08,
+          5.02,
+          5.0,
+          5.0,
+          4.94,
+          4.93
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "price": "$78.45",
+        "raw": 78.45,
+        "change": "-4.22%",
+        "dir": "down",
+        "time": 1796979540,
+        "spark": [
+          86.53,
+          88.74,
+          88.56,
+          85.72,
+          86.01,
+          83.26,
+          83.21,
+          83.98,
+          80.17,
+          82.05,
+          83.68,
+          83.08,
+          82.4,
+          86.41,
+          86.99,
+          84.36,
+          83.15,
+          81.59,
+          82.29,
+          82.01,
+          81.91,
+          78.45
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "Bitcoin",
+        "price": "$46,438",
+        "raw": 46437.9,
+        "change": "-0.93%",
+        "dir": "down",
+        "time": 1796980137,
+        "spark": [
+          73964.47,
+          71342.97,
+          68249.27,
+          64128.05,
+          65305.06,
+          64855.84,
+          64893.95,
+          62987.27,
+          61901.82,
+          58798.98,
+          60094.09,
+          61161.91,
+          61210.98,
+          59747.77,
+          60378.2,
+          60494.71,
+          59866.37,
+          59321.42,
+          59959.48,
+          59535.66,
+          59621.58,
+          58867.99,
+          52760.89,
+          45358.29,
+          43018.34,
+          46408.95,
+          47403.43,
+          47297.52,
+          50420.13,
+          46876.63,
+          46437.9
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": "$125.57",
+        "raw": 125.57,
+        "change": "-5.46%",
+        "dir": "down",
+        "time": 1796936400,
+        "spark": [
+          173.73,
+          166.19,
+          162.85,
+          156.14,
+          155.46,
+          150.96,
+          145.98,
+          125.53,
+          165.05,
+          155.38,
+          149.3,
+          150.49,
+          152.55,
+          156.67,
+          151.72,
+          150.57,
+          138.81,
+          130.87,
+          129.86,
+          132.82,
+          125.57
+        ],
+        "note": "Fell with the AI selloff and gave back its Huang-return bump after the House session (CNBC, TechCrunch)."
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": "$341.43",
+        "raw": 341.43,
+        "change": "-3.08%",
+        "dir": "down",
+        "time": 1796936401,
+        "spark": [
+          355.63,
+          354.88,
+          356.27,
+          352.78,
+          351.91,
+          352.45,
+          349.21,
+          342.56,
+          349.08,
+          354.07,
+          355.58,
+          358.54,
+          354.0,
+          351.19,
+          350.95,
+          346.85,
+          345.87,
+          349.46,
+          354.05,
+          352.27,
+          341.43
+        ],
+        "note": "Dragged down in the broad tech selloff over AI funding and rate fears (CNBC)."
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": "$441.60",
+        "raw": 441.6,
+        "change": "-3.56%",
+        "dir": "down",
+        "time": 1796936401,
+        "spark": [
+          521.13,
+          523.0,
+          523.88,
+          517.99,
+          506.24,
+          508.29,
+          498.3,
+          484.52,
+          492.5,
+          496.13,
+          489.93,
+          492.85,
+          487.2,
+          475.46,
+          476.54,
+          467.11,
+          450.0,
+          458.57,
+          476.88,
+          457.89,
+          441.6
+        ],
+        "note": "Hit by AI funding worries and rate-hike bets in the broad selloff (CNBC, Bloomberg)."
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": "$271.98",
+        "raw": 271.98,
+        "change": "-3.74%",
+        "dir": "down",
+        "time": 1796936401,
+        "spark": [
+          293.45,
+          298.7,
+          295.77,
+          283.72,
+          280.2,
+          282.44,
+          272.66,
+          265.29,
+          282.1,
+          279.05,
+          273.1,
+          274.96,
+          295.16,
+          299.98,
+          291.63,
+          291.71,
+          285.39,
+          287.75,
+          284.55,
+          282.54,
+          271.98
+        ],
+        "note": "Fell with big tech as AI financing fears and Fed hike bets hit the sector (CNBC, Bloomberg)."
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": "$347.87",
+        "raw": 347.87,
+        "change": "-0.33%",
+        "dir": "down",
+        "time": 1796936400,
+        "spark": [
+          390.84,
+          397.45,
+          390.22,
+          379.74,
+          380.11,
+          383.72,
+          374.41,
+          345.82,
+          385.46,
+          384.68,
+          380.14,
+          400.0,
+          413.73,
+          424.46,
+          424.59,
+          424.76,
+          410.65,
+          368.12,
+          364.7,
+          349.02,
+          347.87
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": "$249.89",
+        "raw": 249.89,
+        "change": "-2.97%",
+        "dir": "down",
+        "time": 1796936400,
+        "spark": [
+          266.17,
+          267.44,
+          266.66,
+          257.75,
+          257.89,
+          267.74,
+          257.37,
+          246.82,
+          255.39,
+          252.29,
+          244.43,
+          254.12,
+          258.74,
+          262.48,
+          262.47,
+          258.78,
+          254.52,
+          255.26,
+          259.43,
+          257.55,
+          249.89
+        ],
+        "note": "Fell in the broad selloff; about 94% of S&P 500 stocks declined (CNBC)."
+      }
+    ]
+  },
+  "earnings": [],
+  "weather": {
+    "place": "Fremont, CA",
+    "tz": "America/Los_Angeles",
+    "current": {
+      "temp": 50.1,
+      "feels": 46.9,
+      "hum": 77,
+      "wind": 3.5,
+      "cond": "cloudy"
+    },
+    "days": [
+      {
+        "date": "2026-12-10",
+        "hi": 58,
+        "lo": 40,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-11",
+        "hi": 57,
+        "lo": 41,
+        "cond": "cloudy",
+        "pop": 3
+      },
+      {
+        "date": "2026-12-12",
+        "hi": 58,
+        "lo": 39,
+        "cond": "cloudy",
+        "pop": 1
+      },
+      {
+        "date": "2026-12-13",
+        "hi": 60,
+        "lo": 45,
+        "cond": "clear",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-14",
+        "hi": 64,
+        "lo": 48,
+        "cond": "clear",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-15",
+        "hi": 65,
+        "lo": 49,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-16",
+        "hi": 62,
+        "lo": 49,
+        "cond": "cloudy",
+        "pop": 16
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "fundingdeal",
+      "section": "politics",
+      "motif": "capitol",
+      "thread": "funding-deadline",
+      "when": "Deadline tonight",
+      "title": "Senate heads to a Friday vote on the House stopgap as shutdown risk fades",
+      "summary": "Thune says a shutdown is all but averted after Democrats blocked his bigger package and Schumer backed the House bill funding government through March 19.",
+      "story": [
+        "Senate Majority Leader John Thune signaled Thursday that a Friday night shutdown is all but averted, and said the Senate will vote on the House-passed stopgap that funds the government through March 19, 2027 (ABC News, The Hill). The House passed the bill 344-74 on Wednesday. Funding expires at 11:59 p.m. Friday, and Trump has to sign the bill before then (ABC News, The Hill).",
+        "Thune had wanted to pair the stopgap with a larger year-end package. Senate Democrats blocked that bigger bill on Wednesday, which left the narrower House bill as the only path (The Hill, Washington Examiner). Washington Examiner described a frustrated Thune accepting the House plan. Schumer endorsed the House bill on Thursday (The Hill).",
+        "One procedural risk remains. ABC reports the Senate needs agreement from all 100 senators to hold a final vote before the deadline. Without it, the final vote slips to Saturday and the government shuts down briefly. Thune said items such as the defense authorization bill and FISA now have to be handled separately, if at all (ABC News). The Hill reports Republicans are trading blame after Trump's agenda fizzled in the lame-duck session.",
+        "Fox News reports Congress is racing a pre-Christmas deadline that now hinges on the Senate vote."
+      ],
+      "flag": "I could not find a report of the final Senate vote. Vote counts on the blocked package differ between reports (45-50 or 50-45), so none are used here.",
+      "facts": [
+        "The House passed the stopgap 344-74 on Wednesday (The Hill, Washington Examiner).",
+        "It funds the government through March 19, 2027 (ABC News).",
+        "Funding runs out at 11:59 p.m. Friday (ABC News).",
+        "Senate Democrats blocked Thune's larger package Wednesday (The Hill).",
+        "Schumer endorsed the House bill Thursday (The Hill).",
+        "Unanimous consent is needed to vote before midnight; otherwise a brief lapse is possible (ABC News)."
+      ],
+      "left": "Democrats say they used their leverage correctly. They refused a bloated year-end package and would not attach new money for the Iran war, then backed a short, clean bill that keeps federal workers paid and services open. A stopgap to March also lets the incoming Congress write full-year spending instead of locking in lame-duck priorities. Blaming Democrats for a shutdown that never happened misreads who moved.",
+      "right": "Conservatives say the stopgap shows a Senate that cannot do its job. Thune wanted to pair funding with the defense authorization and FISA renewal, and both are now stranded. Kicking the fight to March means another deadline in a year with a hawkish defense agenda, and it hands Democrats a veto over priorities Republicans were elected to deliver. Even supporters of the bill call it a failure of planning.",
+      "next": "The Senate vote is expected Friday, ahead of the 11:59 p.m. deadline. Watch for any single senator withholding consent.",
+      "src": [
+        [
+          "ABC News",
+          "LL",
+          "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/senate/4829860/john-thune-frustration-house-gop-senate-government-funding-vote/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://foxnews.com/politics/reporters-notebook-congress-shutdown-nightmare-before-christmas-now-hinges-senate-vote"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6273428-trump-agenda-plans-collapse/"
+        ]
+      ]
+    },
+    {
+      "id": "iranpowers",
+      "section": "politics",
+      "motif": "swords",
+      "thread": "iran-war",
+      "when": "Funding fight",
+      "title": "Trump rejects pulling troops from Iran as Democrats try to bar funds for offensive strikes",
+      "summary": "Senate Democrats tied a ban on offensive Iran operations to the funding fight, and Trump refused to bring troops home.",
+      "story": [
+        "President Trump rejected calls to withdraw U.S. forces from the Iran conflict as Senate Democrats tried to attach language to the government funding deal that would bar Pentagon money for offensive operations against Iran (The Hill). Democrats argue the naval blockade in the Strait of Hormuz is an act of war and should be covered by the cutoff. Trump called the demand a bid to bring the troops home, according to The Hill.",
+        "Washington Examiner reports the Democratic language would carve out defensive actions but reach the blockade, and that Democrats are demanding the defunding as the price for supporting hundreds of billions of dollars in extra defense money. Fox News reports Democrats have backed off earlier calls for troops to refuse orders and are focusing on the war's legal authority.",
+        "Congress has voted on the war repeatedly. NPR reported in July that the House approved a second resolution to end the war, while a Senate Democratic version failed 47-49 the same day. Democrats say the War Powers Resolution's 60-day limit has run out. Republicans have said the war has not hit that mark, and the administration says the president is acting within his commander-in-chief authority (NPR, The Hill).",
+        "With the stopgap now moving, the funding lever Democrats hoped to use is shrinking."
+      ],
+      "facts": [
+        "Trump rejected calls to pull troops from the Iran conflict (The Hill).",
+        "Senate Democrats sought language barring funds for offensive operations against Iran (The Hill, Washington Examiner).",
+        "Democrats say the Hormuz blockade counts as an act of war (The Hill).",
+        "A Senate Democratic war powers resolution failed 47-49 in July (NPR).",
+        "The administration says the president acts within his commander-in-chief authority (NPR)."
+      ],
+      "left": "Democrats say Congress has the constitutional power over war and has not authorized this one. The war powers clock has run out, the blockade is an act of war by any plain reading, and the power of the purse is the one check that still works. Cutting offensive funding while keeping defensive protection for troops is a narrow, responsible request.",
+      "right": "Conservatives argue the commander in chief has authority to protect forces and keep shipping lanes open, and that a funding cutoff would tie the president's hands while Iran watches. A defunding fight inside a shutdown deadline, they say, risks leaving troops exposed and rewards Tehran's strategy of outlasting American politics.",
+      "next": "Watch whether defense funding and Iran limits come back in the January fight after the stopgap passes.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/opinion/4825477/congress-allow-trump-defensive-war-with-iran/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/dems-sidestep-past-refuse-illegal-orders-demands-challenge-trumps-iran-war-authority"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/07/23/nx-s1-5904515/congress-iran-war-powers-vote"
+        ]
+      ]
+    },
+    {
+      "id": "ukrainememo",
+      "section": "politics",
+      "motif": "shield",
+      "thread": "ukraine-us-rift",
+      "when": "Memo fallout",
+      "title": "Pentagon shutdown memo on Ukraine and Europe still stirs alarm even as the shutdown fades",
+      "summary": "A draft Pentagon memo would halt Ukraine support and pull troops from Europe in a shutdown, and Rubio would not rule out withdrawals either way.",
+      "story": [
+        "The Pentagon drafted a contingency memo that would direct U.S. European Command and other components to suspend all activities in support of Ukraine if the government shuts down, and Defense Secretary Pete Hegseth is reported ready to sign it if funding lapses (Fox News, The Hill). A senior Pentagon official told Fox the plan could mean nearly all American troops in NATO countries leave.",
+        "Trump posted on Truth Social that a Democratic-forced shutdown would force him to move troops from Asia, Europe, Africa and other regions and end further foreign aid, including to Ukraine, according to The Hill. Senators criticized the memo (The Hill), and Republican Rep. Brian Fitzpatrick called the threats \"incredibly irresponsible\" (The Hill).",
+        "Reaction abroad has been muted. NATO chief Mark Rutte said he has \"every trust\" in the administration (Fox News). Rubio declined to rule out withdrawing troops from Europe even if the shutdown is avoided (Fox News). Rep. Mike Rogers waved off the threat (Washington Examiner). The Hill separately reports Zelensky claims Russia is planning \"destabilizing operations\" in Europe.",
+        "Fox and AP describe the memo differently: Fox calls it an internal memo it obtained, while AP calls it a draft."
+      ],
+      "blindspot": "Covered mainly by center and right-leaning outlets in my searches; no left-leaning coverage found.",
+      "facts": [
+        "The memo would suspend all U.S. support activities for Ukraine in a shutdown (Fox News, The Hill).",
+        "Hegseth is reported ready to sign it if funding lapses (The Hill).",
+        "Trump threatened troop moves from Europe and an end to foreign aid if Democrats force a shutdown (The Hill).",
+        "Rubio did not rule out European troop withdrawals even without a shutdown (Fox News).",
+        "Zelensky claims Russia is planning destabilizing operations in Europe (The Hill)."
+      ],
+      "left": "Critics say tying Ukraine's survival and NATO's defense to a domestic budget deadline hands Moscow a gift. Intelligence sharing and munitions support are not bargaining chips, and the memo shows a White House ready to punish allies for a fight with Congress.",
+      "right": "Supporters say the memo is a contingency plan that only takes effect in a shutdown, and that the broader review of European posture predates the funding fight. Allies, they argue, have long been asked to carry more of their own defense, and Rogers and others see the threats as pressure on Democrats, not policy.",
+      "next": "If the Senate passes the stopgap Friday, the memo goes unused. Watch for Rubio or Hegseth statements on Europe posture next week.",
+      "src": [
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/pentagon-preps-serious-plan-cut-ukraine-aid-pull-nearly-all-troops-europe-government-shuts-down"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/defense/6265963-pentagon-drafts-ukraine-memo-shutdown/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/defense/6267347-senators-slam-ukraine-aid-cuts/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/us-troops-could-leave-europe-even-shutdown-crisis-averted-rubio-says"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://washingtonexaminer.com/news/house/4828566/mike-rogers-waves-off-trump-threat-withdraw-troops"
+        ]
+      ]
+    },
+    {
+      "id": "icebay",
+      "section": "local",
+      "motif": "gavel",
+      "thread": "ice-bay-area",
+      "when": "Court hearing",
+      "title": "Judge orders ICE's Bay Area chief to court over arrests and DMV plate checks",
+      "summary": "Judge Vince Chhabria wants ICE's local field office director to explain whether agents are being told to arrest people without legal justification.",
+      "story": [
+        "U.S. District Judge Vince Chhabria of San Francisco ordered ICE's local field office director to appear in court later this month to answer questions about whether ICE has directed agents to arrest undocumented immigrants without legal justification (San Francisco Chronicle). The order follows a Chronicle review of 24 arrest reports, which found agents arresting Latino immigrants after running a vehicle's plate against California DMV records and checking the owner's immigration history.",
+        "California Vehicle Code Section 1808.48 bars agencies from obtaining or using noncriminal DMV information, though the Dec. 1 order did not decide whether the reported use broke state law (SF Chronicle). In a separate order, Chhabria raised \"the alarming possibility\" that ICE backdated arrest warrants. He ordered three men arrested while driving in San Mateo on Nov. 28 released, and described a pattern of lawless disregard for immigration rules.",
+        "A federal judge in Oregon found that ICE's license plate checks led to an unlawful arrest in a Beaverton case. The government said vehicles there were chosen at random (Fox Baltimore, citing a national report).",
+        "I could not confirm the hearing date. KTVU described a Dec. 14 appearance, but its photo caption carries a December 2025 date."
+      ],
+      "flag": "Hearing date unconfirmed: the Chronicle says only \"later this month\"; a KTVU page cites Dec. 14 but may be from an earlier case.",
+      "blindspot": "Covered by left-leaning and center outlets in my searches; no right-leaning coverage of the Bay Area case found.",
+      "facts": [
+        "Chhabria ordered ICE's local field office director to appear in court this month (SF Chronicle).",
+        "The Chronicle reviewed 24 arrest reports describing DMV plate lookups (SF Chronicle).",
+        "California law bars use of noncriminal DMV data by most agencies; the court has not ruled on the issue (SF Chronicle).",
+        "Chhabria ordered three men arrested in San Mateo on Nov. 28 released (SF Chronicle).",
+        "An Oregon judge found a similar plate-check arrest unlawful (Fox Baltimore)."
+      ],
+      "left": "Civil liberties advocates say the reporting shows a pattern: plate lookups feeding warrantless arrests of Latino drivers, with paperwork written afterward. State data collected for driving was never meant to feed deportation, and a judge is right to demand answers from the official who runs the office.",
+      "right": "Immigration hawks say agents are enforcing existing law against people who are in the country illegally, and that using available databases is ordinary police work. They argue judges are overreaching by summoning officials over individual cases, and that sanctuary rules shield people the federal government is entitled to remove.",
+      "next": "Watch the date of Chhabria's hearing and whether ICE's director appears in person.",
+      "src": [
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/ice-arrests-dmv-22556828.php"
+        ],
+        [
+          "KTVU",
+          "C",
+          "https://www.ktvu.com/news/judge-san-francisco-alleges-ice-backdating-arrest-warrants"
+        ],
+        [
+          "Fox Baltimore",
+          "C",
+          "https://foxbaltimore.com/news/nation-world/federal-judge-finds-ices-license-plate-checks-led-to-unlawful-arrest-in-beaverton-case"
+        ]
+      ]
+    },
+    {
+      "id": "newsomai",
+      "section": "local",
+      "motif": "scroll",
+      "thread": "ai-pacing",
+      "when": "Sacramento",
+      "title": "Newsom plans an AI executive order as lawmakers file a wave of AI bills",
+      "summary": "Newsom will sign an order to speed any new AI safety laws, and 21 AI bills were filed on the first day of the new session.",
+      "story": [
+        "Gov. Gavin Newsom said he will sign an executive order to \"amplify\" a package of AI bills that four lawmakers are drafting, so state agencies can move quickly once the bills pass (CalMatters, KQED). The order would direct the Office of Emergency Services and other agencies to prepare, whether the package passes in a special session Newsom calls or, more likely, one called by Gov.-elect Xavier Becerra, who is sworn in Jan. 4.",
+        "The bills draw on recommendations in an 85-page administration report. Newsom did not name the lawmakers, but CalMatters reports Sen. Josh Becker has proposed a \"pacing\" bill for AI development and Sen. Jerry McNerney has proposed safety standards and mandatory evaluations (CalMatters).",
+        "Twenty-one AI-related measures were introduced on the first day of the 2027-28 session. Assemblymember Rebecca Bauer-Kahan's AB 1 would lower the catastrophic-risk threshold from 50 deaths or serious injuries to one (CalMatters). In September Newsom ordered agencies to study external safety evaluators and a \"kill switch,\" an idea he vetoed in 2024 (CalMatters, KQED).",
+        "Reports differ on whether the order is due this week or next."
+      ],
+      "facts": [
+        "Newsom plans an executive order to prepare agencies for the AI bill package (CalMatters, KQED).",
+        "Becerra is sworn in as governor on Jan. 4 (CalMatters).",
+        "21 AI measures were introduced on day one of the 2027-28 session (CalMatters).",
+        "AB 1 would lower the catastrophic-risk threshold from 50 deaths or serious injuries to one (CalMatters).",
+        "The September order revisited a \"kill switch\" he vetoed in 2024 (CalMatters)."
+      ],
+      "left": "Progressives say California cannot wait for Washington. Lowering the risk threshold, requiring outside safety checks and building agency capacity in advance are the kind of guardrails that make a fast-moving technology safe, and a pacing bill gives regulators time to catch up.",
+      "right": "Critics say California is racing to regulate an industry it depends on for jobs and tax revenue. An executive order that prepares agencies before a bill passes puts the cart before the horse, and a one-death threshold could chill model development and push companies to other states.",
+      "why": "California is home to most frontier AI labs, so state rules can shape national practice, including for Anthropic, OpenAI and Google.",
+      "next": "Watch for the order's signing and for committee hearings when the Legislature returns in January.",
+      "src": [
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12112296/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass"
+        ],
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/economy/technology/2026/12/artificial-intelligence-catastrophic-risk-new-bills/"
+        ]
+      ]
+    },
+    {
+      "id": "israelgov",
+      "section": "world",
+      "motif": "crown",
+      "thread": "iran-war",
+      "when": "Israel",
+      "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's tenure",
+      "summary": "The Knesset approved Gadi Eisenkot's minority government 58-50, and Netanyahu says he will lead the opposition.",
+      "story": [
+        "Gadi Eisenkot was sworn in as Israel's prime minister Thursday after the Knesset approved his government 58-50, ending Benjamin Netanyahu's tenure (Axios, The Hill, Fox News, NPR). The vote fell short of a majority of the full 120-member Knesset, with 11 abstentions and one absence, but a majority of those voting is enough for a minority government.",
+        "Eisenkot reached a coalition deal with the ultra-Orthodox United Torah Judaism party. The Arab party Raam voted in favor and is set to join in coming weeks, and the Arab Joint List abstained (Axios, NPR). Itamar Ben-Gvir and Bezalel Smotrich lost their cabinet posts. Netanyahu has vowed to lead the opposition from the Knesset.",
+        "The coalition agreement calls for a state commission of inquiry into the Oct. 7, 2023 attacks within 14 days, and on Iran it reportedly shifts the goal toward preventing Iran from acquiring nuclear weapons capability (Axios). National Review calls the government fragile, and Netanyahu has attacked its makeup, calling Raam's inclusion a partnership with Islamists (Fox News). Trump has said Eisenkot has a very similar attitude on Iran to Netanyahu's (Fox News).",
+        "Axios reports former Prime Minister Naftali Bennett voted against the government."
+      ],
+      "facts": [
+        "The Knesset vote was 58-50, with 11 abstentions (Axios).",
+        "The coalition includes United Torah Judaism, with Raam set to join (Axios, NPR).",
+        "Ben-Gvir and Smotrich lost their cabinet posts (Axios).",
+        "A state inquiry into Oct. 7 is due within 14 days of formation (Axios).",
+        "Netanyahu will lead the opposition (The Hill, Axios)."
+      ],
+      "left": "Many on the left and center see a relief: a former military chief who prioritizes the Oct. 7 inquiry, hostages and a path out of permanent war, and who forms a government without the far right. Including an Arab party in the coalition is a step toward normal democratic politics.",
+      "right": "Conservatives warn the government rests on shaky numbers and partners who oppose Israel's character as a Jewish state. National Review calls it fragile, and critics fear a minority coalition will struggle to act decisively on Iran while the 60% enriched uranium stockpile remains unaccounted for.",
+      "next": "Watch the Oct. 7 inquiry commission, due within 14 days, and Raam formally joining the coalition.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/international/6272914-gadi-eisenkot-ousts-netanyahu-israel/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+        ],
+        [
+          "National Review",
+          "R",
+          "https://www.nationalreview.com/article/gadi-eisenkot-s-fragile-government-in-israel"
+        ]
+      ]
+    },
+    {
+      "id": "fedcpi",
+      "section": "economy",
+      "motif": "coins",
+      "thread": "fed-hikes",
+      "when": "Inflation",
+      "title": "Inflation holds at 3.7% while the Fed signals two more hikes in 2027",
+      "summary": "November CPI was flat on a yearly basis, prices fell 0.1% for the month, and markets price a January hike.",
+      "story": [
+        "November consumer prices fell 0.1% from October, and the annual rate held at 3.7%, unchanged from September, with core inflation rising 0.2% on the month to 2.9% a year, all in line with forecasts (CNBC, Fox Business). Axios framed it as inflation relief driven by falling energy prices.",
+        "The data landed a day after the Fed raised its benchmark rate a quarter point to a range of 4% to 4.25% on a 12-0 vote and projected two more hikes in 2027 (Fox Business, CNBC). Markets priced roughly an 80% chance of another hike in January, according to CME FedWatch figures cited by CNBC. Chair Kevin Warsh has said the hikes restore credibility after more than five years above the 2% target (Fox Business).",
+        "Trump said he was disappointed and that lower rates would bring down inflation and help housing. He has mostly blamed the board rather than Warsh (Fox Business). Economists are split. One quoted by CNBC says the economy is crying out for hikes, while Russell Investments' BeiChen Lin said soft core inflation could mean the cycle is over (CNBC)."
+      ],
+      "blindspot": "No left-leaning outlet found with distinct coverage; reporting here comes from center and right-leaning outlets.",
+      "facts": [
+        "Headline CPI fell 0.1% in November and held at 3.7% year over year (CNBC).",
+        "Core CPI rose 0.2% on the month, 2.9% annually (CNBC).",
+        "The Fed raised rates to 4%-4.25% on a 12-0 vote (Fox Business).",
+        "Officials projected two more hikes in 2027 (Fox Business).",
+        "Markets priced about an 80% chance of a January hike (CNBC)."
+      ],
+      "left": "Progressives say the Fed is hitting the brakes on an economy where energy prices are already falling and where the inflation causes are tariffs and supply shocks that rate hikes cannot fix. More hikes risk job losses, higher borrowing costs for families and a deeper hit to housing.",
+      "right": "Conservatives split. Monetary hawks back Warsh's argument that credibility requires finishing the job after five years above target, and they say flat inflation at 3.7% is still far too high. Trump-aligned voices argue growth, not rate hikes, tames inflation, and worry about voters' reaction.",
+      "next": "Watch the January FOMC meeting, where CME pricing implies another hike is likely.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/cpi-inflation-november-2026"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation"
+        ]
+      ]
+    },
+    {
+      "id": "selloff",
+      "section": "stocks",
+      "motif": "chart",
+      "thread": "ai-trade-selloff",
+      "when": "Worst day since Nov",
+      "title": "Dow falls 1,586 points as AI funding fears and Fed hike bets hit tech",
+      "summary": "The Dow lost 3.13% Thursday, and Friday futures pointed lower after an AI data center pause and a hot rate outlook.",
+      "story": [
+        "The Dow Jones Industrial Average fell 1,586.58 points, or 3.13%, to 49,148.59 on Thursday, its worst day since early November. The S&P 500 dropped about 2.9% and the Nasdaq about 3%, with roughly 94% to 95% of S&P 500 stocks lower (CNBC, Fox Business, Bloomberg). Bloomberg tied the rout to reinforced expectations of more Fed hikes and worries over AI financing.",
+        "The trigger on the AI side was Nscale pausing construction at a West Virginia data center campus tied to Anthropic, which stoked doubts about whether AI infrastructure companies can finance their buildouts (CNBC, TechCrunch). Caterpillar, a supplier of power for the site, fell more than 6%. CoreWeave, Iren and Nebius have each lost more than half their value over six months (CNBC).",
+        "Broadcom was a bright spot. It reported AI chip sales up 245% to $22.3 billion and raised its fiscal 2027 AI revenue target to $125 billion from $115 billion (CNBC). On Friday, Treasury yields fell as investors sought safety (CNBC, Bloomberg). Bloomberg reported S&P 500 futures down 0.7% early Friday; a CNBC update showed a smaller drop, so the early reading varies.",
+        "Stocks were headed for a second straight losing week."
+      ],
+      "flag": "Early Friday futures readings differ between Bloomberg (S&P futures down 0.7%) and CNBC (down 0.2%).",
+      "facts": [
+        "Dow -1,586.58 points (-3.13%) to 49,148.59 on Thursday (CNBC).",
+        "S&P 500 down about 2.9%, Nasdaq about 3% (CNBC, Fox Business).",
+        "About 94% to 95% of S&P 500 stocks fell (CNBC).",
+        "Broadcom AI chip sales rose 245% to $22.3 billion (CNBC).",
+        "Treasury yields fell Friday as investors sought safety (CNBC, Bloomberg)."
+      ],
+      "why": "The selloff ties three fears together: AI buildouts that rely on debt, higher borrowing costs from Fed hikes, and the circular financing that ties Nvidia to its customers. If neocloud financing stays blocked, capital spending plans could slow.",
+      "next": "Watch Friday's open, the 10-year yield and any Nvidia loan to Nscale. Next Fed meeting is in January.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-10/us-stocks-slide-amid-ai-rate-hike-worries-wall-street-reacts"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/11/treasury-yields-bonds-fed.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+        ]
+      ]
+    },
+    {
+      "id": "nvidiahuang",
+      "section": "stocks",
+      "motif": "chip",
+      "thread": "nvidia-huang-probe",
+      "when": "Nvidia fallout",
+      "title": "Lawmakers stay unsatisfied after Huang's classified House session, and Nvidia gives back its rally",
+      "summary": "Himes called it a massive counterintelligence failure, and Nvidia stock has erased the bump from Huang's return.",
+      "story": [
+        "Nvidia CEO Jensen Huang met the House Intelligence Committee in a closed session for about two and a half hours Thursday, and lawmakers left largely unsatisfied (CNBC, NPR, The Hill). Ranking Democrat Jim Himes called the affair a \"massive counterintelligence failure.\" Republican Rep. Pat Fallon said he is saddened by Huang's answers and does not think Huang should be CEO. Chair Rick Crawford called the hearing a success but said he was disappointed by Huang's \"inability to answer some questions\" (The Hill, NPR).",
+        "The case centers on Huang's ties to Alice Huang, a woman suspected of spying for China. Himes said the intelligence community's failure to warn Huang was a catastrophic failure of counterintelligence. Huang took a more apologetic tone and told lawmakers Nvidia will retain ownership of its advanced AI cloud products and limit access to its new Vera Rubin chips (The Hill).",
+        "Republican criticism has been sharp. Sen. Tom Cotton said Congress will pass bipartisan chip export-control bills including his Chip Security Act one way or the other (The Dispatch). A Washington Examiner op-ed defended Huang and argued putting the man who built the industry on trial for where every chip went will not protect America. Nvidia stock fell back below where it stood before Huang's surprise return (CNBC, TechCrunch)."
+      ],
+      "facts": [
+        "The classified House Intelligence session lasted about 2.5 hours on Dec. 10 (CNBC, NPR).",
+        "Himes called it a massive counterintelligence failure (CNBC).",
+        "Nvidia will limit access to Vera Rubin chips, Huang told lawmakers (The Hill).",
+        "Cotton says export-control bills will pass (The Dispatch).",
+        "NVDA was $125.57, down 5.46%, in the latest market data."
+      ],
+      "why": "Chip export rules and Nvidia's governance risk now sit together in Congress. Stricter controls would hit Nvidia's China sales, and leadership doubt on top of the AI financing selloff has erased the stock's recovery.",
+      "next": "Watch for Senate action on chip export-control bills and any move by Nvidia's board.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+        ],
+        [
+          "The Dispatch",
+          "LR",
+          "https://thedispatch.com/newsletter/weekly/jensen-huang-nvidia-republicans-trump/"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/op-eds/4823721/nvidia-chip-export-controls-senate-hearing/"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely"
+        ]
+      ]
+    },
+    {
+      "id": "realta",
+      "section": "engineering",
+      "motif": "atom",
+      "when": "Fusion",
+      "title": "Realta Fusion clears a DOE heat milestone in a magnetic mirror device",
+      "summary": "The startup's plasma exceeded 23 million degrees C and earned a $1.25 million DOE milestone payment.",
+      "story": [
+        "Realta Fusion said its WHAM device produced plasma above 23 million degrees Celsius, clearing the Department of Energy's 2 keV threshold in the Milestone-Based Fusion Development Program and earning $1.25 million (TechCrunch). The company reached the mark in July but held the announcement until DOE finished reviewing the data.",
+        "Coverage differs on the peak: some reports cite a peak near 31 million degrees. The result is a heating and confinement demonstration, not net energy, according to one outlet that covered the news. Realta's commercial plant, Hammir DT, is planned for the early 2030s.",
+        "To get there, Realta has to switch from deuterium-deuterium to deuterium-tritium fuel and raise ion energies to at least 15 keV, about 174 million degrees Celsius (TechCrunch). Magnetic mirrors hold plasma in an open-ended magnetic bottle, a simpler geometry than a tokamak but one that has to fight particle losses from the ends."
+      ],
+      "flag": "Both listed sources are TechCrunch reporting; I did not find the DOE's own release. The peak temperature (23 million vs 31 million degrees) varies by report.",
+      "facts": [
+        "Plasma exceeded 23 million degrees C, per TechCrunch.",
+        "DOE paid $1.25 million for clearing the 2 keV milestone (TechCrunch).",
+        "The result was reached in July and announced Dec. 9 (TechCrunch).",
+        "The commercial plant needs at least 15 keV, about 174 million degrees C (TechCrunch).",
+        "This is a heating result, not net energy (one outlet)."
+      ],
+      "why": "DOE's milestone program pays startups for verified technical steps, so this is one of the few independently reviewed fusion data points. The gap to 15 keV and tritium fuel is still large.",
+      "next": "Watch the next DOE milestones and Realta's switch to deuterium-tritium fuel.",
+      "src": [
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/"
+        ],
+        [
+          "Yahoo Tech (TechCrunch syndication)",
+          "C",
+          "https://tech.yahoo.com/science/articles/fusion-startup-realta-clears-key-100000401.html"
+        ]
+      ]
+    },
+    {
+      "id": "caterpillar",
+      "section": "engineering",
+      "motif": "gear",
+      "when": "Data center power",
+      "title": "Caterpillar's two gigawatts of gas generators sit behind the paused Nscale campus",
+      "summary": "Nscale's pause hit Caterpillar shares because the company has orders for generators at the West Virginia site.",
+      "story": [
+        "Caterpillar shares fell more than 6% on Thursday after Nscale paused construction at its Monarch Compute Campus in West Virginia, where Caterpillar was set to supply natural gas power (CNBC, Bloomberg). Reports of the drop range from about 6.5% to nearly 8%.",
+        "Caterpillar has announced orders for two gigawatts of power generators for the campus. Baird estimates that equipment described in environmental filings could account for as much as $1.4 billion of Caterpillar's $78.1 billion order backlog (Bloomberg). CNBC reported earlier this month that Caterpillar shares had been cut in half and that Jefferies advised buying the dip.",
+        "The episode shows how on-site generation has become part of AI data center design. Grid connections are slow, so developers turn to gas turbines and engines, which ties equipment makers to the financing of each project. Nscale says it will resume construction once financing closes, which it expects in the first quarter of 2027 (CNBC)."
+      ],
+      "facts": [
+        "Caterpillar fell more than 6% on Dec. 10 (CNBC).",
+        "It has announced orders for 2 GW of generators for the Monarch campus (Bloomberg).",
+        "Baird puts the exposure at up to $1.4 billion of a $78.1 billion backlog (Bloomberg).",
+        "Nscale expects financing to close in the first quarter of 2027 (CNBC).",
+        "Caterpillar shares had already roughly halved before this week (CNBC)."
+      ],
+      "why": "Power is the bottleneck for AI data centers, and generator makers carry project financing risk. A stalled campus is an early test of how much of the backlog is firm.",
+      "next": "Watch Caterpillar's guidance and whether Nscale closes its financing in the first quarter.",
+      "src": [
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html"
+        ]
+      ]
+    },
+    {
+      "id": "amoc",
+      "section": "science",
+      "motif": "wave",
+      "when": "Climate",
+      "title": "Weaker Atlantic circulation is unlikely to cool most of Europe, a Nature study finds",
+      "summary": "Simulations suggest the AMOC slowdown would not push most European regions below preindustrial temperatures, with Britain and Ireland as exceptions.",
+      "story": [
+        "A study in Nature, covered December 9, uses 72 simulations of Atlantic Meridional Overturning Circulation weakening from 2015 to 2100 across emissions scenarios and finds that end-of-century weakening is unlikely to cool most European regions below preindustrial temperatures (Nature, CNN via CP24, Gizmodo).",
+        "Press coverage reports that European land temperatures fall by roughly 0.23 degrees C for every 10% of AMOC weakening, and that more global warming lowers the cooling risk. Ireland, Great Britain, Iceland and the Atlantic coast are more vulnerable, with net cooling possible at around 35 to 70% weakening. Central and Eastern Europe would need extreme weakening beyond model projections (Gizmodo).",
+        "Researchers stress the limits. The study looks at average temperatures, not cold extremes or winter conditions, and the AMOC is still very likely to weaken this century, with serious effects on food, fisheries and sea level (Science Media Centre)."
+      ],
+      "flag": "Percentages come from press coverage and an abstract; I did not read the paper itself.",
+      "facts": [
+        "72 simulations from 2015 to 2100 across emissions scenarios.",
+        "About 0.23 degrees C of European cooling per 10% of AMOC weakening (Gizmodo).",
+        "Ireland and Great Britain face net cooling at medium weakening of about 35 to 50% (Nature listing).",
+        "The study covers average temperatures, not cold extremes (Science Media Centre).",
+        "The AMOC is still very likely to weaken this century (Science Media Centre)."
+      ],
+      "why": "It narrows the \"Europe freezes\" scenario that dominates popular coverage while keeping the real risks to rainfall, fisheries and sea level on the table.",
+      "next": "Watch for follow-up studies on cold extremes and winter conditions, which this paper does not cover.",
+      "src": [
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11361-2"
+        ],
+        [
+          "CNN via CP24",
+          "LL",
+          "https://www.cp24.com/news/world/2026/12/09/ocean-current-collapse-wont-plunge-parts-of-the-planet-into-a-deep-freeze-new-study-suggests-at-least-not-yet/"
+        ],
+        [
+          "Gizmodo",
+          "C",
+          "https://gizmodo.com/heres-how-a-weakening-atlantic-current-will-actually-affect-europes-temperatures-2000850006"
+        ],
+        [
+          "Science Media Centre",
+          "C",
+          "https://www.sciencemediacentre.org/expert-reaction-to-modelling-study-saying-end-of-century-amoc-weakening-is-unlikely-to-cool-most-european-regions-below-preindustrial-temperatures/"
+        ]
+      ]
+    },
+    {
+      "id": "romanimages",
+      "section": "science",
+      "motif": "satellite",
+      "when": "Roman telescope",
+      "title": "Roman telescope's first images show the Milky Way's core as a 10-gigapixel mosaic",
+      "summary": "NASA says Roman spent 28 hours imaging and captured 10 to 15 million stars, with science operations starting Jan. 1.",
+      "story": [
+        "NASA released the first science images from the Nancy Grace Roman Space Telescope on Dec. 7 at the American Geophysical Union meeting in San Francisco (Space.com, NASA). Roman launched Aug. 30 on a SpaceX Falcon Heavy. It spent about 28 hours imaging with all eight filters and collected 2.5 terabytes of data, capturing 10 to 15 million stars (Space.com).",
+        "A highlight is a Milky Way core mosaic of roughly 10 gigapixels containing more than 300 million stars, according to Roman's Julie McEnery (Space.com). Its Wide Field Instrument sees a region about 50 times wider than JWST can (Space.com). NASA's chief said the images were a big relief: \"We have a working telescope\" (Space.com).",
+        "Formal science operations begin Jan. 1, 2027, and the Roman Science Collaboration holds \"Roman Rally\" events Dec. 14 to 18 (Space.com)."
+      ],
+      "facts": [
+        "First images were released Dec. 7 at AGU in San Francisco (Space.com).",
+        "Roman launched Aug. 30 on a Falcon Heavy (Space.com).",
+        "The Milky Way core mosaic is about 10 gigapixels with more than 300 million stars (Space.com).",
+        "The Wide Field Instrument covers a region about 50 times wider than JWST (Space.com).",
+        "Science operations start Jan. 1, 2027 (Space.com)."
+      ],
+      "why": "Roman's wide field lets astronomers survey dark energy, exoplanets and the galactic center at a scale JWST cannot, and these images show the instrument works as designed.",
+      "next": "Roman Rally events run Dec. 14 to 18, and science operations begin Jan. 1.",
+      "src": [
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+        ],
+        [
+          "NASA",
+          "C",
+          "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+        ],
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief"
+        ]
+      ]
+    },
+    {
+      "id": "nscale",
+      "section": "ai",
+      "motif": "pylon",
+      "thread": "ai-trade-selloff",
+      "when": "Anthropic compute",
+      "title": "Nscale pauses the Anthropic data center in West Virginia while it scrambles for financing",
+      "summary": "The Nvidia-backed neocloud says work will resume once financing closes, expected in the first quarter of 2027.",
+      "story": [
+        "Nscale said Thursday it is beginning a managed ramp-down and temporary pause at its Monarch Compute Campus in West Virginia while it addresses project financing, saying current market conditions are taking more time (TechCrunch, CNBC). Anthropic agreed to rent about 460 megawatts there over six years for roughly $45 billion, with capacity due late 2027 (DatacenterDynamics, ITPro). Nscale says it is not selling the site.",
+        "CNBC reports Nscale signed about $100 billion of AI deals and is now scrambling for financing, and that its board is weighing bridge financing and a new credit backstop with Nvidia. Axios reported in November that Nscale's debt grew from $137 million at the end of the second quarter to $5.5 billion at the end of the third. Axios also notes Nvidia has $53.5 billion of cash and no sign of trouble meeting obligations.",
+        "Nscale has pushed its IPO to 2027 (CNBC). Anthropic has not commented in the coverage I found. The pause matters because it ties Anthropic's capacity plans to a financing chain that investors now doubt (Axios, Bloomberg)."
+      ],
+      "flag": "Anthropic's own response was not found in the reports. The reported Nvidia bridge loan has not been confirmed by Nvidia.",
+      "facts": [
+        "Nscale paused construction at Monarch on Dec. 10 (TechCrunch, Bloomberg).",
+        "It expects financing to close in the first quarter of 2027 (CNBC).",
+        "Anthropic's deal covers about 460 MW for roughly $45 billion (DatacenterDynamics).",
+        "Nscale's debt rose from $137 million to $5.5 billion in one quarter (Axios).",
+        "Nvidia is reportedly considering bridge financing (CNBC, Axios)."
+      ],
+      "why": "It is the first visible case of AI-infrastructure financing strain hitting a named Anthropic compute project, and it shows how much of the buildout depends on debt and vendor backstops.",
+      "next": "Watch for an Nvidia loan decision and for any Anthropic comment on its compute plans.",
+      "src": [
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/11/nvidia-financing-nscale-ai"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/videos/2026-12-10/nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+        ],
+        [
+          "DatacenterDynamics",
+          "C",
+          "https://www.datacenterdynamics.com/en/news/anthropic-signs-45bn-compute-capacity-agreement-with-nscale-report/"
+        ]
+      ]
+    },
+    {
+      "id": "cryptoai",
+      "section": "ai",
+      "motif": "shield",
+      "thread": "post-quantum-warning",
+      "when": "Encryption",
+      "title": "AI labs restrict crypto research and speed post-quantum upgrades after Anthropic's lattice result",
+      "summary": "Anthropic and OpenAI say their findings are not an immediate threat, and both moved internal migrations to the first half of 2027.",
+      "story": [
+        "OpenAI and Anthropic said their researchers separately found weaknesses in some cryptography that protects the internet, and said the discoveries do not affect the new post-quantum standards and are not an immediate threat (TechCrunch, Axios, CNBC). Anthropic published theoretical lattice cryptography papers on Nov. 30, reporting a theoretical quantum algorithm that could solve problems underlying ML-KEM and ML-DSA more efficiently (CNBC).",
+        "Independent experts say the attack is too computationally expensive to threaten the standards at their current settings (CNBC). The labs have restricted access to findings, tightened security on their most capable models and will not publish methods. Anthropic's expanded safeguards apply across Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and cover research aimed at breaking widely used cryptography (CNBC, TechCrunch). Anthropic warned the rules may block some non-violative math work.",
+        "The NSA and CISA issued a joint statement urging an immediate move to post-quantum cryptography, backed by eight tech companies. The NSA said there is no immediate and widespread threat (CNBC). Both labs moved up their own migrations to the first half of 2027 (CNBC)."
+      ],
+      "flag": "One report, cited by TechCrunch, says The New York Times found an elliptic curve vulnerability; I could not confirm it elsewhere.",
+      "facts": [
+        "Anthropic published lattice cryptography papers on Nov. 30 (CNBC).",
+        "The labs say the findings pose no immediate threat (TechCrunch, Axios).",
+        "Anthropic restricts Claude from research on breaking widely used encryption (CNBC, TechCrunch).",
+        "The NSA and CISA urged a move to post-quantum cryptography (CNBC).",
+        "Both labs moved their own migrations to the first half of 2027 (CNBC)."
+      ],
+      "left": "Safety-minded observers say restricting models from cryptanalysis is the kind of responsible release policy regulators have been asking for, even with costs to math researchers.",
+      "right": "Skeptics say labs deciding unilaterally what research is permitted concentrates gatekeeping power in a few companies, and that government rather than private firms should set the rules for security-sensitive capabilities.",
+      "why": "It is a concrete case of labs limiting what their models can do on dual-use research, and it speeds a migration that every engineer who ships TLS or signing code will eventually face.",
+      "next": "Watch for NIST or NSA guidance on migration timelines and for reactions from mathematicians affected by the restrictions.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+        ]
+      ]
+    }
+  ],
+  "briefs": [
+    "Insiders can sell up to 303 million Anthropic shares starting Dec. 15, and Baird set a $125 target, with shares at $121.04 on Dec. 3 (CNBC).",
+    "OpenAI ended November near $50 billion annualized revenue, about 20% below its internal fourth-quarter target, the WSJ reported, which sent AI stocks lower Dec. 4 (CNBC).",
+    "Google is rolling out its Gemini enterprise agent globally and adding \"minis\" co-workers, with OpenAI models entering preview next week alongside Claude (Axios, CNBC).",
+    "Fed Chair Kevin Warsh said the Fed is working with agencies on AI-driven threats to the financial system, and AP reports AI-linked attacks hit unemployment systems in at least 17 states (Axios, The Hill).",
+    "Tesla and SpaceX ended merger talks Dec. 7 over valuation, Tesla fell about 10%, and Baird cut its target to $375 (CNBC).",
+    "The CDC counted 6,943 measles cases this year in its latest tally, with 12 deaths on its dashboard against 17 reported by states (NBC News)."
+  ]
+}
