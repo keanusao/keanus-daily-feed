@@ -1,22 +1,17 @@
 {
-  "updatedAt": "2026-12-12T14:05:55Z",
+  "updatedAt": "2026-12-13T14:04:50Z",
   "label": "Morning edition",
-  "summary": "Keanu, the **Senate passed the stopgap 82-14**, so Trump is expected to sign a bill funding most of government through March 19 (NPR, NBC News, The Hill). The Iran money was left out, and Fox News and the Washington Examiner say Democrats now aim to attach limits to the defense bill. The House passed a fourth Iran war powers resolution 213-208 with four Republicans in favor, which is largely symbolic (The Hill, Fox News). In San Francisco, **Judge Chhabria questions ICE on Monday** over possibly backdated warrants, and DHS calls the claim false (KTVU, NBC Bay Area). Stocks rebounded Friday, with the S&P 500 up 0.28% and the Nasdaq up 1.09%, but the Dow and S&P lost more than 3% for the week (CNBC). **Nvidia fell about 8% this week** as federal probes and a lukewarm classified briefing weighed on it (CNBC), and Nscale paused an Anthropic campus (TechCrunch, CNBC). Oil fell about 6% on hopes of Iran de-escalation after Eisenkot replaced Netanyahu (CNBC). The Fed hiked to 4.00%-4.25% and projects two more hikes in 2027, and **Oracle reports Monday** (CNBC). In science, Bennu samples hold phosphorus compounds tied to **life's chemistry** (Nature, NASA).",
+  "summary": "Keanu, **Trump signed the stopgap on Saturday**, so most of government is funded through March 19, 2027 after the Senate's 82-14 vote (NBC News, The Hill, Washington Examiner). The Iran war money and the defense bill were pushed to March, and Fox News reports Democrats still want spending limits. The House passed a fourth Iran war powers resolution 213-208, which is nonbinding (The Hill, Washington Examiner). In San Francisco, **Judge Chhabria questions ICE's local chief Monday** over possibly backdated warrants, and DHS calls the claim false (KTVU, SF Chronicle). Stocks rebounded Friday, with the S&P 500 up 0.28% and the Nasdaq up 1.09%, though the S&P and Dow fell more than 3% for the week (CNBC). **Oracle reports Monday**, and analysts say its financing plans matter most (CNBC), while Nscale's pause on an Anthropic campus kept AI credit fears alive (TechCrunch, Axios). The Fed hiked to 4.00%-4.25% and projects two more hikes in 2027 (CNBC, Fox Business). The NSA and AI labs are pushing **faster post-quantum encryption upgrades** (Axios, CNBC). In science, Bennu samples add **phosphorus chemistry tied to life** (Nature, NASA).",
   "alerts": [
     {
-      "text": "Judge Chhabria's hearing with ICE's San Francisco chief is Monday, Dec. 14, at 9:30 a.m., and it may touch Fremont-area arrests.",
+      "text": "Judge Chhabria's hearing with ICE's San Francisco chief is Monday, Dec. 14, and it could touch Bay Area arrests.",
       "level": "watch",
       "story": "icebay"
     },
     {
-      "text": "Oracle reports Monday, Dec. 14, a key test for the AI trade after Nvidia fell about 8% this week.",
+      "text": "Oracle reports Monday, Dec. 14, a test for the AI trade after Nvidia's rough week.",
       "level": "watch",
       "story": "nvidiahuang"
-    },
-    {
-      "text": "Trump is expected to sign the stopgap that funds the government through March 19, 2027.",
-      "level": "info",
-      "story": "fundingpass"
     },
     {
       "text": "PPI lands Tuesday, Dec. 15 and retail sales Wednesday, Dec. 16, the first big data after the Fed's hike.",
@@ -27,19 +22,19 @@
   "highlights": [
     {
       "story": "fundingpass",
-      "text": "Senate passes the stopgap 82-14, funding government through March 19."
+      "text": "Trump signs the stopgap, funding most of government through March 19."
     },
     {
       "story": "icebay",
       "text": "A federal judge questions ICE's San Francisco chief Monday over possible backdated warrants."
     },
     {
-      "story": "warpowers",
-      "text": "House passes a fourth Iran war powers resolution 213-208, with four Republicans."
+      "story": "nvidiahuang",
+      "text": "Nvidia's probes mount as Oracle's Monday earnings test AI financing."
     },
     {
-      "story": "nvidiahuang",
-      "text": "Nvidia falls about 8% on the week as probes mount around Huang."
+      "story": "rsaquantum",
+      "text": "The NSA and AI labs push a faster move to stronger encryption."
     },
     {
       "story": "bennu",
@@ -47,13 +42,13 @@
     }
   ],
   "stat": {
-    "label": "Fed funds rate",
-    "value": "4.00%-4.25%",
-    "note": "Raised Dec. 9, with two more hikes projected for 2027 (CNBC)"
+    "label": "S&P 500 this week",
+    "value": "-3%+",
+    "note": "Second straight weekly loss, though Friday rebounded 0.28% (CNBC)"
   },
   "markets": {
     "asOf": "Fri Dec 11, 5:15 PM ET",
-    "wrap": "Stocks bounced Friday after Thursday's rout, with the Nasdaq up 1.09% and the S&P 500 up 0.28% while the Dow slipped 0.31% (CNBC). Even so, the Dow and S&P 500 fell more than 3% for the week, their second straight weekly loss. **Nscale's pause on an Anthropic data center** fed Thursday's sell-off, and Nvidia ended the week down about 8% amid federal probes (CNBC, TechCrunch). WTI crude dropped about 6% as the House Iran vote and Netanyahu's ouster raised hopes of de-escalation, though analysts say the risk premium, not the war, has eased (CNBC). Oracle reports Monday, then PPI Tuesday and retail sales Wednesday (CNBC).",
+    "wrap": "Stocks bounced Friday, with the Nasdaq up 1.09% and the S&P 500 up 0.28% while the Dow slipped 0.31%, but the Dow and S&P 500 still fell more than 3% for the week, their second straight weekly loss (CNBC). **Oil was the main support**: WTI fell about 5.8% to $77.20 and CNBC says it hit its lowest level since early August. AI financing worries, including Nscale's paused Anthropic campus, and a hawkish Fed weighed on tech earlier in the week (CNBC, Axios). **Oracle reports Monday**, with analysts focused on how it will fund its buildout (CNBC).",
     "indices": [
       {
         "symbol": "^GSPC",
@@ -94,7 +89,7 @@
         "raw": 48993.88,
         "change": "-0.31%",
         "dir": "down",
-        "time": 1797025200,
+        "time": 1797025201,
         "spark": [
           52297.09,
           52347.55,
@@ -187,14 +182,12 @@
       {
         "symbol": "CL=F",
         "name": "WTI crude",
-        "price": "$76.95",
-        "raw": 76.95,
-        "change": "-6.06%",
+        "price": "$77.20",
+        "raw": 77.2,
+        "change": "-5.75%",
         "dir": "down",
         "time": 1797026398,
         "spark": [
-          86.53,
-          88.74,
           88.56,
           85.72,
           86.01,
@@ -214,19 +207,18 @@
           82.29,
           82.01,
           81.91,
-          76.95
+          77.2
         ]
       },
       {
         "symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": "$47,377",
-        "raw": 47377.44,
-        "change": "+0.94%",
+        "price": "$48,388",
+        "raw": 48388.05,
+        "change": "+1.65%",
         "dir": "up",
-        "time": 1797045422,
+        "time": 1797150665,
         "spark": [
-          71342.97,
           68249.27,
           64128.05,
           65305.06,
@@ -255,7 +247,9 @@
           47297.52,
           50420.13,
           46876.63,
-          47377.44
+          46930.45,
+          47602.06,
+          48388.05
         ]
       }
     ],
@@ -459,61 +453,61 @@
     "place": "Fremont, CA",
     "tz": "America/Los_Angeles",
     "current": {
-      "temp": 48.5,
-      "feels": 41.8,
-      "hum": 47,
-      "wind": 5.7,
-      "cond": "partly"
+      "temp": 43.5,
+      "feels": 35.4,
+      "hum": 39,
+      "wind": 6.5,
+      "cond": "clear"
     },
     "days": [
       {
-        "date": "2026-12-10",
-        "hi": 58,
-        "lo": 40,
-        "cond": "cloudy",
-        "pop": 0
-      },
-      {
-        "date": "2026-12-11",
-        "hi": 60,
-        "lo": 42,
-        "cond": "cloudy",
-        "pop": 3
-      },
-      {
         "date": "2026-12-12",
-        "hi": 59,
-        "lo": 40,
+        "hi": 60,
+        "lo": 38,
         "cond": "clear",
         "pop": 0
       },
       {
         "date": "2026-12-13",
-        "hi": 62,
+        "hi": 63,
         "lo": 41,
-        "cond": "cloudy",
-        "pop": 0
+        "cond": "partly",
+        "pop": 1
       },
       {
         "date": "2026-12-14",
-        "hi": 63,
-        "lo": 46,
-        "cond": "partly",
+        "hi": 64,
+        "lo": 45,
+        "cond": "clear",
         "pop": 0
       },
       {
         "date": "2026-12-15",
-        "hi": 64,
-        "lo": 49,
+        "hi": 63,
+        "lo": 50,
         "cond": "cloudy",
         "pop": 0
       },
       {
         "date": "2026-12-16",
-        "hi": 63,
+        "hi": 62,
+        "lo": 48,
+        "cond": "cloudy",
+        "pop": 3
+      },
+      {
+        "date": "2026-12-17",
+        "hi": 61,
         "lo": 49,
         "cond": "cloudy",
-        "pop": 16
+        "pop": 9
+      },
+      {
+        "date": "2026-12-18",
+        "hi": 61,
+        "lo": 49,
+        "cond": "cloudy",
+        "pop": 0
       }
     ]
   },
@@ -523,26 +517,26 @@
       "section": "politics",
       "motif": "capitol",
       "thread": "funding-deadline",
-      "when": "Shutdown averted",
-      "title": "Senate passes the House stopgap 82-14, sending it to Trump",
-      "summary": "The bill funds most of government through March 19, 2027, and leaves the defense bill, farm bill and surveillance powers for later.",
+      "when": "Signed into law",
+      "title": "Trump signs the stopgap, funding most of government through March 19",
+      "summary": "Trump signed the Senate-passed bill on Saturday, averting a shutdown, while the Iran war money and defense bill wait for March.",
       "story": [
-        "The Senate passed the House-backed stopgap funding bill 82-14 on Friday, Dec. 11, hours before a midnight shutdown deadline, and it now goes to President Trump (NPR, NBC News, The Hill). It keeps most agencies funded at current levels through March 19, 2027. Earlier on Friday the chamber had advanced it 85-14. NPR and NBC put the House vote at 344-74, while The Hill reported 344-77. Trump has signaled he will sign it, according to NBC and The Hill.",
+        "President Trump signed the stopgap funding bill on Saturday, Dec. 12, a day after the Senate passed it 82-14 hours before a midnight deadline (NBC News, The Hill, Washington Examiner). It keeps most agencies funded at current levels through March 19, 2027, and includes full-year funding for veterans affairs, military construction and the legislative branch (NPR). The House had passed it 344-74 per NPR and NBC, while one outlet reported 344-77. Fourteen senators voted no, including 10 Democrats and four Republicans.",
         "Senate leaders had wanted a bigger package. Thune's larger measure was dropped after talks fell through, and the Senate took the House bill as written (The Hill, Washington Examiner). The farm bill, the annual defense policy bill and FISA Section 702 were split off and must be handled separately. Sen. Rick Scott briefly held up final passage to demand a vote on a daylight saving time bill, then lifted the hold after Trump intervened (Fox News, The Hill).",
         "The fight over Iran war funding was punted. Fox News and the Washington Examiner report the bill does not include the roughly $67 billion in emergency Pentagon money the administration requested for Iran operations and munitions. Democrats who wanted limits on offensive Iran spending are now trying to attach them to the defense authorization bill. Opposition on the cloture vote included Democratic Sens. Michael Bennet and Ron Wyden and four Republicans, among them Rand Paul and Eric Schmitt (Fox News).",
         "The three-month window sets up another fight in March, when the defense bill, the Iran supplemental and surveillance powers all come due again."
       ],
-      "flag": "Outlets differ slightly on the House tally (344-74 per NPR and NBC, 344-77 per The Hill).",
+      "flag": "Outlets differ slightly on the House tally (344-74 per NPR and NBC, 344-77 elsewhere).",
       "facts": [
-        "The Senate passed the stopgap 82-14 on Friday, Dec. 11.",
+        "Trump signed the bill Saturday, Dec. 12, a day after Senate passage (The Hill, NBC News).",
+        "The Senate passed it 82-14 on Friday, Dec. 11.",
         "Funding runs through March 19, 2027, at current levels.",
-        "The House passed it 344-74 per NPR and NBC.",
         "The farm bill, defense authorization and FISA 702 were split off.",
         "The roughly $67 billion Iran supplemental request is not included (Fox News)."
       ],
       "left": "Democrats argue they used the funding fight to force a real debate on an unauthorized war and got a clean stopgap with no new Iran money. They say the missing $67 billion shows Congress still holds the purse strings. Progressives also note that a three-month patch avoids the harm of a shutdown for federal workers and benefit programs. The next lever is the defense bill, where they plan to push spending limits.",
       "right": "Republicans argue the Senate did the responsible thing by taking the House bill and avoiding a shutdown days before Christmas. Conservative writers say the real failure is the lack of a full-year budget, since another stopgap leaves agencies and the Pentagon unable to plan. Hawks say military operations should not be hostage to a funding fight and want the Iran money passed on its own. Fiscal conservatives dislike the lack of any spending cuts.",
-      "next": "Trump's signature is expected this weekend. The next deadline is March 19, 2027, and the defense bill is the next vehicle for Iran limits.",
+      "next": "The next deadline is March 19, 2027. Watch whether Democrats attach Iran spending limits to the defense authorization bill.",
       "src": [
         [
           "NPR",
@@ -552,7 +546,7 @@
         [
           "The Hill",
           "C",
-          "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/"
+          "https://thehill.com/homenews/administration/6276833-trump-signs-government-funding-bill/"
         ],
         [
           "NBC News",
@@ -562,7 +556,7 @@
         [
           "Washington Examiner",
           "LR",
-          "https://www.washingtonexaminer.com/news/senate/4831883/senate-government-funding-march-shutdown/"
+          "https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/"
         ],
         [
           "Fox News",
@@ -784,7 +778,8 @@
         "Nvidia closed at $127.53 on Friday, Dec. 11, up 1.56% on the day but down about 8% for the week (CNBC, live market data). CNBC reports the stock has fallen 44% from its October record and has given back almost all of its gains after CEO Jensen Huang returned on Nov. 23. TechCrunch described the rally as fully erased.",
         "On Thursday, Huang gave a closed-door classified briefing to the House Intelligence Committee, his third congressional appearance in 10 days. Many lawmakers left unsatisfied, and Chair Rick Crawford said he was disappointed that Huang could not answer some questions. No transcript or summary will be released (CNBC).",
         "Nvidia's delayed 10-Q disclosed that the SEC, the Justice Department and the Commerce Department are investigating matters related to Megaspeed and export control compliance. It also said Huang's salary through fiscal 2028 has been cut to $1. On Friday, Rep. Maxine Waters asked the SEC to examine Trump's role in Huang's reinstatement and whether the company disclosed it properly (CNBC).",
-        "CNBC reports Democrats, poised to take control of Congress, have vowed to call Huang, other Nvidia officials and Trump administration figures. Axios noted that Nvidia's role as financier to AI partners is also in doubt."
+        "CNBC reports Democrats, poised to take control of Congress, have vowed to call Huang, other Nvidia officials and Trump administration figures. Axios noted that Nvidia's role as financier to AI partners is also in doubt.",
+        "Nvidia's delayed 10-Q says the SEC, the Justice Department and the Commerce Department are investigating, including actions by Huang, even though Vance said last month he was told Huang was not under DOJ investigation (CNBC). Oracle reports Monday, Dec. 14, with Wall Street watching its financing plans more than revenue; CNBC says its stock is down 16% in a month and its S&P rating is BBB-."
       ],
       "flag": "Nvidia has said it is not under investigation for illegal chip sales, per CNBC's Dec. 2 report; the filing covers Megaspeed and compliance matters.",
       "facts": [
@@ -1058,9 +1053,58 @@
     }
   ],
   "briefs": [
+    "Newsom said he plans an executive order to speed up agency work on AI safety laws, and Gov.-elect Becerra, who takes office Jan. 4, would likelier call a special session (CalMatters).",
+    "Two former Anthropic and OpenAI safety staffers joined the nonprofit Encode and back California's SB 27, which would let the state limit frontier AI compute (TechCrunch).",
+    "Insiders can sell up to 303 million Anthropic shares starting Dec. 15 (CNBC).",
     "Ukraine, the U.S. and Europe are weighing peace talks with Russia, and envoy Jared Kushner says significant challenges remain (Al Jazeera).",
-    "Trump ordered federal agencies to use AI to speed defenses against cyberattacks (Axios).",
-    "JPMorgan's Jamie Dimon and Microsoft's Brad Smith warned Congress that AI cyberattacks could disrupt banks (Axios).",
-    "Insiders can sell up to 303 million Anthropic shares starting Dec. 15 (CNBC)."
-  ]
+    "Nvidia and Emerald AI are building a 96-megawatt data center that can cut its power draw about 20% when the grid is strained (IEEE Spectrum)."
+  ],
+  "recap": {
+    "week": "Dec 7-13",
+    "summary": "Congress avoided a shutdown, with the Senate passing the House stopgap 82-14 and Trump signing it Saturday (NPR, NBC News, The Hill). The Fed raised rates to 4.00%-4.25% and signaled two more hikes in 2027, and Trump criticized Chair Warsh (CNBC, Fox Business). **Stocks had a rough week** as AI financing fears and a hawkish Fed pushed the S&P 500 and Dow down more than 3% (CNBC). Nvidia disclosed federal probes tied to CEO Jensen Huang (CNBC), and a judge ordered ICE's San Francisco chief to court over arrest practices (KTVU, SF Chronicle). In tech, the NSA and AI labs pushed a faster encryption migration (Axios, CNBC), and OpenAI shipped GPT-6.3 Astra (CNBC).",
+    "top": [
+      {
+        "text": "Trump signed the stopgap funding bill after the Senate voted 82-14.",
+        "story": "fundingpass"
+      },
+      {
+        "text": "The Fed hiked to 4.00%-4.25% and projects two more hikes in 2027.",
+        "story": "fedpath"
+      },
+      {
+        "text": "Nvidia disclosed SEC, DOJ and Commerce probes as Huang returned as CEO.",
+        "story": "nvidiahuang"
+      },
+      {
+        "text": "Gadi Eisenkot was sworn in as Israel's prime minister.",
+        "story": "israelgov"
+      },
+      {
+        "text": "Judge Chhabria ordered ICE's San Francisco chief to court over arrests.",
+        "story": "icebay"
+      }
+    ],
+    "ahead": [
+      {
+        "date": "Mon Dec 14",
+        "text": "Oracle reports earnings; Judge Chhabria's ICE hearing in San Francisco."
+      },
+      {
+        "date": "Tue Dec 15",
+        "text": "PPI inflation data; Anthropic insiders can begin selling shares (CNBC)."
+      },
+      {
+        "date": "Wed Dec 16",
+        "text": "Retail sales data."
+      },
+      {
+        "date": "Week of Dec 14",
+        "text": "Google expects OpenAI models in its Gemini agent preview (Axios)."
+      },
+      {
+        "date": "Jan 2027",
+        "text": "Next Fed meeting; CME FedWatch priced a 78.1% chance of another hike (Fox Business)."
+      }
+    ]
+  }
 }

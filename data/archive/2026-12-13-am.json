@@ -1,0 +1,1110 @@
+{
+  "updatedAt": "2026-12-13T14:04:50Z",
+  "label": "Morning edition",
+  "summary": "Keanu, **Trump signed the stopgap on Saturday**, so most of government is funded through March 19, 2027 after the Senate's 82-14 vote (NBC News, The Hill, Washington Examiner). The Iran war money and the defense bill were pushed to March, and Fox News reports Democrats still want spending limits. The House passed a fourth Iran war powers resolution 213-208, which is nonbinding (The Hill, Washington Examiner). In San Francisco, **Judge Chhabria questions ICE's local chief Monday** over possibly backdated warrants, and DHS calls the claim false (KTVU, SF Chronicle). Stocks rebounded Friday, with the S&P 500 up 0.28% and the Nasdaq up 1.09%, though the S&P and Dow fell more than 3% for the week (CNBC). **Oracle reports Monday**, and analysts say its financing plans matter most (CNBC), while Nscale's pause on an Anthropic campus kept AI credit fears alive (TechCrunch, Axios). The Fed hiked to 4.00%-4.25% and projects two more hikes in 2027 (CNBC, Fox Business). The NSA and AI labs are pushing **faster post-quantum encryption upgrades** (Axios, CNBC). In science, Bennu samples add **phosphorus chemistry tied to life** (Nature, NASA).",
+  "alerts": [
+    {
+      "text": "Judge Chhabria's hearing with ICE's San Francisco chief is Monday, Dec. 14, and it could touch Bay Area arrests.",
+      "level": "watch",
+      "story": "icebay"
+    },
+    {
+      "text": "Oracle reports Monday, Dec. 14, a test for the AI trade after Nvidia's rough week.",
+      "level": "watch",
+      "story": "nvidiahuang"
+    },
+    {
+      "text": "PPI lands Tuesday, Dec. 15 and retail sales Wednesday, Dec. 16, the first big data after the Fed's hike.",
+      "level": "info",
+      "story": "fedpath"
+    }
+  ],
+  "highlights": [
+    {
+      "story": "fundingpass",
+      "text": "Trump signs the stopgap, funding most of government through March 19."
+    },
+    {
+      "story": "icebay",
+      "text": "A federal judge questions ICE's San Francisco chief Monday over possible backdated warrants."
+    },
+    {
+      "story": "nvidiahuang",
+      "text": "Nvidia's probes mount as Oracle's Monday earnings test AI financing."
+    },
+    {
+      "story": "rsaquantum",
+      "text": "The NSA and AI labs push a faster move to stronger encryption."
+    },
+    {
+      "story": "bennu",
+      "text": "Bennu samples show phosphorus chemistry linked to life's building blocks."
+    }
+  ],
+  "stat": {
+    "label": "S&P 500 this week",
+    "value": "-3%+",
+    "note": "Second straight weekly loss, though Friday rebounded 0.28% (CNBC)"
+  },
+  "markets": {
+    "asOf": "Fri Dec 11, 5:15 PM ET",
+    "wrap": "Stocks bounced Friday, with the Nasdaq up 1.09% and the S&P 500 up 0.28% while the Dow slipped 0.31%, but the Dow and S&P 500 still fell more than 3% for the week, their second straight weekly loss (CNBC). **Oil was the main support**: WTI fell about 5.8% to $77.20 and CNBC says it hit its lowest level since early August. AI financing worries, including Nscale's paused Anthropic campus, and a hawkish Fed weighed on tech earlier in the week (CNBC, Axios). **Oracle reports Monday**, with analysts focused on how it will fund its buildout (CNBC).",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": "7,066.17",
+        "raw": 7066.17,
+        "change": "+0.28%",
+        "dir": "up",
+        "time": 1797025192,
+        "spark": [
+          7592.4,
+          7561.67,
+          7416.59,
+          7340.53,
+          7323.63,
+          7175.83,
+          6910.39,
+          7237.17,
+          7201.09,
+          7182.78,
+          7297.49,
+          7344.73,
+          7404.2,
+          7401.26,
+          7405.98,
+          7297.07,
+          7222.54,
+          7257.08,
+          7258.07,
+          7046.57,
+          7066.17
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "price": "48,993.88",
+        "raw": 48993.88,
+        "change": "-0.31%",
+        "dir": "down",
+        "time": 1797025201,
+        "spark": [
+          52297.09,
+          52347.55,
+          51608.17,
+          50759.42,
+          50198.17,
+          49097.06,
+          48147.33,
+          49595.31,
+          50018.7,
+          50182.95,
+          50774.94,
+          50823.73,
+          50935.33,
+          51257.32,
+          51156.87,
+          50760.79,
+          50420.61,
+          50738.8,
+          50735.17,
+          49148.59,
+          48993.88
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "price": "23,587.96",
+        "raw": 23587.96,
+        "change": "+1.09%",
+        "dir": "up",
+        "time": 1797027359,
+        "spark": [
+          25366.09,
+          25136.27,
+          24509.76,
+          24328.38,
+          24429.88,
+          23879.2,
+          22617.73,
+          24089.56,
+          23733.54,
+          23585.8,
+          24129.5,
+          24479.21,
+          24800.05,
+          24689.01,
+          24773.02,
+          24186.78,
+          23826.04,
+          24026.11,
+          24063.38,
+          23334.34,
+          23587.96
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "name": "10-yr Treasury",
+        "price": "4.88%",
+        "raw": 4.883,
+        "change": "-0.93%",
+        "dir": "down",
+        "time": 1797019195,
+        "spark": [
+          5.0,
+          5.1,
+          5.15,
+          5.12,
+          5.1,
+          5.07,
+          5.05,
+          4.91,
+          4.92,
+          4.9,
+          4.85,
+          4.94,
+          4.92,
+          5.05,
+          5.08,
+          5.08,
+          5.02,
+          5.0,
+          5.0,
+          4.94,
+          4.93,
+          4.88
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "price": "$77.20",
+        "raw": 77.2,
+        "change": "-5.75%",
+        "dir": "down",
+        "time": 1797026398,
+        "spark": [
+          88.56,
+          85.72,
+          86.01,
+          83.26,
+          83.21,
+          83.98,
+          80.17,
+          82.05,
+          83.68,
+          83.08,
+          82.4,
+          86.41,
+          86.99,
+          84.36,
+          83.15,
+          81.59,
+          82.29,
+          82.01,
+          81.91,
+          77.2
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "Bitcoin",
+        "price": "$48,388",
+        "raw": 48388.05,
+        "change": "+1.65%",
+        "dir": "up",
+        "time": 1797150665,
+        "spark": [
+          68249.27,
+          64128.05,
+          65305.06,
+          64855.84,
+          64893.95,
+          62987.27,
+          61901.82,
+          58798.98,
+          60094.09,
+          61161.91,
+          61210.98,
+          59747.77,
+          60378.2,
+          60494.71,
+          59866.37,
+          59321.42,
+          59959.48,
+          59535.66,
+          59621.58,
+          58867.99,
+          52760.89,
+          45358.29,
+          43018.34,
+          46408.95,
+          47403.43,
+          47297.52,
+          50420.13,
+          46876.63,
+          46930.45,
+          47602.06,
+          48388.05
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": "$127.53",
+        "raw": 127.53,
+        "change": "+1.56%",
+        "dir": "up",
+        "time": 1797022800,
+        "spark": [
+          166.19,
+          162.85,
+          156.14,
+          155.46,
+          150.96,
+          145.98,
+          125.53,
+          165.05,
+          155.38,
+          149.3,
+          150.49,
+          152.55,
+          156.67,
+          151.72,
+          150.57,
+          138.81,
+          130.87,
+          129.86,
+          132.82,
+          125.57,
+          127.53
+        ]
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": "$338.65",
+        "raw": 338.65,
+        "change": "-0.81%",
+        "dir": "down",
+        "time": 1797022801,
+        "spark": [
+          354.88,
+          356.27,
+          352.78,
+          351.91,
+          352.45,
+          349.21,
+          342.56,
+          349.08,
+          354.07,
+          355.58,
+          358.54,
+          354.0,
+          351.19,
+          350.95,
+          346.85,
+          345.87,
+          349.46,
+          354.05,
+          352.27,
+          341.43,
+          338.65
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": "$439.91",
+        "raw": 439.91,
+        "change": "-0.38%",
+        "dir": "down",
+        "time": 1797022801,
+        "spark": [
+          523.0,
+          523.88,
+          517.99,
+          506.24,
+          508.29,
+          498.3,
+          484.52,
+          492.5,
+          496.13,
+          489.93,
+          492.85,
+          487.2,
+          475.46,
+          476.54,
+          467.11,
+          450.0,
+          458.57,
+          476.88,
+          457.89,
+          441.6,
+          439.91
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": "$268.85",
+        "raw": 268.85,
+        "change": "-1.15%",
+        "dir": "down",
+        "time": 1797022800,
+        "spark": [
+          298.7,
+          295.77,
+          283.72,
+          280.2,
+          282.44,
+          272.66,
+          265.29,
+          282.1,
+          279.05,
+          273.1,
+          274.96,
+          295.16,
+          299.98,
+          291.63,
+          291.71,
+          285.39,
+          287.75,
+          284.55,
+          282.54,
+          271.98,
+          268.85
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": "$349.17",
+        "raw": 349.17,
+        "change": "+0.37%",
+        "dir": "up",
+        "time": 1797022801,
+        "spark": [
+          397.45,
+          390.22,
+          379.74,
+          380.11,
+          383.72,
+          374.41,
+          345.82,
+          385.46,
+          384.68,
+          380.14,
+          400.0,
+          413.73,
+          424.46,
+          424.59,
+          424.76,
+          410.65,
+          368.12,
+          364.7,
+          349.02,
+          347.87,
+          349.17
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": "$252.39",
+        "raw": 252.39,
+        "change": "+1.00%",
+        "dir": "up",
+        "time": 1797022801,
+        "spark": [
+          267.44,
+          266.66,
+          257.75,
+          257.89,
+          267.74,
+          257.37,
+          246.82,
+          255.39,
+          252.29,
+          244.43,
+          254.12,
+          258.74,
+          262.48,
+          262.47,
+          258.78,
+          254.52,
+          255.26,
+          259.43,
+          257.55,
+          249.89,
+          252.39
+        ]
+      }
+    ]
+  },
+  "earnings": [],
+  "weather": {
+    "place": "Fremont, CA",
+    "tz": "America/Los_Angeles",
+    "current": {
+      "temp": 43.5,
+      "feels": 35.4,
+      "hum": 39,
+      "wind": 6.5,
+      "cond": "clear"
+    },
+    "days": [
+      {
+        "date": "2026-12-12",
+        "hi": 60,
+        "lo": 38,
+        "cond": "clear",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-13",
+        "hi": 63,
+        "lo": 41,
+        "cond": "partly",
+        "pop": 1
+      },
+      {
+        "date": "2026-12-14",
+        "hi": 64,
+        "lo": 45,
+        "cond": "clear",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-15",
+        "hi": 63,
+        "lo": 50,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-16",
+        "hi": 62,
+        "lo": 48,
+        "cond": "cloudy",
+        "pop": 3
+      },
+      {
+        "date": "2026-12-17",
+        "hi": 61,
+        "lo": 49,
+        "cond": "cloudy",
+        "pop": 9
+      },
+      {
+        "date": "2026-12-18",
+        "hi": 61,
+        "lo": 49,
+        "cond": "cloudy",
+        "pop": 0
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "fundingpass",
+      "section": "politics",
+      "motif": "capitol",
+      "thread": "funding-deadline",
+      "when": "Signed into law",
+      "title": "Trump signs the stopgap, funding most of government through March 19",
+      "summary": "Trump signed the Senate-passed bill on Saturday, averting a shutdown, while the Iran war money and defense bill wait for March.",
+      "story": [
+        "President Trump signed the stopgap funding bill on Saturday, Dec. 12, a day after the Senate passed it 82-14 hours before a midnight deadline (NBC News, The Hill, Washington Examiner). It keeps most agencies funded at current levels through March 19, 2027, and includes full-year funding for veterans affairs, military construction and the legislative branch (NPR). The House had passed it 344-74 per NPR and NBC, while one outlet reported 344-77. Fourteen senators voted no, including 10 Democrats and four Republicans.",
+        "Senate leaders had wanted a bigger package. Thune's larger measure was dropped after talks fell through, and the Senate took the House bill as written (The Hill, Washington Examiner). The farm bill, the annual defense policy bill and FISA Section 702 were split off and must be handled separately. Sen. Rick Scott briefly held up final passage to demand a vote on a daylight saving time bill, then lifted the hold after Trump intervened (Fox News, The Hill).",
+        "The fight over Iran war funding was punted. Fox News and the Washington Examiner report the bill does not include the roughly $67 billion in emergency Pentagon money the administration requested for Iran operations and munitions. Democrats who wanted limits on offensive Iran spending are now trying to attach them to the defense authorization bill. Opposition on the cloture vote included Democratic Sens. Michael Bennet and Ron Wyden and four Republicans, among them Rand Paul and Eric Schmitt (Fox News).",
+        "The three-month window sets up another fight in March, when the defense bill, the Iran supplemental and surveillance powers all come due again."
+      ],
+      "flag": "Outlets differ slightly on the House tally (344-74 per NPR and NBC, 344-77 elsewhere).",
+      "facts": [
+        "Trump signed the bill Saturday, Dec. 12, a day after Senate passage (The Hill, NBC News).",
+        "The Senate passed it 82-14 on Friday, Dec. 11.",
+        "Funding runs through March 19, 2027, at current levels.",
+        "The farm bill, defense authorization and FISA 702 were split off.",
+        "The roughly $67 billion Iran supplemental request is not included (Fox News)."
+      ],
+      "left": "Democrats argue they used the funding fight to force a real debate on an unauthorized war and got a clean stopgap with no new Iran money. They say the missing $67 billion shows Congress still holds the purse strings. Progressives also note that a three-month patch avoids the harm of a shutdown for federal workers and benefit programs. The next lever is the defense bill, where they plan to push spending limits.",
+      "right": "Republicans argue the Senate did the responsible thing by taking the House bill and avoiding a shutdown days before Christmas. Conservative writers say the real failure is the lack of a full-year budget, since another stopgap leaves agencies and the Pentagon unable to plan. Hawks say military operations should not be hostage to a funding fight and want the Iran money passed on its own. Fiscal conservatives dislike the lack of any spending cuts.",
+      "next": "The next deadline is March 19, 2027. Watch whether Democrats attach Iran spending limits to the defense authorization bill.",
+      "src": [
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6276833-trump-signs-government-funding-bill/"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26"
+        ]
+      ]
+    },
+    {
+      "id": "warpowers",
+      "section": "politics",
+      "motif": "scales",
+      "thread": "iran-war",
+      "when": "Iran war powers",
+      "title": "House passes a fourth Iran war powers resolution 213-208",
+      "summary": "Four Republicans joined Democrats to direct Trump to end hostilities with Iran, a largely symbolic rebuke that now goes to the Senate.",
+      "story": [
+        "The House passed a fourth war powers resolution on Iran 213-208 on Thursday, Dec. 10 (The Hill, Fox News, Washington Examiner). The measure, sponsored by Rep. Thomas Massie and Rep. Ro Khanna, directs the president to remove U.S. forces from hostilities against Iran unless Congress explicitly authorizes them. Four Republicans voted yes: Massie, Brian Fitzpatrick, Nancy Mace and Warren Davidson. It now goes to the Senate.",
+        "The Hill describes the measure as largely symbolic, and a veto would be expected even if it cleared the Senate. Earlier House versions passed 215-208 in June and 214-208 in July, and a Senate attempt in July failed 47-49 (NPR, Fox News). The White House opposed the latest vote, arguing in a letter that it infringes on the president's Article II authority (The Hill).",
+        "Republican supporters say the president cannot run a war alone and point to Congress's power to declare war. Massie has called Congress \"paralyzed\" (Washington Examiner). Opponents, including Foreign Affairs Chairman Brian Mast, say ending hostilities would invite more Iranian aggression. The administration also argues the 1973 War Powers Resolution is unconstitutional and that its 60-day clock has not run because of a ceasefire (Fox News).",
+        "CNBC reported that oil fell about 6% Friday as the House vote and Netanyahu's ouster raised hopes of de-escalation, though analysts cautioned that neither guarantees an end to the conflict."
+      ],
+      "facts": [
+        "The vote was 213-208 on Thursday, Dec. 10.",
+        "Massie, Fitzpatrick, Mace and Davidson were the four Republicans in favor.",
+        "The resolution goes to the Senate, where a July attempt failed 47-49.",
+        "The White House opposes it on Article II grounds.",
+        "Earlier House votes passed 215-208 in June and 214-208 in July."
+      ],
+      "left": "Democrats and the four Republican allies argue that the Constitution gives Congress, not the president, the power to take the country to war, and that months of strikes with no authorization vote is a breach of that. They say repeated House passage shows a majority no longer backs an open-ended campaign. For them the vote is also a check on costs and the risk of a wider regional war.",
+      "right": "Most Republicans argue the president has acted within his commander-in-chief powers to stop Iran from getting a nuclear weapon and to protect shipping. They say tying his hands mid-campaign signals weakness and invites escalation, and that a ceasefire already exists. Libertarian-leaning conservatives like Massie agree on the constitutional point but are a small minority in the party.",
+      "next": "Watch for a Senate vote on the resolution and whether Democrats attach Iran limits to the defense authorization bill.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+        ]
+      ]
+    },
+    {
+      "id": "icebay",
+      "section": "local",
+      "motif": "gavel",
+      "thread": "ice-bay-area",
+      "when": "ICE hearing Monday",
+      "title": "Federal judge wants ICE's San Francisco chief in court Monday over arrest practices",
+      "summary": "Judge Vince Chhabria questions whether ICE backdated warrants, as reporting shows DMV data triggering Bay Area arrests.",
+      "story": [
+        "U.S. District Judge Vince Chhabria has ordered ICE's top San Francisco official to appear at a hearing on Monday, Dec. 14, at 9:30 a.m. in Courtroom 3 (KTVU, NBC Bay Area, SFist). The order grew out of four immigrants who challenged their arrests and were ordered released. Chhabria wrote that warrants submitted by the government carried timestamps more than 30 minutes before the arrests, while ICE's own account suggested they were issued after the people were detained. He said the records \"raise the alarming possibility that ICE backdated the warrants\" (KTVU).",
+        "He also raised concerns about racial profiling and possible fabrication of warrants to justify unlawful arrests (Daily Journal). The Department of Homeland Security has called the accusations false (KTVU).",
+        "The hearing lands amid growing Bay Area enforcement. The San Francisco Chronicle reported, from 24 arrest reports, that ICE agents used California DMV registration data to trigger stops, in some cases arresting every suspected noncitizen in a vehicle. KQED reported that Alameda County's rapid response network documented more than 30 arrests in a month, seven of them Fremont residents, and the Chronicle cited a Nov. 27 stop of two people in Fremont.",
+        "Local officials and lawyers say a state law limiting use of DMV data for immigration enforcement has a loophole, and one immigration attorney told the Chronicle lawmakers should close it."
+      ],
+      "flag": "Reports differ on who will appear: some name field office director Sergio Albarran, while KTVU says Julio Hernandez replaced him as acting director.",
+      "blindspot": "Coverage found is from local and left-leaning outlets; no right-leaning outlet coverage turned up, and DHS's denial is the main counterpoint.",
+      "facts": [
+        "The hearing is Monday, Dec. 14, at 9:30 a.m. before Judge Vince Chhabria.",
+        "The judge cited warrant timestamps that predate arrests by more than 30 minutes.",
+        "DHS calls the accusations false.",
+        "The Chronicle reviewed 24 arrest reports in which DMV data triggered stops.",
+        "KQED counted seven Fremont residents among more than 30 documented arrests in a month."
+      ],
+      "left": "Civil liberties groups and Bay Area officials say the records suggest agents arrested first and papered it later, which would violate the Fourth Amendment. They argue that using DMV data defeats the point of California's privacy law and that arrests of U.S. citizens in Oakland show the cost of loose practices. They want court oversight, and a state fix to the DMV loophole.",
+      "right": "Supporters of enforcement say ICE is carrying out federal immigration law and that DHS flatly denies any backdating. They argue timestamp discrepancies in paperwork are not proof of fabrication and that individual release orders do not show a pattern. Sanctuary-style limits on data sharing, in their view, protect people who are in the country illegally from lawful removal and put officers at risk.",
+      "next": "Watch Monday's 9:30 a.m. hearing for sworn testimony on the warrant timestamps and whether Chhabria orders broader discovery.",
+      "src": [
+        [
+          "KTVU",
+          "C",
+          "https://www.ktvu.com/news/judge-san-francisco-alleges-ice-backdating-arrest-warrants"
+        ],
+        [
+          "NBC Bay Area",
+          "LL",
+          "https://www.nbcbayarea.com/news/local/sf-federal-judge-ice-arrests/4185706/"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/ice-arrests-dmv-22556828.php"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12113167/ice-is-using-dmv-records-to-trigger-bay-area-arrests"
+        ],
+        [
+          "Daily Journal",
+          "C",
+          "https://dailyjournal.com/article/396722-federal-judge-questions-whether-ice-is-racially-profiling-detainees-backdating-warrants"
+        ]
+      ]
+    },
+    {
+      "id": "israelgov",
+      "section": "world",
+      "motif": "globe",
+      "thread": "iran-war",
+      "when": "Israel's new PM",
+      "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's term",
+      "summary": "A 58-50 Knesset vote seats a minority government that pledges to shift Israel's Iran goal away from regime change.",
+      "story": [
+        "Gadi Eisenkot was sworn in as Israel's 15th prime minister on Thursday, Dec. 10, after the Knesset approved his government 58-50, with 12 lawmakers abstaining or not voting (Axios, CNN, Times of Israel). He heads a minority coalition with fewer than 61 of 120 seats, which leaves it vulnerable. It relies on outside support from the Islamist Ra'am party and ultra-Orthodox lawmakers who previously backed Netanyahu.",
+        "Eisenkot, a former army chief, pledged to strengthen the military, restore Israel's international standing and open a state commission of inquiry into Oct. 7. He said he would work \"hand in hand\" with Trump and implement Trump's Gaza peace plan (Axios, CNN).",
+        "Axios reports the coalition agreement shifts Israel's Iran goal from Netanyahu's declared aim of regime change toward preventing an Iranian nuclear weapon and countering Iran-linked threats, closer to the Trump administration's line. Before taking office, Eisenkot said Iran posed no immediate threat requiring action before a government was formed, and Netanyahu accused him of minimizing it. Eisenkot said he would back a joint operation if Trump wanted one (Axios, Fox News).",
+        "Netanyahu called the new government a \"fraud and cheat government,\" said Iran's regime \"must be toppled,\" and vowed to lead the opposition and topple it (Axios)."
+      ],
+      "flag": "Netanyahu's office disputed reporting on private Iran discussions before the vote.",
+      "facts": [
+        "Eisenkot was sworn in Dec. 10 on a 58-50 vote.",
+        "His government holds fewer than 61 of 120 Knesset seats.",
+        "The coalition deal moves Iran policy away from regime change (Axios).",
+        "Netanyahu will lead the opposition.",
+        "Eisenkot pledged an inquiry into Oct. 7 and said he would back a joint Iran operation if Trump asked."
+      ],
+      "left": "Progressives see a chance to reset ties with Washington and Europe and to push the Gaza plan forward, with a commission of inquiry finally scrutinizing Oct. 7. They welcome a leader who opposes open-ended regime-change goals. Critics on the left note that he still shares the core aim of stopping Iran's nuclear program, and that Arab party support does not change war policy.",
+      "right": "Conservatives warn that a minority government leaning on outside Arab and ultra-Orthodox votes is fragile at the worst moment, with Iran still unresolved. Netanyahu's allies say softening the regime-change goal gives Tehran room. More sympathetic right-leaning voices note Eisenkot is a security hawk who backed a joint strike and say Trump's restraint request also shaped the timing.",
+      "next": "Watch whether the government survives its first budget and what Eisenkot says on Iran in his first Washington contacts.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts"
+        ],
+        [
+          "CNN",
+          "LL",
+          "https://www.cnn.com/2026/12/10/middleeast/gadi-eisenkot-israel-prime-minister-policies-gaza-world-intl"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/israels-leading-contender-prime-minister-clashes-netanyahu-over-iran-strikes"
+        ],
+        [
+          "Times of Israel",
+          "C",
+          "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+        ]
+      ]
+    },
+    {
+      "id": "fedpath",
+      "section": "economy",
+      "motif": "coins",
+      "thread": "fed-hikes",
+      "when": "Fed hikes again",
+      "title": "Fed raises rates to 4.00%-4.25% and signals two more hikes in 2027",
+      "summary": "Chair Kevin Warsh says inflation is elevated but not worsening, defying Trump's calls for cuts, as PPI and retail sales loom.",
+      "story": [
+        "The Federal Reserve raised its benchmark rate by a quarter point to 4.00%-4.25% on Wednesday, Dec. 9, its second hike this year, and projected two more quarter-point increases in 2027 (CNBC, Bloomberg, Fox Business). NPR reported the decision came despite pressure from President Trump to cut. Officials voted unanimously on the move, per one report.",
+        "Chair Kevin Warsh said the hike will help return inflation to the Fed's 2% goal. \"I don't believe that the inflation situation is deteriorating,\" he said, and he described the labor market as close to full employment with unemployment around 4% (CNBC).",
+        "The Fed's projections show core inflation at 2.7% in 2027 and headline inflation falling to 2.4%. The hawkish dot plot raised the stakes for upcoming data. CNBC's week-ahead preview lists Oracle earnings Monday, Dec. 14, the producer price index Tuesday, Dec. 15, and November retail sales Wednesday, Dec. 16. Futures are pricing the two 2027 hikes, and the 10-year Treasury yield sits at 4.88%.",
+        "Consumers will feel it in credit cards, auto loans and mortgages, which CNBC detailed in a separate explainer."
+      ],
+      "facts": [
+        "The Fed hiked 25 basis points to 4.00%-4.25% on Dec. 9.",
+        "Officials project two more quarter-point hikes in 2027.",
+        "Warsh said inflation is elevated but not deteriorating.",
+        "PPI is due Tuesday Dec. 15 and retail sales Wednesday Dec. 16.",
+        "The 10-year Treasury yield is 4.88% per live data."
+      ],
+      "left": "Critics on the left say hiking into a slowing, AI-shaken market risks needless job losses and harms borrowers, renters and small businesses first. They note tariffs and the Iran war are driving prices, and rate hikes cannot fix supply shocks. Some argue the Fed's independence is being used to justify pain for working families.",
+      "right": "Conservatives and market hawks argue that inflation near 3.8% is too high and that a credible Fed must act regardless of political pressure from the White House. They say cutting now would repeat the 1970s mistake and that rates near 4% are not restrictive by historical standards. Tariff skeptics on the right add that trade policy is adding to price pressure.",
+      "next": "Watch PPI on Tuesday, Dec. 15 and retail sales on Wednesday, Dec. 16 for signs of whether the hikes are working.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027"
+        ]
+      ]
+    },
+    {
+      "id": "nvidiahuang",
+      "section": "stocks",
+      "motif": "chip",
+      "thread": "nvidia-huang-probe",
+      "when": "Nvidia probes",
+      "title": "Nvidia slides 8% on the week as investigations mount around Jensen Huang",
+      "summary": "Lawmakers left Huang's classified briefing unsatisfied, Nvidia disclosed federal probes, and Rep. Maxine Waters asked the SEC to look at his reinstatement.",
+      "story": [
+        "Nvidia closed at $127.53 on Friday, Dec. 11, up 1.56% on the day but down about 8% for the week (CNBC, live market data). CNBC reports the stock has fallen 44% from its October record and has given back almost all of its gains after CEO Jensen Huang returned on Nov. 23. TechCrunch described the rally as fully erased.",
+        "On Thursday, Huang gave a closed-door classified briefing to the House Intelligence Committee, his third congressional appearance in 10 days. Many lawmakers left unsatisfied, and Chair Rick Crawford said he was disappointed that Huang could not answer some questions. No transcript or summary will be released (CNBC).",
+        "Nvidia's delayed 10-Q disclosed that the SEC, the Justice Department and the Commerce Department are investigating matters related to Megaspeed and export control compliance. It also said Huang's salary through fiscal 2028 has been cut to $1. On Friday, Rep. Maxine Waters asked the SEC to examine Trump's role in Huang's reinstatement and whether the company disclosed it properly (CNBC).",
+        "CNBC reports Democrats, poised to take control of Congress, have vowed to call Huang, other Nvidia officials and Trump administration figures. Axios noted that Nvidia's role as financier to AI partners is also in doubt.",
+        "Nvidia's delayed 10-Q says the SEC, the Justice Department and the Commerce Department are investigating, including actions by Huang, even though Vance said last month he was told Huang was not under DOJ investigation (CNBC). Oracle reports Monday, Dec. 14, with Wall Street watching its financing plans more than revenue; CNBC says its stock is down 16% in a month and its S&P rating is BBB-."
+      ],
+      "flag": "Nvidia has said it is not under investigation for illegal chip sales, per CNBC's Dec. 2 report; the filing covers Megaspeed and compliance matters.",
+      "facts": [
+        "Nvidia closed Friday at $127.53, up 1.56% on the day.",
+        "The stock is down about 8% for the week and 44% from its October high (CNBC).",
+        "Huang briefed the House Intelligence Committee behind closed doors on Dec. 10.",
+        "The 10-Q lists SEC, DOJ and Commerce probes tied to Megaspeed and export compliance.",
+        "Rep. Maxine Waters asked the SEC on Dec. 11 to examine Huang's reinstatement."
+      ],
+      "why": "Nvidia is the AI trade's bellwether, so legal and political overhangs hit the whole sector. Investors are weighing export-control exposure and the financing of customers like Nscale. Until the inquiries run their course, analysts say the stock stays in the penalty box.",
+      "next": "Watch Oracle's earnings Monday, Dec. 14 for AI financing signals, and any new congressional hearing dates for Nvidia officials.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/11/nvidia-financing-nscale-ai"
+        ]
+      ]
+    },
+    {
+      "id": "rsaquantum",
+      "section": "engineering",
+      "motif": "shield",
+      "thread": "post-quantum-warning",
+      "when": "Encryption warning",
+      "title": "NSA and AI labs push a faster move to stronger encryption",
+      "summary": "Frontier AI labs found math weaknesses in some encryption, and the NSA wants upgrades accelerated even though the labs say the threat is not immediate.",
+      "story": [
+        "The NSA called for an immediate acceleration of encryption upgrades after private warnings from frontier AI companies, Axios reported on Dec. 2. The agency told owners of national security systems to inventory vulnerable algorithms and build in cryptographic agility. Eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, joined the call in a joint statement (Axios).",
+        "OpenAI and Anthropic said researchers at the two companies independently found mathematical weaknesses in some encryption. They said the findings do not affect the new post-quantum standards and \"aren't an immediate threat\" (TechCrunch). Axios reported that the companies have not cracked encryption but believe they plausibly could with enough compute.",
+        "On Dec. 8, Anthropic said it expanded safeguards to stop its Claude models from being used to advance methods of breaking widely used cryptography (CNBC). Google, OpenAI and Anthropic reportedly paused AI-powered cryptography research at the NSA's request, and the NSA is weighing broader restrictions (CNBC). Cloudflare moved its own migration target up two years, to 2027, and its CEO singled out RSA and elliptic curve cryptography as systems to assume may be affected (Axios).",
+        "Palo Alto Networks' CEO called the shift a \"Y2K event\" (CNBC). Bitcoin fell on the fears, Axios reported Dec. 3; it trades at $47,377 per live data."
+      ],
+      "flag": "Severity is disputed: the NSA urges speed, while OpenAI and Anthropic say there is no immediate threat.",
+      "facts": [
+        "The NSA asked for faster encryption upgrades after AI lab warnings (Axios, Dec. 2).",
+        "Eight tech companies joined the NSA's call.",
+        "OpenAI and Anthropic say the weaknesses do not break new post-quantum standards.",
+        "Anthropic restricted Claude from cryptography-breaking work on Dec. 8.",
+        "NIST's post-quantum standards date to August 2024, with a 2035 migration deadline for national security systems."
+      ],
+      "why": "Cryptography underpins banking, messaging and web traffic, so an AI that finds new attacks changes the timeline for migration. It also shows AI labs now treating some capabilities as security-sensitive and coordinating with the government. Engineers face a large migration project.",
+      "next": "Watch for any NSA restrictions on AI cryptography research and whether more companies move up their migration dates.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html"
+        ]
+      ]
+    },
+    {
+      "id": "bennu",
+      "section": "science",
+      "motif": "atom",
+      "when": "Asteroid Bennu",
+      "title": "Bennu samples show phosphorus chemistry tied to life's building blocks",
+      "summary": "Two Nature papers report phosphoesters and polyphosphates in the asteroid samples, with NASA saying all ATP components are now found.",
+      "story": [
+        "Two new studies report phosphorus compounds in samples from asteroid Bennu. A Nature paper published Dec. 2 reports methyl and ethyl phosphoesters at roughly 30 to 200 picomoles per gram and calls it the first evidence of naturally occurring abiotic phosphorylation (Nature). A Nature Astronomy paper reports diphosphate, triphosphate and minor tetraphosphates, and longer polyphosphates up to heptaphosphate (Nature Astronomy).",
+        "NASA's graphic says all the components of ATP, the cell's energy molecule, have now been found in the Bennu samples. Triphosphate joins adenine and ribose, which were identified earlier (NASA).",
+        "The papers are more cautious than the headline. ATP itself has not been detected, and the polyphosphate paper says the components needed to make it are possibly present in extraterrestrial material. A Nature News piece described the phosphoester amounts as trace. Controls showed no detectable organophosphorus compounds in the procedural blank.",
+        "The work adds to earlier Bennu findings of sugars, amino acids and salts, and suggests chemistry needed for life's molecules can form without biology."
+      ],
+      "flag": "NASA says all ATP components are found, but the papers report components, not ATP itself.",
+      "facts": [
+        "Phosphoesters were measured at about 30-200 pmol per gram in a Nature paper published Dec. 2.",
+        "A Nature Astronomy paper found polyphosphates up to heptaphosphate.",
+        "ATP itself was not detected.",
+        "Adenine and ribose were identified in earlier Bennu work.",
+        "The procedural blank showed no organophosphorus compounds."
+      ],
+      "why": "Phosphorus is needed for DNA, RNA and ATP, and it is scarce and hard to make react in water. Finding phosphorylation chemistry in an asteroid supports the idea that early Earth got a ready-made kit from space. It does not show life existed there.",
+      "next": "Watch for follow-up analyses of the remaining Bennu sample and independent checks of the phosphoester results.",
+      "src": [
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11329-2"
+        ],
+        [
+          "Nature Astronomy",
+          "C",
+          "https://www.nature.com/articles/s41550-026-03037-8"
+        ],
+        [
+          "NASA",
+          "C",
+          "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/"
+        ],
+        [
+          "Nature News",
+          "C",
+          "https://www.nature.com/articles/d41586-026-03611-0"
+        ]
+      ]
+    },
+    {
+      "id": "exomoons",
+      "section": "science",
+      "motif": "planet",
+      "when": "Possible exomoons",
+      "title": "Webb sees signs of three possible moons around a young planet in Orion",
+      "summary": "A 36-hour Webb observation of STORM 58 found three exomoon candidates, not yet confirmed.",
+      "story": [
+        "Astronomers report three candidate exomoons around a young gas giant called STORM 58 in the Orion Nebula, in a study in The Astrophysical Journal Letters (EurekAlert, ScienceAlert). The team, led by Limbach and Vanderburg, used Webb's NIRCam to stare at one patch of the Orion Nebula Cluster for 36 hours. The planet is about eight times the mass of Jupiter and roughly 1,500 light-years away, per one report.",
+        "The moons are estimated at about 0.5 to 3 Earth masses, with one possibly near 10, and one outlet describes them as extremely puffy (Gizmodo, Sky at Night). Their tight orbits suggest they formed from a disk of material around the planet.",
+        "The researchers caution the candidates are unconfirmed. A warm dust ring around the planet could explain some of the signal, so follow-up observations are needed. No source reviewed disputes the candidate status.",
+        "If confirmed, they would be among the first moons seen outside our solar system and would offer a look at moon formation in progress."
+      ],
+      "flag": "The moons are candidates, not confirmed; a dust ring could mimic part of the signal.",
+      "facts": [
+        "The planet, STORM 58, is in the Orion Nebula.",
+        "Webb observed the patch for 36 hours with NIRCam.",
+        "The paper appeared in The Astrophysical Journal Letters.",
+        "Estimated moon masses range from about 0.5 to 3 Earths.",
+        "A warm dust ring is a possible alternative explanation."
+      ],
+      "why": "Moons are almost impossible to detect around other stars, so even candidates test methods. Watching them while they form could show how our own moons arose.",
+      "next": "Watch for follow-up Webb time or independent analyses that could confirm or rule out the moons.",
+      "src": [
+        [
+          "EurekAlert",
+          "C",
+          "https://www.eurekalert.org/news-releases/1154656"
+        ],
+        [
+          "ScienceAlert",
+          "C",
+          "https://sciencealert.com/huge-discovery-could-be-the-first-moons-ever-seen-outside-our-solar-system"
+        ],
+        [
+          "Gizmodo",
+          "C",
+          "https://gizmodo.com/alien-moons-are-nearly-impossible-to-find-astronomers-may-have-spotted-3-at-once-2000850287"
+        ],
+        [
+          "Sky at Night",
+          "C",
+          "https://www.skyatnightmagazine.com/news/storm-58-exomoons"
+        ]
+      ]
+    },
+    {
+      "id": "nscale",
+      "section": "ai",
+      "motif": "gear",
+      "thread": "ai-trade-selloff",
+      "when": "Data center paused",
+      "title": "Nscale pauses Anthropic's West Virginia campus while it chases financing",
+      "summary": "The Nvidia-backed builder says financing should close in the first quarter, and the pause helped trigger Thursday's market rout.",
+      "story": [
+        "Nscale has paused construction at its Monarch Compute Campus in West Virginia, a site being built for Anthropic, while it secures full project financing (TechCrunch, CNBC, Bloomberg). The company says it expects financing to close in the first quarter of 2027 and that market conditions are making it take longer. It denied reports that it is selling the site. Anthropic agreed to lease capacity in a deal worth up to $44.6 billion (CNBC).",
+        "Bloomberg framed the pause as a cash crunch tied to delayed Nvidia backing, while Nscale points to market conditions. Axios reports the company is reportedly waiting on a bridge loan from Nvidia, and TechCrunch tied the pause to Nvidia's austerity. Nvidia's quarterly filing warned that neocloud partners have experienced and may continue to experience delays in raising capital.",
+        "The news contributed to Thursday's sell-off, when the S&P 500 fell nearly 3% and Nvidia dropped to its second-lowest close of the year (CNBC). Nscale has also pushed its IPO to 2027 (Axios).",
+        "Nscale had signed about $100 billion in AI deals, CNBC reported."
+      ],
+      "flag": "Sources disagree on the cause: Bloomberg cites a cash crunch, Nscale cites market conditions.",
+      "facts": [
+        "Nscale paused construction at its West Virginia campus for Anthropic.",
+        "The Anthropic lease deal is worth up to $44.6 billion.",
+        "Nscale expects financing to close in Q1 2027.",
+        "The company denied reports that it is selling the site.",
+        "Its IPO has been pushed to 2027."
+      ],
+      "why": "The pause shows how much of the AI buildout depends on financing from a few firms. If Nvidia tightens support for customers, planned capacity for labs like Anthropic could slip.",
+      "next": "Watch Oracle's earnings Monday, Dec. 14 and any word on Nvidia's bridge loan for Nscale.",
+      "src": [
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/11/nvidia-financing-nscale-ai"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/videos/2026-12-10/nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+        ]
+      ]
+    },
+    {
+      "id": "aimodels",
+      "section": "ai",
+      "motif": "automaton",
+      "thread": "ai-pacing",
+      "when": "New models",
+      "title": "OpenAI ships GPT-6.3 Astra as Google rolls out Gemini 'minis' co-workers",
+      "summary": "Both launches target agents and professional work, with OpenAI trying to recover from a lukewarm reception to its last model.",
+      "story": [
+        "OpenAI announced GPT-6.3 Astra on Friday, Dec. 11, about a month after a predecessor that users received poorly (CNBC). It is rolling out in ChatGPT and Codex to Plus, Pro, Business, Edu and Enterprise users. Sam Altman said the company worked hard to address feedback, mainly about ease of use and clarity. OpenAI says the model sets a new standard for professional engineering and tracks information better across images, documents and chat apps.",
+        "Those are OpenAI's own claims. CNBC found no independent benchmarks yet, and OpenAI said the model performed similarly to GPT-6.2 Astra on most alignment evaluations.",
+        "On Dec. 9, Google began a global rollout of its Gemini agent and 'minis', virtual co-workers with their own corporate email addresses, calendars and access to company software. They work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own (CNBC).",
+        "The launches come as AI builders publicly debate pacing. Axios reported on Dec. 2 that leading builders say they do not trust themselves to control what they are making."
+      ],
+      "facts": [
+        "GPT-6.3 Astra launched Friday, Dec. 11, in ChatGPT and Codex.",
+        "OpenAI's claims have not been independently benchmarked yet.",
+        "Google began rolling out Gemini 'minis' on Dec. 9.",
+        "The minis get their own email addresses and calendars.",
+        "Google will support OpenAI and Anthropic models in the platform."
+      ],
+      "why": "The agent race is moving from chat to software that does staff-level work inside company tools. Independent tests will show whether OpenAI's recovery claim holds, and enterprise buyers will decide which co-worker agents they trust with access.",
+      "next": "Watch for third-party evaluations of GPT-6.3 Astra and enterprise adoption numbers for Gemini minis.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
+        ]
+      ]
+    }
+  ],
+  "briefs": [
+    "Newsom said he plans an executive order to speed up agency work on AI safety laws, and Gov.-elect Becerra, who takes office Jan. 4, would likelier call a special session (CalMatters).",
+    "Two former Anthropic and OpenAI safety staffers joined the nonprofit Encode and back California's SB 27, which would let the state limit frontier AI compute (TechCrunch).",
+    "Insiders can sell up to 303 million Anthropic shares starting Dec. 15 (CNBC).",
+    "Ukraine, the U.S. and Europe are weighing peace talks with Russia, and envoy Jared Kushner says significant challenges remain (Al Jazeera).",
+    "Nvidia and Emerald AI are building a 96-megawatt data center that can cut its power draw about 20% when the grid is strained (IEEE Spectrum)."
+  ],
+  "recap": {
+    "week": "Dec 7-13",
+    "summary": "Congress avoided a shutdown, with the Senate passing the House stopgap 82-14 and Trump signing it Saturday (NPR, NBC News, The Hill). The Fed raised rates to 4.00%-4.25% and signaled two more hikes in 2027, and Trump criticized Chair Warsh (CNBC, Fox Business). **Stocks had a rough week** as AI financing fears and a hawkish Fed pushed the S&P 500 and Dow down more than 3% (CNBC). Nvidia disclosed federal probes tied to CEO Jensen Huang (CNBC), and a judge ordered ICE's San Francisco chief to court over arrest practices (KTVU, SF Chronicle). In tech, the NSA and AI labs pushed a faster encryption migration (Axios, CNBC), and OpenAI shipped GPT-6.3 Astra (CNBC).",
+    "top": [
+      {
+        "text": "Trump signed the stopgap funding bill after the Senate voted 82-14.",
+        "story": "fundingpass"
+      },
+      {
+        "text": "The Fed hiked to 4.00%-4.25% and projects two more hikes in 2027.",
+        "story": "fedpath"
+      },
+      {
+        "text": "Nvidia disclosed SEC, DOJ and Commerce probes as Huang returned as CEO.",
+        "story": "nvidiahuang"
+      },
+      {
+        "text": "Gadi Eisenkot was sworn in as Israel's prime minister.",
+        "story": "israelgov"
+      },
+      {
+        "text": "Judge Chhabria ordered ICE's San Francisco chief to court over arrests.",
+        "story": "icebay"
+      }
+    ],
+    "ahead": [
+      {
+        "date": "Mon Dec 14",
+        "text": "Oracle reports earnings; Judge Chhabria's ICE hearing in San Francisco."
+      },
+      {
+        "date": "Tue Dec 15",
+        "text": "PPI inflation data; Anthropic insiders can begin selling shares (CNBC)."
+      },
+      {
+        "date": "Wed Dec 16",
+        "text": "Retail sales data."
+      },
+      {
+        "date": "Week of Dec 14",
+        "text": "Google expects OpenAI models in its Gemini agent preview (Axios)."
+      },
+      {
+        "date": "Jan 2027",
+        "text": "Next Fed meeting; CME FedWatch priced a 78.1% chance of another hike (Fox Business)."
+      }
+    ]
+  }
+}
