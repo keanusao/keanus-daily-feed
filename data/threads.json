@@ -5,13 +5,6 @@
       "title": "Iran war",
       "updates": [
         {
-          "date": "2026-11-14",
-          "edition": "Morning edition",
-          "title": "Trump says no Iran deal is needed and keeps the blockade, while Tehran rules out inspections",
-          "summary": "Trump pulled Vance off the Iran talks, Iran says inspections cannot resume under threat, and oil fell for a second week.",
-          "storyId": "iran"
-        },
-        {
           "date": "2026-11-15",
           "edition": "Morning edition",
           "title": "Trump says the U.S. needs no Iran deal and keeps the blockade, while Iran refuses inspections",
@@ -388,6 +381,13 @@
           "title": "Trump threatens to veto the defense bill if it limits Iran operations",
           "summary": "Trump says he may veto the NDAA over Iran limits, while Democrats say the bill is dead without them.",
           "storyId": "ndaaveto"
+        },
+        {
+          "date": "2026-12-15",
+          "edition": "Morning edition",
+          "title": "Trump threatens to veto the defense bill if it restricts Iran operations",
+          "summary": "After the House passed a fourth Iran war powers resolution 213-208, Trump signaled he may veto the annual defense bill if it limits the war.",
+          "storyId": "ndaaveto"
         }
       ]
     },
@@ -499,6 +499,13 @@
           "title": "At the G20, Trump announces three holiday pauses in Ukraine while Zelensky stays home",
           "summary": "Trump announced three holiday ceasefires and a 3,404-prisoner swap as Putin addressed the G20 by video.",
           "storyId": "g20ukraine"
+        },
+        {
+          "date": "2026-12-15",
+          "edition": "Morning edition",
+          "title": "At the G20, Trump announces three holiday ceasefires as Putin and Europeans clash",
+          "summary": "Trump said Russia agreed to three short holiday truces and a prisoner swap, while Putin spoke by video and Europeans pushed back.",
+          "storyId": "g20ukraine"
         }
       ]
     },
@@ -506,13 +513,6 @@
       "id": "bay-transit-measure",
       "title": "Bay Area transit measure",
       "updates": [
-        {
-          "date": "2026-11-14",
-          "edition": "Morning edition",
-          "title": "BART gets about $330 million a year from the transit tax but still projects a deficit",
-          "summary": "Regional Measure RTM passed, yet BART still forecasts a $124 million four-year gap, and Fremont's Irvington station remains a sore point.",
-          "storyId": "transit"
-        },
         {
           "date": "2026-11-18",
           "edition": "Afternoon edition",
@@ -610,13 +610,6 @@
       "id": "anthropic-ipo",
       "title": "Anthropic IPO",
       "updates": [
-        {
-          "date": "2026-11-14",
-          "edition": "Morning edition",
-          "title": "Anthropic is set to price its IPO Wednesday and trade Thursday as ANT",
-          "summary": "The 825 million-share offering at $70 to $78 implies up to about $1.4 trillion, with about 20% going to retail.",
-          "storyId": "anthropicipo"
-        },
         {
           "date": "2026-11-15",
           "edition": "Morning edition",
@@ -1048,6 +1041,13 @@
           "title": "Steinberg's Supreme Court hearing could decide the fate of Newsom's death-row commutations",
           "summary": "Newsom's nominee gets a Dec. 28 hearing, and the court seat may decide whether commutations can proceed.",
           "storyId": "newsomsteinberg"
+        },
+        {
+          "date": "2026-12-15",
+          "edition": "Morning edition",
+          "title": "California Supreme Court hears Newsom's bid to commute death sentences",
+          "summary": "The court scheduled its first public argument on Newsom's clemency plan for Dec. 14, and the case turns on whether it can finish before he leaves office.",
+          "storyId": "newsomclemency"
         }
       ]
     },
@@ -1369,75 +1369,13 @@
           "title": "Oracle reports after the bell as Anthropic's lockup expires",
           "summary": "Oracle's results land as up to 303 million Anthropic shares become sellable Tuesday.",
           "storyId": "oracleanthropic"
-        }
-      ]
-    },
-    {
-      "id": "ai-datacenter-politics",
-      "title": "AI data center politics",
-      "updates": [
+        },
         {
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "edition": "Morning edition",
-          "title": "Data centers build their own gas plants to skip the grid queue",
-          "summary": "Developers are choosing on-site generation, including converted jet engines, because grid hookups can take years.",
-          "storyId": "datapower"
-        },
-        {
-          "date": "2026-11-25",
-          "edition": "Afternoon edition",
-          "title": "Data centers' own gas plants could add 152 million tons of emissions by 2035",
-          "summary": "MIT Technology Review reports developers are building off-grid gas capacity to skip interconnection queues, raising emissions estimates.",
-          "storyId": "datapower"
-        },
-        {
-          "date": "2026-11-26",
-          "edition": "Morning edition",
-          "title": "Regulators move to make data centers disclose erratic power swings",
-          "summary": "FERC ordered new reliability standards in July, and NERC is developing criteria to register data centers as grid loads.",
-          "storyId": "datapower"
-        },
-        {
-          "date": "2026-11-26",
-          "edition": "Afternoon edition",
-          "title": "Grid rules start to make large data centers disclose how they draw power",
-          "summary": "NERC's first reliability standards require 50 MW-plus data centers to share load models; ride-through rules come later.",
-          "storyId": "datapower"
-        },
-        {
-          "date": "2026-11-27",
-          "edition": "Morning edition",
-          "title": "Grid rules push large data centers to share how they draw power",
-          "summary": "Reliability rules now require big computing loads to share models and real-time data after repeated sudden drops in demand.",
-          "storyId": "datapower"
-        },
-        {
-          "date": "2026-11-27",
-          "edition": "Afternoon edition",
-          "title": "FERC's large-load push makes data center flexibility a grid-interconnection tool",
-          "summary": "FERC ordered six grid operators to justify or revise rules for connecting data centers, with cost allocation the central fight.",
-          "storyId": "datapower"
-        },
-        {
-          "date": "2026-11-28",
-          "edition": "Morning edition",
-          "title": "Grid regulators and hardware makers race to connect AI data centers faster",
-          "summary": "FERC's large-load orders and solid-state transformers target the bottlenecks slowing data center power.",
-          "storyId": "datapower"
-        },
-        {
-          "date": "2026-11-29",
-          "edition": "Morning edition",
-          "title": "AI data centers build their own gas plants as turbines and grid hookups run short",
-          "summary": "Developers have announced more than 100 on-site gas plants, while federal rules to speed grid connections remain unsettled.",
-          "storyId": "datapower"
-        },
-        {
-          "date": "2026-11-30",
-          "edition": "Morning edition",
-          "title": "AI companies buy their own gas turbines as grid hookups lag",
-          "summary": "Anthropic's reported $3.4 billion turbine purchase joins Big Tech plans for on-site gas plants.",
-          "storyId": "datapower"
+          "title": "Oracle beats on cloud growth as Anthropic's lockup expires",
+          "summary": "Oracle's cloud revenue rose 80% and shares rose premarket, while up to 303 million Anthropic shares become sellable Tuesday.",
+          "storyId": "oracleanthropic"
         }
       ]
     },
@@ -1445,13 +1383,6 @@
       "id": "nvidia-huang-probe",
       "title": "Nvidia CEO probe",
       "updates": [
-        {
-          "date": "2026-11-14",
-          "edition": "Morning edition",
-          "title": "Nvidia slides again after Huang's exit, with earnings due Tuesday",
-          "summary": "Nvidia fell 2.0% Friday after a roughly 13% weekly drop as its board searches for a CEO before Tuesday's report.",
-          "storyId": "huang"
-        },
         {
           "date": "2026-11-15",
           "edition": "Morning edition",
@@ -1802,13 +1733,6 @@
       "title": "Senate Democratic leadership",
       "updates": [
         {
-          "date": "2026-11-14",
-          "edition": "Morning edition",
-          "title": "Van Hollen challenges Schumer for Senate Democratic leader",
-          "summary": "Sen. Chris Van Hollen says he will run against Chuck Schumer in the first contested Senate Democratic leadership race since 1994.",
-          "storyId": "schumer"
-        },
-        {
           "date": "2026-11-15",
           "edition": "Morning edition",
           "title": "Van Hollen challenges Schumer for Senate Democratic leader",
@@ -1982,13 +1906,6 @@
       "id": "fed-hikes",
       "title": "Fed rate hikes",
       "updates": [
-        {
-          "date": "2026-11-14",
-          "edition": "Morning edition",
-          "title": "Hot inflation puts a December Fed hike near certain and lifts the 10-year above 5%",
-          "summary": "October consumer prices rose 0.4%, traders price a Dec. 9 hike at about 89% for a quarter point, and the 10-year sits near 5.15%.",
-          "storyId": "fedhike"
-        },
         {
           "date": "2026-11-15",
           "edition": "Morning edition",
@@ -2310,6 +2227,20 @@
           "title": "Fed's hike to 4.00%-4.25% sets up a week of inflation data",
           "summary": "After the Fed's second hike this year, traders see an 83% chance of another in January, and producer prices come Tuesday.",
           "storyId": "fedppi"
+        },
+        {
+          "date": "2026-12-15",
+          "edition": "Morning edition",
+          "title": "A White House panel hears the case against Fed Governor Lisa Cook, who did not attend",
+          "summary": "Cook skipped the closed hearing, and Hassett told her lawyers there is no active DOJ criminal investigation into her.",
+          "storyId": "cookhearing"
+        },
+        {
+          "date": "2026-12-15",
+          "edition": "Morning edition",
+          "title": "The Fed's second hike of 2026 sets up a week of inflation data",
+          "summary": "The Fed raised rates to 4.00%-4.25% on Dec. 9 and signaled more hikes, while Wall Street fell for a second session.",
+          "storyId": "fedhikes"
         }
       ]
     },
@@ -2658,6 +2589,13 @@
           "title": "Tesla extends its slide and Microsoft drops about 4% as software sells off",
           "summary": "Tesla fell again after SpaceX merger talks ended; Microsoft led a software pullback while indexes closed flat.",
           "storyId": "teslamsft"
+        },
+        {
+          "date": "2026-12-15",
+          "edition": "Morning edition",
+          "title": "Tesla rises on EU approval for its assisted driving system",
+          "summary": "Tesla rose premarket after EU countries approved its assisted driving software, a week after SpaceX merger talks ended.",
+          "storyId": "tslaeu"
         }
       ]
     },
@@ -2831,6 +2769,20 @@
           "edition": "Afternoon edition",
           "title": "Google rebuilds Gemini's consumer agent to make calls, shop and watch prices",
           "summary": "Google's redesigned Gemini agent lives in a new Agent tab and can call businesses and sign into websites.",
+          "storyId": "geminiagent"
+        },
+        {
+          "date": "2026-12-15",
+          "edition": "Morning edition",
+          "title": "OpenAI's Skydive lets people control a computer by voice",
+          "summary": "OpenAI says Skydive in the ChatGPT desktop app is 17 times faster than its existing voice offering.",
+          "storyId": "skydive"
+        },
+        {
+          "date": "2026-12-15",
+          "edition": "Morning edition",
+          "title": "Google rebuilds Gemini's consumer agent to make calls, shop and watch prices",
+          "summary": "The new agent can phone businesses, shop and track prices, with a spending budget, and is free in four countries.",
           "storyId": "geminiagent"
         }
       ]
@@ -3088,6 +3040,13 @@
           "edition": "Afternoon edition",
           "title": "ICE agents testify in San Francisco that supervisors cleared Bay Area arrests with a heart emoji",
           "summary": "Two ICE agents told a federal judge they arrested Bay Area immigrants without warrants after a supervisor sent a heart emoji.",
+          "storyId": "icebay"
+        },
+        {
+          "date": "2026-12-15",
+          "edition": "Morning edition",
+          "title": "ICE agents testify in San Francisco that a supervisor's heart emoji cleared arrests",
+          "summary": "Two ICE officers told a federal judge they made Bay Area arrests without warrants after a supervisor replied with a heart emoji.",
           "storyId": "icebay"
         }
       ]
