@@ -1,63 +1,68 @@
 {
-  "updatedAt": "2026-12-16T00:07:59Z",
-  "label": "Afternoon edition",
-  "summary": "Keanu, **Wall Street sold off again** on Tuesday: the Dow lost 786 points to 47,713.51, the S&P 500 fell 1.3% and Nvidia closed at $119.18, its lowest since May 2025 (CNBC). Producer prices showed **core inflation at 4.9%**, which adds pressure on a Fed that hiked Dec. 9 and projects two more increases in 2027 (CNBC, Axios, Bloomberg). A Nscale pause on an Anthropic-linked data center keeps **AI financing fears** alive (TechCrunch, Bloomberg). In Washington, the House rule vote on the $1.15 trillion defense bill failed 212-216 as four Republicans joined Democrats, and Trump has threatened a veto over Iran war limits (Axios, The Hill, Washington Examiner, Fox News). Leaders also pulled a FISA vote in Speaker Johnson's final days (The Hill). At the G20, Trump said Russia will observe **holiday ceasefires** starting Dec. 24, while Germany's Merz called the Christmas pause not enough (Axios, Fox News, NBC News). Locally, California's chief justice told Newsom that three justices favor his death row commutations, but four votes are needed for 382 of them, and his extra filing is due Friday (KQED, CalMatters). A federal CBP officer's fatal shooting of a Lowell High paraeducator is under review after video emerged (San Francisco Chronicle, KQED). Gaia's new data release found **23 new dormant black holes** (Nature, Space.com), and Starship Flight 16 is still targeted for Dec. 20 (Space.com).",
+  "updatedAt": "2026-12-16T14:07:50Z",
+  "label": "Morning edition",
+  "summary": "Keanu, Wall Street fell again Tuesday: the **Dow lost 786 points to 47,713.51**, the S&P 500 dropped 1.3% and Nvidia closed near $119, its lowest since May 2025, while Oracle jumped about 10% on 80% cloud growth (CNBC). Reuters reports Nvidia is pausing some China chip shipments, and **Commerce Secretary Lutnick testifies Thursday** before Senate Banking on chip export enforcement (CNBC, Axios, Fox News). Core wholesale prices rose 0.4% in November, and New York Fed President John Williams now says more tightening is likely next year (CNBC, The Hill, Axios); retail sales come out this morning. In the House, four Republicans sank the rule for the $1.15 trillion defense bill 212-216, and the fight over **Iran war limits** is unresolved, with Trump threatening a veto (Axios, The Hill, Washington Examiner, Fox News). Locally, California's chief justice told Newsom his **death row commutations are one vote short** for 382 of 548 prisoners, with new filings due Friday (KQED, San Francisco Chronicle, Washington Examiner). ICE agents told a federal judge in San Francisco that a supervisor's heart emoji cleared Bay Area arrests without warrants (San Francisco Chronicle, KQED). In Ukraine, Russia confirmed a Christmas pause starting Dec. 24, and NPR reports a prisoner swap is under way, though Germany's Merz says it is not enough (Axios, Fox News, NPR). SpaceX targets **Starship Flight 16 on Dec. 20** with a double catch attempt (Space.com), and Chandra confirmed a record-tight black hole pair 570 light-years apart (NASA, Space.com). The FDA also approved Grail's Galleri, the first multicancer blood screening test, though its early-stage sensitivity is low (NPR, CNBC).",
   "alerts": [
     {
-      "text": "Nvidia closed Tuesday at $119.18, its lowest close since May 2025, and Microsoft is down about 2.7% in the latest snapshot (CNBC).",
+      "text": "Commerce Secretary Lutnick testifies in public before Senate Banking Thursday, Dec. 17, on Nvidia chips and China.",
       "level": "watch",
-      "story": "selloff"
+      "story": "lutnick"
     },
     {
-      "text": "Newsom's extra filing to the California Supreme Court on his death row commutations is due Friday, Dec. 18.",
+      "text": "Newsom and prosecutors have until noon Friday, Dec. 18 to file more arguments with the California Supreme Court on the death row commutations.",
       "level": "watch",
       "story": "newsomclemency"
     },
     {
-      "text": "Russia's Christmas ceasefire in Ukraine is set to start at 12:01 Moscow time on Dec. 24, with the prisoner exchange expected within days.",
+      "text": "November retail sales are due this morning, and Nvidia closed at its lowest level since May 2025 after Reuters reported a pause in some China shipments.",
+      "level": "watch",
+      "story": "nvidiachina"
+    },
+    {
+      "text": "Starship Flight 16 targets Dec. 20, and Anthropic joins the Nasdaq-100 on Dec. 21.",
       "level": "info",
-      "story": "ceasefires"
+      "story": "starship"
     }
   ],
   "highlights": [
     {
-      "story": "selloff",
-      "text": "Stocks slide again: the Dow drops 786 points and Nvidia hits its lowest close since May 2025."
-    },
-    {
       "story": "ndaarule",
-      "text": "The House fails to advance the $1.15 trillion defense bill, 212-216, as Trump threatens a veto."
-    },
-    {
-      "story": "ceasefires",
-      "text": "Russia says it will observe three holiday ceasefires, and a 3,404-prisoner exchange is planned."
+      "text": "The House defense bill rule failed 212-216 as Iran limits and a Trump veto threat stall Congress."
     },
     {
       "story": "newsomclemency",
-      "text": "The chief justice says three justices back Newsom's clemency, but four votes are needed for 382 sentences."
+      "text": "The California Supreme Court is one vote short of approving most of Newsom's death row commutations."
     },
     {
-      "story": "gaia",
-      "text": "Gaia's biggest release finds 23 dormant black holes and thousands of planet candidates."
+      "story": "selloff",
+      "text": "The Dow fell 786 points and Nvidia hit a 19-month low, while Oracle jumped about 10%."
+    },
+    {
+      "story": "lutnick",
+      "text": "Lutnick testifies Thursday on Nvidia chip exports to China."
+    },
+    {
+      "story": "bhpair",
+      "text": "Chandra confirms a record-tight pair of supermassive black holes 570 light-years apart."
     }
   ],
   "stat": {
-    "label": "Nvidia close, Dec. 15",
-    "value": "$119.18",
-    "note": "Lowest close since May 2025 (CNBC)"
+    "label": "Core PPI, Nov., year over year",
+    "value": "4.9%",
+    "note": "Core rose 0.4% on the month, double the forecast (CNBC, Axios)"
   },
   "markets": {
-    "asOf": "Tue Dec 15, 7:26 AM ET",
-    "wrap": "Stocks fell for another session on Tuesday, with the Dow down 786.04 points, or 1.62%, to 47,713.51, the S&P 500 down 1.3% to 6,893.46 and the Nasdaq down 0.87% to 23,106.43 (CNBC). The table below is the live snapshot from Tuesday morning and shows Monday's close. **Nvidia closed at $119.18**, its lowest since May 2025, and Bank of America cut its price target to $180 from $280 (CNBC). Worries over AI financing grew after Nscale paused a data center for Anthropic (Bloomberg, TechCrunch), and **core producer prices ran at 4.9%** after the Fed's Dec. 9 hike (CNBC, Washington Examiner). Tesla gained 1.01% on Tuesday after EU approval of its assisted driving system (CNBC).",
+    "asOf": "Wed Dec 16, 1:19 AM ET",
+    "wrap": "U.S. stocks fell for a second day Tuesday, with the **Dow down 786 points** and the S&P 500 off 1.3% (CNBC). Nvidia closed near $119, its lowest since May 2025, as Reuters reported it paused some China chip shipments (CNBC, TechCrunch). Oracle rose about 9.9% on cloud revenue up 80%, though its debt is near $135 billion (CNBC). Anthropic gained as much as 3.7% overnight after its lockup ended, on unconfirmed talk of a new model (Bloomberg). Wholesale core prices rose 0.4% and **retail sales** are due this morning (CNBC, Axios).",
     "indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
-        "price": "6,984.58",
-        "raw": 6984.58,
-        "change": "-1.15%",
+        "price": "6,893.46",
+        "raw": 6893.46,
+        "change": "-1.30%",
         "dir": "down",
-        "time": 1797285211,
+        "time": 1797370499,
         "spark": [
           7416.59,
           7340.53,
@@ -84,11 +89,11 @@
       {
         "symbol": "^DJI",
         "name": "Dow Jones",
-        "price": "48,499.55",
-        "raw": 48499.55,
-        "change": "-1.01%",
+        "price": "47,713.51",
+        "raw": 47713.51,
+        "change": "-1.62%",
         "dir": "down",
-        "time": 1797285216,
+        "time": 1797370506,
         "spark": [
           51608.17,
           50759.42,
@@ -115,11 +120,11 @@
       {
         "symbol": "^IXIC",
         "name": "Nasdaq",
-        "price": "23,308.75",
-        "raw": 23308.75,
-        "change": "-1.18%",
+        "price": "23,106.43",
+        "raw": 23106.428,
+        "change": "-0.87%",
         "dir": "down",
-        "time": 1797286559,
+        "time": 1797372959,
         "spark": [
           24509.76,
           24328.38,
@@ -146,11 +151,11 @@
       {
         "symbol": "^TNX",
         "name": "10-yr Treasury",
-        "price": "4.86%",
-        "raw": 4.859,
-        "change": "-0.49%",
+        "price": "4.84%",
+        "raw": 4.839,
+        "change": "-0.41%",
         "dir": "down",
-        "time": 1797278392,
+        "time": 1797364794,
         "spark": [
           5.12,
           5.1,
@@ -177,11 +182,11 @@
       {
         "symbol": "CL=F",
         "name": "WTI crude",
-        "price": "$77.02",
-        "raw": 77.02,
-        "change": "-0.64%",
-        "dir": "down",
-        "time": 1797337588,
+        "price": "$76.36",
+        "raw": 76.36,
+        "change": "+0.37%",
+        "dir": "up",
+        "time": 1797401990,
         "spark": [
           85.72,
           86.01,
@@ -203,19 +208,19 @@
           81.91,
           77.2,
           77.52,
-          77.02
+          76.08,
+          76.36
         ]
       },
       {
         "symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": "$45,772",
-        "raw": 45771.56,
-        "change": "+0.16%",
+        "price": "$44,417",
+        "raw": 44417.2,
+        "change": "+0.40%",
         "dir": "up",
-        "time": 1797338188,
+        "time": 1797402593,
         "spark": [
-          65305.06,
           64855.84,
           64893.95,
           62987.27,
@@ -245,7 +250,7 @@
           47602.06,
           47585.77,
           45696.64,
-          45771.56
+          44417.2
         ]
       }
     ],
@@ -253,11 +258,11 @@
       {
         "symbol": "NVDA",
         "name": "NVIDIA Corporation",
-        "price": "$123.62",
-        "raw": 123.62,
-        "change": "-3.07%",
+        "price": "$119.22",
+        "raw": 119.22,
+        "change": "-3.56%",
         "dir": "down",
-        "time": 1797282000,
+        "time": 1797368400,
         "spark": [
           156.14,
           155.46,
@@ -280,16 +285,16 @@
           127.53,
           123.62
         ],
-        "note": "Fell with the AI-trade sell-off and Huang fallout; closed Tuesday at $119.18, lowest since May 2025 (CNBC)."
+        "note": "Lowest close since May 2025; Reuters reports a pause in some China chip shipments (CNBC)."
       },
       {
         "symbol": "AAPL",
         "name": "Apple Inc.",
-        "price": "$332.67",
-        "raw": 332.67,
-        "change": "-1.77%",
+        "price": "$327.68",
+        "raw": 327.68,
+        "change": "-1.50%",
         "dir": "down",
-        "time": 1797282001,
+        "time": 1797368401,
         "spark": [
           352.78,
           351.91,
@@ -316,11 +321,11 @@
       {
         "symbol": "MSFT",
         "name": "Microsoft Corporation",
-        "price": "$428.19",
-        "raw": 428.19,
-        "change": "-2.66%",
+        "price": "$422.28",
+        "raw": 422.28,
+        "change": "-1.38%",
         "dir": "down",
-        "time": 1797282001,
+        "time": 1797368401,
         "spark": [
           517.99,
           506.24,
@@ -342,17 +347,16 @@
           441.6,
           439.91,
           428.19
-        ],
-        "note": "Fell with megacap tech amid AI financing fears and the Fed hike; no company-specific reason found (CNBC)."
+        ]
       },
       {
         "symbol": "GOOGL",
         "name": "Alphabet Inc.",
-        "price": "$266.59",
-        "raw": 266.59,
-        "change": "-0.84%",
+        "price": "$262.57",
+        "raw": 262.57,
+        "change": "-1.51%",
         "dir": "down",
-        "time": 1797282001,
+        "time": 1797368401,
         "spark": [
           283.72,
           280.2,
@@ -379,11 +383,11 @@
       {
         "symbol": "TSLA",
         "name": "Tesla, Inc.",
-        "price": "$362.57",
-        "raw": 362.57,
-        "change": "+3.84%",
+        "price": "$366.18",
+        "raw": 366.18,
+        "change": "+1.00%",
         "dir": "up",
-        "time": 1797282000,
+        "time": 1797368400,
         "spark": [
           379.74,
           380.11,
@@ -405,17 +409,16 @@
           347.87,
           349.17,
           362.57
-        ],
-        "note": "Rebounded after a multi-day drop; Tuesday brought EU approval for its assisted driving system (CNBC)."
+        ]
       },
       {
         "symbol": "AMZN",
         "name": "Amazon.com, Inc.",
-        "price": "$253.28",
-        "raw": 253.28,
-        "change": "+0.35%",
-        "dir": "up",
-        "time": 1797282001,
+        "price": "$250.87",
+        "raw": 250.87,
+        "change": "-0.95%",
+        "dir": "down",
+        "time": 1797368401,
         "spark": [
           257.75,
           257.89,
@@ -457,11 +460,11 @@
     "place": "Fremont, CA",
     "tz": "America/Los_Angeles",
     "current": {
-      "temp": 48.2,
-      "feels": 46.3,
-      "hum": 94,
+      "temp": 43.3,
+      "feels": 39.8,
+      "hum": 86,
       "wind": 2.3,
-      "cond": "fog"
+      "cond": "partly"
     },
     "days": [
       {
@@ -473,45 +476,45 @@
       },
       {
         "date": "2026-12-15",
-        "hi": 61,
-        "lo": 46,
+        "hi": 58,
+        "lo": 42,
         "cond": "fog",
         "pop": 0
       },
       {
         "date": "2026-12-16",
-        "hi": 63,
-        "lo": 43,
-        "cond": "cloudy",
+        "hi": 61,
+        "lo": 39,
+        "cond": "fog",
         "pop": 0
       },
       {
         "date": "2026-12-17",
-        "hi": 62,
-        "lo": 49,
+        "hi": 61,
+        "lo": 44,
         "cond": "cloudy",
         "pop": 0
       },
       {
         "date": "2026-12-18",
-        "hi": 65,
+        "hi": 64,
         "lo": 49,
         "cond": "cloudy",
         "pop": 0
       },
       {
         "date": "2026-12-19",
-        "hi": 67,
-        "lo": 50,
+        "hi": 66,
+        "lo": 49,
         "cond": "cloudy",
         "pop": 0
       },
       {
         "date": "2026-12-20",
-        "hi": 65,
-        "lo": 52,
+        "hi": 66,
+        "lo": 50,
         "cond": "drizzle",
-        "pop": 38
+        "pop": 56
       }
     ]
   },
@@ -521,172 +524,180 @@
       "section": "politics",
       "motif": "capitol",
       "thread": "iran-war",
-      "when": "House revolt",
-      "title": "House rule vote on the $1.15 trillion defense bill fails as Trump threatens a veto over Iran limits",
-      "summary": "Four Republicans joined Democrats to sink the procedural vote, 212-216, while the Iran war remains the sticking point in the Senate.",
+      "when": "House stalls",
+      "title": "House Republicans regroup on the defense bill after a failed rule vote, with Iran limits unresolved",
+      "summary": "Four Republicans joined Democrats to sink the rule 212-216 on Tuesday, and leaders now look for a path while Trump threatens a veto.",
       "story": [
-        "The House on Tuesday failed to advance the rule governing the annual National Defense Authorization Act, 212-216, according to The Hill and Axios. Reps. Thomas Massie, Victoria Spartz, Warren Davidson and Tim Burchett, all Republicans, voted with Democrats against it. The Rules Committee had advanced the $1.15 trillion bill on Monday along party lines (The Hill). Axios called it the second failure in two weeks, and the Washington Examiner and Fox News also reported the defeat.",
-        "The NDAA has passed on a bipartisan basis for 65 straight years, and Axios notes that streak is now in jeopardy. Senate Democrats had already blocked the bill over the Iran war and the Pentagon funding level, and Sen. Chuck Schumer called it a permission slip for recklessness, per Fox News. Rep. Jason Crow introduced an amendment to halt funding for the Iran war without congressional approval (Washington Examiner), and Rep. Adam Smith said he would oppose the bill without meaningful language to end the war.",
-        "Trump signaled over the weekend that he may veto the bill if it restricts military operations against Iran, reported by The Hill and the Washington Examiner. Reports differ on the exact trigger: The Hill's headline describes a veto threat tied to Iran war funding, while the Washington Examiner describes it as a response to Democratic guardrails. The Joint Chiefs chairman and 19 other senior officers wrote to Congress about the effects of delayed funding (Fox News). The Senate will now begin processing its own version, and the war powers language is the open question."
+        "The House rule vote that would have brought the $1.15 trillion defense policy bill (NDAA) to the floor failed 212-216 on Tuesday, Dec. 15. Republicans Tim Burchett, Victoria Spartz, Thomas Massie and Warren Davidson voted with Democrats, according to Fox News and the Washington Examiner. The Examiner counts it as the 12th time a party-line procedural vote has failed under Speaker Mike Johnson this Congress. Johnson blamed Democrats for refusing to back a bill that has passed on a bipartisan basis for decades (Axios, The Hill).",
+        "Iran is the sticking point. House Minority Leader Hakeem Jeffries has said the bill is dead this year without tough limits on offensive operations against Iran, and The Hill reports Democrats are open to pushing it to January, when they will have more leverage. Trump has signaled he could veto a bill that restricts the war. Fox News described bickering over ending the war as the main obstacle, while a separate fight over surveillance powers (FISA Section 702) is tangled up in the same floor schedule.",
+        "Conservatives have their own demands. The House Freedom Caucus wants a warrant requirement attached to any FISA extension, and leaders shortened the length of the extension to win votes, per The Hill and Axios. What happens next is unclear. Axios says the House plans to revisit the NDAA, FISA and a college sports bill next week after concessions to holdouts. Fox News says the House could vote on the NDAA and FISA as two separate bills. The Hill says Johnson's next step is not yet clear.",
+        "The defense bill normally passes every year, so a miss would be unusual. Time is short because Johnson's majority ends when the new Congress starts in January."
       ],
-      "flag": "Reports differ on exactly what would trigger a veto. No final passage vote has happened.",
-      "blindspot": "No left-leaning outlet coverage turned up in my searches; Democrats' position comes through Axios, The Hill and right-leaning outlets.",
+      "flag": "Reports differ on what happens next: Axios says votes next week, Fox News says the bills may be split, The Hill says the plan is unclear.",
       "facts": [
-        "The House rule vote failed 212-216 on Tuesday, Dec. 15 (The Hill, Axios).",
-        "Reps. Massie, Spartz, Davidson and Burchett voted with Democrats against the rule (The Hill).",
-        "The bill carries a $1.15 trillion Pentagon funding level (Fox News, The Hill).",
-        "The NDAA has passed 65 years in a row, a streak now at risk (Axios).",
-        "Senate Democrats have blocked the bill over the Iran war and the funding level (Fox News)."
+        "The rule vote failed 212-216 on Dec. 15.",
+        "Four Republicans voted with Democrats: Burchett, Spartz, Massie and Davidson.",
+        "The Washington Examiner counts it as the 12th failed party-line procedural vote under Johnson this Congress.",
+        "Jeffries says Democrats will not back the bill without tough limits on offensive operations against Iran.",
+        "Trump has signaled he may veto a defense bill that restricts the Iran war.",
+        "A separate fight over FISA Section 702 is on the same schedule."
       ],
-      "left": "Congress, not the president, holds the power to take the country to war, and a must-pass defense bill is one of the few levers lawmakers have. Democrats argue that an open-ended Iran war with no vote of authorization deserves guardrails before another $1.15 trillion is spent. Supporters of the Crow amendment say funding a war Congress never approved sets a precedent that outlasts this president.",
-      "right": "Troops and their families should not become hostages in a fight over war powers, and the NDAA sets pay, procurement and readiness for the year ahead. Conservative critics of the Democratic approach, including National Review's editors, argue the Iran dispute must not derail the defense budget. They also say that restricting a commander in chief during active operations sends the wrong signal to Tehran.",
-      "next": "The Senate begins work on the bill, and House leaders must decide whether to try the rule again. Congress risks ending the 65-year streak if nothing passes before year-end.",
+      "left": "Democrats argue Congress cannot keep funding an open-ended war it never authorized. Jeffries calls the Iran campaign a reckless and costly war of choice, and polls show most voters oppose it. They say the defense bill is the one must-pass vehicle where Congress can reassert its war powers, and a veto threat over simple limits shows the White House wants no check at all. Waiting until January, when Democrats have more votes, strengthens their hand.",
+      "right": "Conservatives argue that tying the commander in chief's hands in the middle of a conflict invites Tehran to wait Washington out. They say the NDAA has passed on a bipartisan basis for 65 years and should not be held hostage to a war-powers fight that the courts and the Constitution leave largely to the president. The Republican rebels have their own case: they want warrant protections for Americans in FISA and more discipline on spending, and they say leadership keeps asking them to swallow both.",
+      "next": "Watch for House leaders to reschedule the NDAA and FISA votes next week, and for any Trump veto statement.",
       "src": [
         [
           "Axios",
           "C",
-          "https://axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt"
+          "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt"
         ],
         [
           "The Hill",
           "C",
-          "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/"
+          "https://thehill.com/homenews/house/6283591-house-gop-blocks-ndaa/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/"
         ],
         [
           "Washington Examiner",
           "LR",
-          "https://www.washingtonexaminer.com/news/house/4835161/four-house-republicans-sink-ndaa-college-sports-bill-advances/"
+          "https://washingtonexaminer.com/news/house/4835161/four-house-republicans-sink-ndaa-college-sports-bill-advances"
         ],
         [
           "Fox News",
           "R",
           "https://www.foxnews.com/politics/1-15t-pentagon-bill-jeopardy-house-senate-dig"
-        ],
-        [
-          "National Review",
-          "R",
-          "https://www.nationalreview.com/article/pass-the-defense-funding-bill"
         ]
       ]
     },
     {
-      "id": "cookhearing",
+      "id": "lutnick",
       "section": "politics",
       "motif": "scales",
-      "thread": "fed-hikes",
-      "when": "Fed fight",
-      "title": "White House panel weighs removing Fed Governor Lisa Cook as she stays away",
-      "summary": "A three-member administration panel heard the mortgage case against Cook, who did not attend, and will send Trump a written recommendation.",
+      "thread": "nvidia-huang-probe",
+      "when": "Senate hearing",
+      "title": "Lutnick faces a public Senate Banking hearing Thursday on Nvidia chips and China",
+      "summary": "The Commerce Secretary agreed to testify Dec. 17 after Chairman Tim Scott threatened a subpoena over lax chip export enforcement.",
       "story": [
-        "The White House held a closed-door hearing on Monday, Dec. 14, on whether Trump has cause to fire Fed Governor Lisa Cook, according to ABC News. Three administration officials, including National Economic Council director Kevin Hassett, are scrutinizing claims that Cook showed gross negligence when she sought a mortgage for a second home before joining the Fed. Cook did not attend. The panel is expected to send Trump a written recommendation on whether cause exists (ABC News).",
-        "Cook has denied wrongdoing and has not been criminally charged. Hassett wrote to her lawyers that no DOJ criminal investigation is active, the Washington Examiner reported. Her lawyer, Abbe Lowell, has challenged the panel's impartiality, saying Hassett had earlier pressed Cook to take leave (Fox Business). In June the Supreme Court declined to let Trump fire her for now, and Chief Justice Roberts wrote that the first attempt failed because she was not given due process (CNBC).",
-        "Roberts also wrote in a footnote that the ruling did not bar Trump from trying again over the alleged mortgage fraud, as long as he explained the evidence and let her respond. Cook's supporters argue the push is really about her refusal to back rate cuts, while the White House points to the mortgage paperwork."
+        "Commerce Secretary Howard Lutnick is due to testify in public before the Senate Banking Committee on Thursday, Dec. 17, about Nvidia and U.S. export controls on advanced AI chips, CNBC and the Commerce Department said. He backed out of an earlier Dec. 10 appearance. Committee Chairman Tim Scott, a Republican, said he was prepared to compel testimony, and Sen. John Kennedy said he would vote to subpoena him (Axios, The Hill). Lutnick then wrote that he has nothing to hide and would see the committee on the 17th.",
+        "Senators from both parties plan to press him on how Nvidia's advanced chips ended up in data centers in China. The hearing follows Nvidia CEO Jensen Huang's closed-door House sessions and his public Senate testimony, in which he said he believes chips are being smuggled into China. Fox News reports the White House said Lutnick will testify. Some Republicans have suggested Lutnick should step down, though that remains a minority view.",
+        "Former Commerce Secretary Gina Raimondo, a Democrat, criticized Lutnick's handling of the controls, saying China is laughing at the U.S. (The Hill). Nvidia, meanwhile, told Chinese customers this week that it is pausing shipments of several chips that comply with U.S. rules (see the Nvidia story below)."
       ],
-      "flag": "The panel's recommendation has not been reported, and the hearing outcome is unconfirmed.",
       "facts": [
-        "The closed-door hearing took place Dec. 14 (ABC News).",
-        "The panel has three administration officials, including Kevin Hassett (ABC News).",
-        "Cook did not attend, and she has not been criminally charged (ABC News, Washington Examiner).",
-        "Hassett told her lawyers there is no active DOJ criminal investigation (Washington Examiner).",
-        "The Supreme Court's June order left Cook in place while her lawsuit proceeds (CNBC)."
+        "The hearing is Thursday, Dec. 17, before the Senate Banking Committee.",
+        "Lutnick backed out of a Dec. 10 appearance, then agreed to testify publicly after a subpoena threat.",
+        "Chairman Tim Scott and Sen. John Kennedy, both Republicans, pressed for his testimony.",
+        "The focus is how Nvidia's advanced chips reached data centers in China.",
+        "Some Republicans have suggested Lutnick should step down."
       ],
-      "left": "Cook has no criminal charge, and the Justice Department says it has no active investigation, so there is little basis for removal. The Fed's independence depends on governors not being fired at the president's pleasure. Critics see a panel staffed by the president's own aides, led by an official who already urged her to step aside, as a process built to reach a set result.",
-      "right": "The Constitution gives the president removal power for cause, and a mortgage filing that claimed more than one primary residence is a serious allegation. Conservatives note that Roberts left the door open to a second try with proper process, and that is what this hearing supplies. Cook was given a chance to respond and chose to stay away, which they say weakens her claim that the process is unfair.",
-      "next": "Watch for the panel's written recommendation and any Trump move to fire Cook, which would likely draw a new court fight before Judge Jia Cobb.",
+      "left": "Democrats say the scandal shows an administration that treated export controls as a bargaining chip. They point to Raimondo's warning that China is laughing at the U.S. and want to know who in Commerce slowed enforcement, and whether Trump's lobbying to bring Huang back to Nvidia shaped policy. They want sworn answers, document production and a firm line on smuggling.",
+      "right": "Republican hawks argue the controls exist to keep the most advanced chips out of the Chinese military and AI labs, and that Commerce let companies and middlemen exploit gaps. Scott and Kennedy are pushing a Trump cabinet member in public, which they frame as oversight and not hostility. Others on the right say the answer is tighter enforcement and penalties on smugglers, not broader limits on American chip sales.",
+      "next": "Watch Thursday's testimony for whether Lutnick commits to new enforcement steps or names who delayed action.",
       "src": [
-        [
-          "ABC News",
-          "LL",
-          "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359"
-        ],
         [
           "CNBC",
           "C",
-          "https://www.cnbc.com/2026/06/29/supreme-court-lisa-cook-trump-federal-reserve.html"
-        ],
-        [
-          "Washington Examiner",
-          "LR",
-          "https://www.washingtonexaminer.com/news/white-house/4833155/kevin-hassett-no-criminal-investigation-lisa-cook/"
-        ],
-        [
-          "Fox Business",
-          "R",
-          "https://www.foxbusiness.com/politics/lisa-cook-lawyer-challenges-impartiality-trump-fed-mortgage-investigation"
-        ]
-      ]
-    },
-    {
-      "id": "johnsonfinale",
-      "section": "politics",
-      "motif": "gavel",
-      "thread": "funding-deadline",
-      "when": "Lame duck",
-      "title": "House pulls FISA vote and advances a college sports bill in Speaker Johnson's final days",
-      "summary": "Conservative rebels have blocked or delayed three year-end priorities, and leaders cut the FISA extension from three years to two.",
-      "story": [
-        "House Republicans spent Tuesday trying to clear a backlog of year-end bills, and the results were mixed, according to The Hill. Leaders pulled a rule vote on renewing FISA Section 702, the warrantless surveillance authority, after it became clear they lacked the votes. The Protect College Sports Act cleared a procedural rule 213-211. The defense bill rule failed 212-216 the same day. Speaker Mike Johnson gave his final floor speech, and asked about the unfinished bills he said, 'We'll keep working on everything.'",
-        "The turbulence began on Thursday, Dec. 10, when conservative rebels sank a package pairing the NDAA with a three-year FISA renewal. That rule failed 197-224, and 14 Republicans voted with Democrats (The Hill). To win over holdouts, Johnson agreed to shorten the FISA extension to two years and let members amend the college sports bill (The Hill, Axios). The government avoided a shutdown last week, but these bills remain (Fox News).",
-        "The Freedom Caucus said it would oppose a FISA 702 extension that lacks a warrant requirement, The Hill reported. Democrats are set to control both chambers after the midterms, so anything left undone now could be rewritten in January. Axios described a GOP revolt that stymied Johnson's last legislative push."
-      ],
-      "flag": "Outcomes after Tuesday are not confirmed; FISA and the NDAA could return this week.",
-      "facts": [
-        "Leaders pulled the FISA 702 rule vote on Tuesday, Dec. 15 (The Hill).",
-        "The college sports rule passed 213-211 (The Hill).",
-        "On Dec. 10 a rule for the NDAA and FISA failed 197-224, with 14 Republicans opposed (The Hill).",
-        "Johnson agreed to cut the FISA extension from three years to two (The Hill).",
-        "Johnson gave his final floor speech as Speaker (The Hill)."
-      ],
-      "left": "Democrats and civil liberties groups argue Section 702 should not be renewed without a warrant requirement for searches of Americans' communications. They see the House revolt as proof that a bipartisan privacy majority exists. Many also say a short two-year extension forces a real debate under the next Congress.",
-      "right": "National security hawks say lapsing 702 would blind agencies to foreign threats during an active war, so a clean renewal matters. Conservative rebels counter that their own voters distrust warrantless searches and want a warrant requirement. Both camps in the party agree the process, with must-pass bills bundled at the last minute, is the problem.",
-      "next": "Watch whether leaders retry the FISA and NDAA rules this week before Congress leaves for the holidays.",
-      "src": [
-        [
-          "The Hill",
-          "C",
-          "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/"
-        ],
-        [
-          "The Hill",
-          "C",
-          "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/"
+          "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
         ],
         [
           "Axios",
           "C",
-          "https://www.axios.com/2026/12/10/mike-johnson-house-republicans-revolt-college-sports-fisa"
+          "https://www.axios.com/2026/12/01/nvidia-china-commerce-secretary-howard-lutnick-testify"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/technology/6255549-lutnick-scheduled-nvidia-hearing/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips"
         ],
         [
           "Fox News",
           "R",
-          "https://www.foxnews.com/politics/reporters-notebook-congress-faces-year-end-scramble-averting-government-shutdown"
+          "https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat"
+        ]
+      ]
+    },
+    {
+      "id": "g20xi",
+      "section": "politics",
+      "motif": "globe",
+      "when": "G20 wraps",
+      "title": "Trump closes the G20 in Miami with Xi dinner talk of more chip exports and a tariff truce nearing its end",
+      "summary": "Xinhua says Trump told Xi the U.S. is willing to export more chips. The tariff truce expires Jan. 10.",
+      "story": [
+        "Trump wrapped up the G20 summit in Miami this week, touting $625 billion in investments and purchases while hosting Chinese President Xi Jinping, Fox News reported. At a private dinner, Trump told Xi the U.S. was willing to export more chips to China, according to Xinhua, China's state news agency (relayed by CNBC). Xinhua gave no detail on which chips or whether export rules would change, and the U.S. side has not confirmed the chip statement.",
+        "The trade truce between the two countries is due to expire Jan. 10, and U.S. Trade Representative Jamieson Greer told Reuters before the dinner that a short extension was possible, CNBC reported. Xinhua's account did not mention an extension. It said Xi called for respect for each other's core interests and that Trump told him U.S. policy on Taiwan was unchanged. CNBC's China newsletter adds that the two sides have not solved the rare earths problem.",
+        "The timing is awkward. The chip remark came after Reuters reported that Nvidia is pausing some China shipments, and ahead of Commerce Secretary Lutnick's Senate hearing over chip export enforcement."
+      ],
+      "flag": "Outlets disagree on the venue and date of the Trump-Xi dinner (Doral on Tuesday per CNBC and Fox; one report says Mar-a-Lago on Monday). The chip pledge comes only from Xinhua.",
+      "facts": [
+        "Trump hosted the G20 in Miami and met Xi, per Fox News and CNBC.",
+        "Xinhua says Trump told Xi the U.S. is willing to export more chips to China.",
+        "The U.S.-China tariff truce expires Jan. 10; Greer said a short extension is possible.",
+        "Xinhua says Trump told Xi U.S. policy on Taiwan is unchanged.",
+        "Fox News reports Trump touted $625 billion in investments and purchases."
+      ],
+      "left": "Critics on the left say Trump trades national security for a trade headline. Loosening chip exports while his own Commerce Secretary is under fire for lax enforcement sends the wrong signal, and Democrats want any change to go through Congress. Others on the left fear a deal that leaves Taiwan and rare earths unresolved while American tech firms profit.",
+      "right": "Supporters on the right say Trump is doing what he promised, using access to the U.S. market and technology as leverage to win purchases and investment, and that a tariff truce lowers prices at home. Conservative hawks are warier. They argue Beijing breaks deals and that selling any advanced chips risks feeding China's military AI, so they want details before they cheer.",
+      "next": "Watch for any U.S. confirmation of the chip pledge and for a decision on extending the Jan. 10 tariff truce.",
+      "src": [
+        [
+          "Fox News",
+          "R",
+          "https://foxnews.com/live-news/trump-g20-india-miami-china-december-15"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-russia-putin-china-xi-democrats-congress-live-updates-rcna614429"
         ]
       ]
     },
     {
       "id": "newsomclemency",
       "section": "local",
-      "motif": "scales",
+      "motif": "gavel",
       "thread": "ca-death-row",
-      "when": "Court letter",
-      "title": "Chief Justice tells Newsom a majority backs his clemency, but the court may fall short of the votes it needs",
-      "summary": "Three of five justices favor the commutations, yet the state constitution requires four to approve them for 382 of 548 condemned prisoners.",
+      "when": "One vote short",
+      "title": "California Supreme Court signals Newsom is one vote short on most death row commutations",
+      "summary": "Chief Justice Guerrero told Newsom three justices back the plan but four are needed for 382 of 548 prisoners; new filings are due Friday.",
       "story": [
-        "California Chief Justice Patricia Guerrero wrote to Gov. Gavin Newsom after Monday's oral arguments that three justices favor a recommendation authorizing his death row commutations and two oppose it, according to KQED and CalMatters coverage. The state constitution requires at least four justices to uphold a clemency decision for anyone with more than one felony conviction. That covers 382 of the 548 condemned prisoners. Justice Kelli Evans recused herself and one seat is vacant. Newsom has until Friday to submit more information.",
-        "Newsom can commute the other 166 sentences without court approval. His office says a majority of the justices who heard the case sided with the governor and that it is evaluating next steps. His solicitor general argued that the clemency power is broad and is checked mainly by voters, CalMatters reported. Prosecutors and victims' groups argue the move overrides voters, who backed the death penalty in 2016, and that victims did not receive required notice.",
-        "Outlets read the bench differently. The San Francisco Chronicle reported the court appears poised to reject many of the commutations that need judicial approval, while a CalMatters commentary cautioned against reading too much into justices' questions. Fox News framed the case as a White House fight with Newsom. The dispute turns on whether three of five is enough when two seats are empty."
+        "After the Dec. 14 hearing, California Chief Justice Patricia Guerrero told Gov. Gavin Newsom that three justices have voted to authorize his universal death row commutations and two have voted against, the Washington Examiner, KQED and the San Francisco Chronicle report. The state constitution requires at least four justices to approve clemency for people with multiple felony convictions, which covers 382 of the 548 prisoners. The other 166 sentences can be commuted without the court. Justice Kelli Evans recused herself.",
+        "Both sides may submit more arguments by noon Friday, Dec. 18, which signals the decision is not final, and Newsom's office says the court has not issued a final decision. Newsom wants a ruling by the end of the year so he can finish before leaving office in January. His nominee for the vacant seat, Darrell Steinberg, has a confirmation hearing on Dec. 28, though it is unclear whether he could affect this case. District attorneys from 29 counties argue Newsom skipped victim notification (CalMatters).",
+        "Victims' families and prosecutors call the plan a blanket commutation that overrides jury verdicts, and Fox News coverage stresses their anger. Newsom's side says individual review would create two classes of murder victims. Opponents answer that the governor must follow the procedures for each commutation."
       ],
-      "flag": "The details of the chief justice's letter come from search summaries of KQED and CalMatters coverage. The court has not ruled.",
       "facts": [
-        "Newsom seeks to commute 548 death sentences (CalMatters, Fox News).",
-        "382 of those need court approval because the prisoners have more than one felony conviction (KQED).",
-        "Guerrero wrote that three justices favor a recommendation and two oppose it (KQED, CalMatters).",
-        "Newsom has until Friday, Dec. 18 to send more information (KQED).",
-        "Newsom can commute the other 166 sentences without the court (CalMatters)."
+        "Three justices back the plan and two oppose it, per the chief justice's letter.",
+        "Four votes are required for 382 of the 548 sentences.",
+        "The other 166 sentences can be commuted without court approval.",
+        "More filings are due by noon Friday, Dec. 18.",
+        "Steinberg's confirmation hearing is Dec. 28."
       ],
-      "left": "Newsom is using a clemency power that the constitution gives governors, and a majority of the justices who heard the case appear to support it. Progressives argue the death penalty is applied unevenly and risks executing innocent people, and that a four-vote threshold should not be used to block a settled executive power. They also note that California has not carried out an execution in years.",
-      "right": "Voters approved the death penalty in 2016, and a mass commutation of all 548 sentences overrides that choice. Prosecutors and victims' groups say families were not given notice and a chance to be heard. Conservatives argue that the four-vote rule exists exactly to check this kind of sweeping use of clemency.",
-      "next": "Newsom's extra filing is due Friday, Dec. 18, and a ruling could follow. Expect a fight if the court denies the 382.",
+      "left": "Supporters argue California's death penalty has been dormant under a moratorium for years, is applied unevenly by race and county, and risks executing innocent people. They say every commutation leaves prisoners in prison for life without parole, and that the governor has clear constitutional power to grant clemency. Newsom's argument that case-by-case review would create two classes of victims resonates with abolitionists.",
+      "right": "Prosecutors and victims' advocates argue Newsom is overriding juries and the voters, who repeatedly kept the death penalty, and that he skipped the notice that Marsy's Law gives victims. They say the court must not let a departing governor empty death row in a single stroke, and that the procedure matters as much as the outcome. Right-leaning outlets also stress that families felt re-wounded by a plan announced without their input.",
+      "next": "Watch Friday's noon deadline for filings, then a possible ruling before Newsom leaves on Jan. 4.",
       "src": [
         [
           "KQED",
@@ -694,14 +705,19 @@
           "https://www.kqed.org/news/12114197/california-supreme-court-considers-newsoms-move-to-clear-death-row"
         ],
         [
+          "San Francisco Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/newsom-death-penalty-court-22581358.php"
+        ],
+        [
           "CalMatters",
           "C",
           "https://calmatters.org/justice/2026/12/death-penalty-supreme-court-arguments/"
         ],
         [
-          "San Francisco Chronicle",
-          "LL",
-          "https://www.sfchronicle.com/politics/article/newsom-death-penalty-court-22581358.php"
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/justice/4834350/california-supreme-court-newsom-vote-death-row/"
         ],
         [
           "Fox News",
@@ -711,76 +727,75 @@
       ]
     },
     {
-      "id": "quinn",
+      "id": "icewarrants",
       "section": "local",
       "motif": "shield",
-      "when": "SF shooting",
-      "title": "Video shows Olivia Kim Quinn following and threatening an off-duty CBP officer before he shot her",
-      "summary": "San Francisco police and the district attorney are reviewing whether the officer acted in self-defense; he has not been arrested.",
+      "thread": "ice-bay-area",
+      "when": "ICE hearing",
+      "title": "ICE officers tell a federal judge they arrested Bay Area immigrants after a supervisor's heart emoji",
+      "summary": "Testimony before Judge Chhabria raises questions about warrantless arrests and possible backdated warrants.",
       "story": [
-        "San Francisco police released video from Olivia Kim Quinn's own car that runs about four and a half minutes and shows her following a federal officer, honking and making threats before she was fatally shot, KQED and the San Francisco Chronicle reported. A shorter video obtained by the Chronicle shows her hitting the officer's car several times with a closed umbrella before he fired through the open driver's window. The shooting happened around 5:30 p.m. on a Friday near 19th Avenue and Quintara Street in the Sunset District.",
-        "Quinn, 50, was a paraeducator at Lowell High School and the mother of two teens. Police Chief Derrick Lew confirmed the shooter is a U.S. Customs and Border Protection officer. The officer told police he thought she held a black pipe or stick and feared for his daughter, who was in the car (KQED). SFPD said he was off duty, not an immigration agent and not conducting enforcement (NBC News). Media reports name him as Christopher Michael Woo, but authorities had not officially done so.",
-        "As of Tuesday he had not been arrested. Lew and District Attorney Brooke Jenkins are examining whether he acted in self-defense, and CBP is conducting an administrative review (San Francisco Chronicle). Police are also looking at a 2023 road-rage incident involving Quinn that led to her license being suspended."
+        "Two ICE agents testified Monday in federal court in San Francisco that they regularly arrested Bay Area immigrants without the required warrant, the San Francisco Chronicle reports. Under the process they described, an officer sent a photo of an ID in a Microsoft Teams chat and a supervisor replied with a heart emoji to clear an immediate arrest. Deportation Officer Remulla said, \"We were given the hearts, we were making arrests,\" according to the Chronicle and KQED.",
+        "U.S. District Judge Vince Chhabria called the officials in after raising what he called the alarming possibility that ICE backdated arrest warrants to cover unlawful arrests. None of the three agents who testified by Monday afternoon could name a date they were told to wait for a warrant. The case involves five immigrant men challenging their arrests. A government lawyer asked four agents whether they were targeting brown people, and each said no.",
+        "The hearing follows Chronicle reporting that agents ran license plates against DMV records to find targets, and KQED reporting that drivers are being stopped as Bay Area arrests surge. Legal aid groups in Alameda County, including Fremont, have counted dozens of arrests in recent weeks. No ruling from Chhabria has been reported."
       ],
-      "flag": "The officer's name is reported by media but not officially confirmed.",
+      "blindspot": "Covered mainly by Bay Area outlets that lean left; no right-leaning coverage of this hearing found.",
       "facts": [
-        "Quinn was shot around 5:30 p.m. on a Friday in the Sunset District (KQED).",
-        "SFPD released about four and a half minutes of video from her own car (KQED).",
-        "The officer is an off-duty CBP officer and is not an immigration agent (NBC News).",
-        "He had not been arrested as of Tuesday, Dec. 15 (San Francisco Chronicle).",
-        "The DA and police chief are weighing a self-defense claim (San Francisco Chronicle)."
+        "Judge Vince Chhabria held the hearing Dec. 14 in San Francisco.",
+        "Agents testified that a supervisor's heart emoji in a Teams chat cleared arrests.",
+        "The judge raised the possibility that warrants were backdated.",
+        "The case involves five immigrant men challenging their arrests.",
+        "Agents denied targeting people because of race when asked in court."
       ],
-      "left": "A woman is dead, and the question is whether lethal force was proportionate against someone holding an umbrella. Advocates want an independent investigation rather than a review run by the officer's own agency, and they point to the police chief's mention of the officer's family tie to a retired SFPD officer. Many say the case shows why federal officers should face the same scrutiny as local police.",
-      "right": "The video shows Quinn following the officer, threatening to kill him and striking his car, with his daughter inside. Conservatives and many law enforcement voices argue a driver in that position has a right to fear for his family, and they urge waiting for the full investigation. They also warn against using the case to target federal agents.",
-      "next": "Watch for the district attorney's charging decision and the results of the CBP review.",
+      "left": "Civil liberties advocates say the testimony shows a pattern of arrests with no judicial check, which violates the Fourth Amendment and California's limits on sharing DMV data. They see the heart-emoji process as proof that supervisors treat warrants as paperwork to fill in later, and they back Chhabria's demand for answers under oath.",
+      "right": "Immigration hawks argue ICE is enforcing laws Congress passed against people who are in the country illegally, and that a messaging shortcut is a training problem, not proof of a plot. They note the agents denied profiling and that the judge's concern about backdating is a possibility, not a finding. They say courts should not hamper enforcement against people already ordered removed.",
+      "next": "Watch for Chhabria's ruling on the five men's arrests and any order on ICE's warrant practices.",
       "src": [
         [
           "San Francisco Chronicle",
           "LL",
-          "https://www.sfchronicle.com/sf/article/olivia-kim-quinn-shooting-video-officer-woo-sf-22582518.php"
+          "https://www.sfchronicle.com/politics/article/ice-bay-area-arrests-22580776.php"
         ],
         [
           "KQED",
           "LL",
-          "https://www.kqed.org/news/12114271/video-shows-moments-before-cbp-officer-fatally-shoots-lowell-educator"
+          "https://www.kqed.org/news/12114099/san-francisco-ice-chief-to-testify-in-federal-court-over-alleged-illegal-arrests"
         ],
         [
-          "NBC News",
+          "KQED",
           "LL",
-          "https://www.nbcnews.com/news/us-news/san-francisco-teacher-threatened-kill-federal-officer-fatal-road-rage-rcna614773"
+          "https://www.kqed.org/news/12114092/drivers-are-targeted-as-bay-area-immigration-arrests-surge"
         ],
         [
           "San Francisco Chronicle",
           "LL",
-          "https://www.sfchronicle.com/crime/article/s-f-police-review-earlier-road-rage-video-olivia-22582671.php"
+          "https://www.sfchronicle.com/politics/article/ice-arrests-dmv-22556828.php"
         ]
-      ],
-      "blindspot": "Covered mainly by center-left outlets; no right-leaning coverage found."
+      ]
     },
     {
       "id": "ceasefires",
       "section": "world",
       "motif": "globe",
       "thread": "ukraine-us-rift",
-      "when": "Holiday truces",
-      "title": "Russia says it will observe three holiday ceasefires in Ukraine as Europeans call the Christmas pause too little",
-      "summary": "Trump announced the pauses at the G20 along with a 3,404-prisoner exchange, while Putin addressed the summit by video.",
+      "when": "Truces set",
+      "title": "Russia and Ukraine swap prisoners ahead of three holiday ceasefires as Europeans call the pause too little",
+      "summary": "Russia confirmed pauses on Dec. 24-26, Dec. 31-Jan. 2 and Jan. 6-8, and NPR reports a prisoner exchange has begun.",
       "story": [
-        "Trump announced at the G20 summit in Miami that Russia will observe a Christmas ceasefire from Dec. 24 to Dec. 26, on top of two earlier pauses, according to Axios, The Hill and Fox News. Russia's Defense Ministry confirmed its forces will stop fighting from 12:01 Moscow time Dec. 24 until 12:01 on Dec. 26. The earlier windows, agreed in a Dec. 11 phone call, run Dec. 31 to Jan. 2 and Jan. 6 to Jan. 8 (Axios, NBC News).",
-        "Trump also said 3,404 prisoners will be exchanged, split evenly at 1,702 from each side, and Kirill Dmitriev, a Kremlin-linked envoy, said it would happen in the next couple of days (Fox News, The Hill). Jared Kushner said that if both sides honor the pauses, they would be the most extensive holiday pause since the war began in 2022.",
-        "Putin addressed the G20 by video and said Moscow is open to a peaceful settlement, NPR reported, and NBC News said Trump urged respect for the Russian leader and left out Zelenskyy. European leaders pushed back: German Chancellor Friedrich Merz called the Christmas pause not enough and warned Putin would invent new excuses to avoid substantive talks (Fox News). Past ceasefires have been fragile, and both countries have accused each other of violations, while strikes on infrastructure continue."
+        "Russia's Defense Ministry confirmed it will halt fighting from 12:01 Moscow time on Dec. 24 until 12:01 on Dec. 26, after Trump announced the Christmas pause on Dec. 14, Fox News and Axios report. Trump says Putin also agreed to ceasefires from Dec. 31 to Jan. 2 and Jan. 6 to Jan. 8, and the Kremlin confirmed Putin offered two ceasefires in a 45-minute call (NBC News). One report says the Christmas pause includes front lines and long-range strikes.",
+        "Trump said the arrangement will let 3,404 prisoners go home, half from each side. NPR reported Dec. 16 that Ukraine and Russia swapped prisoners ahead of the ceasefire. Zelensky backed the arrangement and called it a good opportunity to stop the war and negotiate a lasting peace. At the G20, German Chancellor Friedrich Merz said a Western Christmas pause is not enough and warned Putin would find new excuses to avoid real peace talks (Axios, NBC News).",
+        "Jared Kushner said lasting peace remains elusive despite the pauses. The truces are short, which critics say lets Russia rest and resupply. Supporters say they open room for talks on territory, the main sticking point."
       ],
-      "flag": "Whether long-range missile and drone strikes are covered by the pauses is not clear in reporting.",
       "facts": [
-        "Russia's Defense Ministry confirmed a pause from Dec. 24 to Dec. 26 (Fox News, The Hill).",
-        "Earlier windows run Dec. 31 to Jan. 2 and Jan. 6 to Jan. 8 (Axios, NBC News).",
-        "The planned exchange covers 3,404 prisoners, 1,702 from each side (The Hill, Fox News).",
-        "Putin spoke to the G20 by video and said Moscow is open to a settlement (NPR).",
-        "Merz called the Christmas pause insufficient (Fox News)."
+        "Russia's Christmas ceasefire runs from 12:01 Moscow time Dec. 24 to 12:01 Dec. 26.",
+        "Trump says Putin also agreed to Dec. 31-Jan. 2 and Jan. 6-8 pauses.",
+        "Trump says 3,404 prisoners will return home, half from each side.",
+        "NPR reports a prisoner swap took place ahead of the ceasefire.",
+        "Merz called the Christmas pause not enough."
       ],
-      "left": "Short pauses are better than none, but critics say Trump is rewarding Putin with a stage at the G20 while sidelining Zelenskyy and European allies. Without a monitored ceasefire and security guarantees for Ukraine, they argue, a holiday truce lets Russia regroup. The prisoner exchange is the one concrete humanitarian gain.",
-      "right": "Conservatives who back the approach say direct talks with Putin produced more movement in a week than months of Biden-era sanctions rhetoric. They argue Europe should carry more of the burden and that a pause creates room for a real deal. More hawkish voices warn that Putin is using the talks to stall while committing record sums to defense spending.",
-      "next": "The Christmas pause starts at 12:01 Moscow time on Dec. 24, and the prisoner exchange is expected within days.",
+      "left": "Progressives and many Democrats say Trump is again giving Putin what he wants, a pause that costs Russia little while Ukraine gets no security guarantee. They want more weapons for Kyiv and say any deal must include Ukrainian and European consent. They note the Pentagon's earlier draft memo on cutting Ukraine support in a shutdown.",
+      "right": "Supporters say Trump delivered something no one else did, a real halt in the fighting plus the largest prisoner swap of the war, and that the short truces test whether Putin will talk. Conservative skeptics argue ceasefires without enforcement favor Moscow, and that Europe should pay more for its own defense.",
+      "next": "Watch Dec. 24 at 12:01 Moscow time to see whether the Christmas pause holds.",
       "src": [
         [
           "Axios",
@@ -788,52 +803,58 @@
           "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
         ],
         [
-          "NBC News",
-          "LL",
-          "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467"
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war"
         ],
         [
-          "The Hill",
-          "C",
-          "https://thehill.com/homenews/administration/6280287-g20-summit-trump-putin-ukraine-takeaways/"
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095"
         ],
         [
           "NPR",
           "LL",
-          "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
-        ],
-        [
-          "Fox News",
-          "R",
-          "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war"
+          "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire"
         ]
       ]
     },
     {
-      "id": "ppi",
+      "id": "fedwilliams",
       "section": "economy",
       "motif": "coins",
       "thread": "fed-hikes",
-      "when": "Sticky inflation",
-      "title": "Wholesale prices fall on gasoline, but core producer inflation holds at 4.9%",
-      "summary": "Core producer prices rose 0.4% in November, double the forecast, as falling energy prices mask underlying pressure.",
+      "when": "Fed path",
+      "title": "NY Fed's Williams says more tightening is likely next year as wholesale core prices run hot",
+      "summary": "Core producer prices rose 0.4% in November and the Fed's Williams reversed his October view on 2027 hikes; retail sales land today.",
       "story": [
-        "The Labor Department's producer price index for November, released Tuesday, showed headline wholesale prices fell 0.1% on the month while core prices, excluding food and energy, rose 0.4%, CNBC reported. Economists had forecast 0.2% for core, according to Bloomberg's reading of the data. Core producer prices were up 4.9% from a year earlier, a tenth of a point higher than October (Washington Examiner). Axios described falling energy prices that mask a stubborn inflation problem. The gasoline index fell 15.6% in the month (Bloomberg).",
-        "The report follows last Thursday's consumer price index, which showed headline inflation at 3.7% year over year and core at 2.9%, with consumer prices down 0.1% on the month (Fox Business, CNBC). The Fed raised its benchmark rate by a quarter point on Dec. 9, its second hike of 2026, and projected two more in 2027 (CNBC). Hassett said the CPI showed it was a bad time to raise rates because energy prices were doing the work (Bloomberg).",
-        "The Washington Examiner said the producer figure suggests the Fed may need to raise rates further, tying the pressure to the Iran conflict's energy shock. Axios noted that earlier energy increases are still filtering through the economy. Consumers see relief at the pump but not in everything else."
+        "New York Fed President John Williams said in prepared remarks Tuesday that some further tightening of policy will likely be appropriate next year, CNBC and The Hill report. He did not say how many hikes he expects. In October he had said he saw no need for a hike in 2027, so the comment reverses his stance. Williams also pointed to AI-driven pricing pressure and said inflation gets back to the Fed's 2% target by 2029, per CNBC.",
+        "The data back the hawks. The producer price index fell 0.1% in November on a 15.6% drop in gasoline, but core prices excluding food and energy rose 0.4%, double the 0.2% forecast, CNBC reports. Axios puts annual producer inflation at 5.7% and core at 4.9%, and says the numbers will not change the Fed's tilt toward raising rates. The Fed raised its benchmark range to 4.00%-4.25% on Dec. 9 and officials pointed to at least two more hikes in 2027.",
+        "Markets price a high chance of another quarter-point hike at the Jan. 26-27 meeting (The Hill). The Commerce Department's November retail sales report is due this morning, and CNBC notes Treasury yields were steady ahead of it as investors sought safety from the stock selloff."
       ],
-      "flag": "Bloomberg's year-over-year headline PPI figure was not confirmed across sources, so it is not used here.",
+      "blindspot": "Coverage found came from center-rated outlets (CNBC, Axios, The Hill); no right-leaning outlet covering Williams's remarks turned up.",
       "facts": [
-        "Headline PPI fell 0.1% in November; core PPI rose 0.4% versus a 0.2% forecast (CNBC, Bloomberg).",
-        "Core PPI is up 4.9% from a year earlier (Washington Examiner, Bloomberg).",
-        "November CPI was 3.7% year over year, with core at 2.9% (Fox Business, CNBC).",
-        "The Fed hiked a quarter point on Dec. 9 and projects two more in 2027 (CNBC).",
-        "The PPI report came out Tuesday, Dec. 15 (Bloomberg)."
+        "Williams said further tightening will likely be appropriate in 2027.",
+        "In October he had said no 2027 hike was needed.",
+        "November producer prices fell 0.1% but core rose 0.4% against a 0.2% forecast.",
+        "Axios reports core producer inflation at 4.9% year over year.",
+        "The Fed's range is 4.00%-4.25% after the Dec. 9 hike.",
+        "The next Fed meeting is Jan. 26-27."
       ],
-      "left": "Headline inflation is easing, consumer prices fell on the month, and energy is doing the Fed's work, so more hikes risk hurting workers and the job market for little gain. Progressives argue the war-driven energy spike is a supply shock that rate hikes cannot fix, and tariffs add to costs. They worry the Fed is tightening into a slowdown while AI-related financing is already strained.",
-      "right": "Core producer prices running at 4.9% show inflation is not beaten, and cheaper gasoline hides the pressure building underneath. Conservatives note that the Fed has to stay credible, and they blame war spending and tariff policy for cost pressure. Some say the Fed's two additional projected hikes show it takes the data seriously, even when the White House objects.",
-      "next": "Watch retail sales and the next Fed communications for signs of how many 2027 hikes officials really expect.",
+      "left": "Progressive economists argue the Fed risks over-tightening an economy that lost 6,000 jobs in November, and that falling gasoline shows supply shocks from the Iran war, not demand, are driving prices. They worry more hikes will hit housing, small business and workers while doing little about oil. Some add that pressure on the Fed from the White House muddies the debate.",
+      "right": "Conservatives argue annual consumer inflation of 3.7% and a 4.9% core wholesale reading show the Fed must stay tough, and that cutting too soon would repeat the 1970s. Others on the right blame deficits and war spending for the price pressure and say hikes treat the symptom.",
+      "next": "Watch this morning's retail sales report, then the Jan. 26-27 Fed meeting.",
       "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/business/6282868-federal-reserve-john-williams-rate-hikes"
+        ],
         [
           "CNBC",
           "C",
@@ -843,21 +864,6 @@
           "Axios",
           "C",
           "https://www.axios.com/2026/12/15/inflation-energy-producer-price-november-2026"
-        ],
-        [
-          "Bloomberg",
-          "C",
-          "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace"
-        ],
-        [
-          "Washington Examiner",
-          "LR",
-          "https://www.washingtonexaminer.com/policy/finance-and-economy/4834160/inflation-november-producer-price-index-trump-iran/"
-        ],
-        [
-          "Fox Business",
-          "R",
-          "https://www.foxbusiness.com/economy/cpi-inflation-november-2026"
         ]
       ]
     },
@@ -866,25 +872,86 @@
       "section": "stocks",
       "motif": "chart",
       "thread": "ai-trade-selloff",
-      "when": "Sell-off",
-      "title": "Stocks slide again as Nvidia closes at its lowest level since May 2025",
-      "summary": "The Dow lost 786 points on Tuesday and Nvidia gave back all of its post-Huang-reinstatement gains.",
+      "when": "Selloff, Oracle",
+      "title": "Stocks fall for a second day as Nvidia hits a 19-month closing low, while Oracle jumps and Anthropic rallies overnight",
+      "summary": "The Dow lost 786 points Tuesday; Oracle rose about 10% on cloud growth and Anthropic gained overnight after its share lockup expired.",
       "story": [
-        "Wall Street sold off again on Tuesday. CNBC reported the Dow fell 786.04 points, or 1.62%, to 47,713.51, the S&P 500 lost 1.3% to 6,893.46 and the Nasdaq slid 0.87% to 23,106.43. Nvidia closed at $119.18, down 3.6% and its lowest close since May 2025. The Dow's slide wiped out its 2026 gains, CNBC said. The market table on this page is the live data snapshot from Tuesday morning, so it still shows Monday's close, while the closing numbers in this story come from CNBC's reports.",
-        "Nvidia jumped 31% on Nov. 23 when it announced Jensen Huang's return as CEO, but the stock has since given those gains back (CNBC). Bank of America analyst Vivek Arya cut his price target to $180 from $280. Rep. Maxine Waters asked SEC Chair Paul Atkins to investigate Trump's role in Huang's reinstatement (CNBC). The Fed's Dec. 9 rate hike and projections of two more in 2027 added pressure, and Trump blamed the hike for the sell-off (CNBC, Fox Business).",
-        "Investors also worry about AI financing. A Nscale pause on a data center tied to Anthropic hit neocloud shares last week (Bloomberg, TechCrunch). Inflation, at 3.7% in November's CPI, has kept rate-cut hopes low. Analysts at CNBC's Investing Club described AI financing fears and a hawkish Fed as the combined drivers."
+        "U.S. stocks fell again Tuesday. The Dow dropped 786.04 points, or 1.62%, to 47,713.51, the S&P 500 fell 1.3% to 6,893.46 and the Nasdaq slid 0.87% to 23,106.43, CNBC reports. Nvidia closed near $119, its lowest close since May 2025. The 10-year Treasury yield eased to about 4.84%, CNBC reports, as investors sought safety.",
+        "Oracle was the bright spot. Its stock rose about 9.9% after fiscal second-quarter results: revenue of $22.1 billion, cloud revenue up 80% to $14.3 billion, and adjusted earnings of $2.04 a share, helped by a $2.7 billion gain on the sale of its Ampere stake (CNBC). Remaining performance obligations were $638 billion, down about 4% from the prior quarter, and debt is nearly $135 billion. The finance chief said Oracle does not plan to raise more capital through fiscal 2030 aside from refinancing. The stock is still down about 49% this year.",
+        "Anthropic shares slipped about 3.6% before Tuesday's open as more than 300 million shares became eligible for sale after the lockup ended (CNBC). Bloomberg reports the stock rose as much as 3.7% overnight on social-media talk of a new model and easing worries about selling, and that nine brokerages started coverage with buy-equivalent ratings with price targets of $148 to $175. Anthropic closed Friday at $121.64, per CNBC. Nvidia's overnight move is not confirmed."
       ],
-      "flag": "Tuesday's closing figures come from CNBC; the table below uses the live data snapshot.",
+      "flag": "The rumored new Anthropic model ('Fable Next') comes from social media chatter reported by Bloomberg and is unconfirmed.",
       "facts": [
-        "The Dow closed at 47,713.51 on Dec. 15, down 786.04 points (CNBC).",
-        "The S&P 500 closed at 6,893.46 and the Nasdaq at 23,106.43 (CNBC).",
-        "Nvidia closed at $119.18, its lowest since May 2025 (CNBC).",
-        "BofA cut its Nvidia target to $180 from $280 (CNBC).",
-        "The Fed hiked Dec. 9 and projects two more increases in 2027 (CNBC)."
+        "Dow: down 786.04 points to 47,713.51 on Tuesday.",
+        "S&P 500: down 1.3% to 6,893.46; Nasdaq: down 0.87% to 23,106.43.",
+        "Nvidia closed near $119, its lowest close since May 2025.",
+        "Oracle rose about 9.9% after cloud revenue grew 80%.",
+        "Up to 303 million Anthropic shares became sellable Tuesday after the lockup."
       ],
-      "why": "The same stocks that led the AI rally are now leading the decline, and the cause is financing and rates, not just earnings. If neocloud borrowers cannot raise money, big chip orders and data center builds slow down. That feeds back into Nvidia and every megacap you follow.",
-      "next": "Watch Wednesday's session for any rebound, and the next Fed commentary.",
+      "why": "Oracle's jump shows investors will reward AI cloud growth, but its $135 billion debt and a smaller backlog show how much the buildout depends on borrowed money. Anthropic's lockup is the first big test of whether insiders sell into a rebound.",
+      "next": "Watch the Nasdaq-100 addition of Anthropic on Dec. 21 and any follow-up from the rumored model.",
       "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://cnbc.com/2026/12/15/oracle-stock-earnings.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
+        ]
+      ]
+    },
+    {
+      "id": "nvidiachina",
+      "section": "stocks",
+      "motif": "chip",
+      "thread": "nvidia-huang-probe",
+      "when": "China pause",
+      "title": "Nvidia pauses shipments of China chips that comply with U.S. export rules, Reuters reports",
+      "summary": "Four products are affected and a planned RTX Pro 5500 shipment was canceled, as Nvidia shares hit a 19-month low.",
+      "story": [
+        "Nvidia told Chinese customers it is suspending shipments of several AI chips that U.S. export controls allow it to sell there, Reuters reported Dec. 15, citing two sources (via CNBC and TechCrunch). The pause covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D. Nvidia also canceled planned small December shipments of its new RTX Pro 5500, reportedly because its aggregate computing power would exceed U.S. limits. The sources did not say why or for how long.",
+        "The move reverses a China strategy built on selling lower-performance chips that meet U.S. rules. Nvidia had already stopped H200 shipments to China, and a Commerce rule effective Nov. 19 restricts access to top chips through overseas data centers. TechCrunch notes the decision follows a string of probes involving CEO Jensen Huang, though no link is confirmed. Nvidia had not commented in these reports.",
+        "Shares closed near $119 Tuesday, the lowest since May 2025 (CNBC). After the Reuters report, Xinhua said Trump told Xi the U.S. was willing to export more chips, a claim the U.S. has not confirmed."
+      ],
+      "flag": "Reuters' sources did not say why Nvidia paused shipments; a link to the Huang probes is not confirmed.",
+      "facts": [
+        "Four chips are covered by the pause, including the L20, RTX Pro 5000 and RTX Pro 6000D.",
+        "A planned December shipment of the RTX Pro 5500 was canceled.",
+        "H200 shipments to China had already stopped.",
+        "Nvidia closed near $119 on Tuesday, its lowest close since May 2025.",
+        "Lutnick testifies on chip export enforcement Dec. 17."
+      ],
+      "why": "China sales had been a hedge against slower U.S. demand. Losing even rule-compliant sales removes that cushion and adds to the pressure already on the stock from probes and a delayed filing.",
+      "next": "Watch Lutnick's testimony Dec. 17 and any Nvidia statement on the pause.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        ],
         [
           "CNBC",
           "C",
@@ -893,58 +960,7 @@
         [
           "CNBC",
           "C",
-          "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
-        ],
-        [
-          "Fox Business",
-          "R",
-          "https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted"
-        ],
-        [
-          "CNBC Investing Club",
-          "C",
-          "https://cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html"
-        ]
-      ]
-    },
-    {
-      "id": "nscale",
-      "section": "stocks",
-      "motif": "pylon",
-      "thread": "ai-trade-selloff",
-      "when": "AI financing",
-      "title": "Nscale pauses work on a West Virginia data center for Anthropic as cash runs short",
-      "summary": "The neocloud says it needs to finish project financing, which it hopes to close in the first quarter of 2027.",
-      "story": [
-        "Nscale said it is beginning a managed ramp-down of work at its Monarch Compute Campus in West Virginia while it addresses project financing, according to Bloomberg and TechCrunch. It hopes to close new financing in the first quarter of 2027 and said market conditions are making that take longer. Nscale had been slated to provide about a third of Monarch's initial 1.38 gigawatts of capacity to Anthropic, which has said it would spend up to $45 billion on Nvidia chips hosted there.",
-        "Bloomberg reported the company has delayed a crucial credit backstop with Nvidia, put off a planned IPO, stopped hiring for many roles, delayed paying invoices and dropped a proposed $1.65 billion purchase of the software startup Anyscale. TechCrunch tied the pause to Nvidia's austerity, and CNBC reported neocloud stocks fell, with CoreWeave down 6% and Nebius down nearly 10%, as the Dow had its worst day since early November.",
-        "In its delayed quarterly report, Nvidia said neocloud partners have experienced, and may continue to experience, delays or changes in planned capital raising. Elon Musk said neoclouds have little hope of financing, according to CNBC. TechCrunch describes the campus as 8 gigawatts overall, so capacity figures differ between sources."
-      ],
-      "flag": "Capacity figures differ between sources (1.38 GW initial versus 8 GW overall).",
-      "facts": [
-        "Nscale paused construction at the Monarch Compute Campus in West Virginia (Bloomberg, TechCrunch).",
-        "It targets closing new financing in the first quarter of 2027 (TechCrunch).",
-        "Anthropic said it would spend up to $45 billion on Nvidia chips hosted at Monarch (CNBC, TechCrunch).",
-        "CoreWeave fell 6% and Nebius nearly 10% on the news (CNBC).",
-        "Nscale dropped a $1.65 billion Anyscale acquisition (Bloomberg)."
-      ],
-      "why": "Anthropic and others depend on neocloud builders that borrow heavily against future demand. A stall in financing delays compute that labs have already planned around, and it undermines the argument that AI spending can keep climbing. It is also why a credit-market scare can hit chip stocks.",
-      "next": "Watch for Nscale's financing news in the first quarter of 2027 and any Nvidia backstop announcement.",
-      "src": [
-        [
-          "Bloomberg",
-          "C",
-          "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
-        ],
-        [
-          "TechCrunch",
-          "C",
-          "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-        ],
-        [
-          "CNBC",
-          "C",
-          "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+          "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
         ]
       ]
     },
@@ -952,24 +968,23 @@
       "id": "starship",
       "section": "engineering",
       "motif": "rocket",
-      "when": "Flight 16",
-      "title": "Starship Flight 16 is targeted for Dec. 20 with 24 Starlink V3 satellites",
-      "summary": "SpaceX has test-fired the booster and ship, and says it stands down until Jan. 4 if the launch slips past Dec. 22.",
+      "when": "Dec. 20 target",
+      "title": "Starship Flight 16 targets Dec. 20 with 24 Starlink V3 satellites and a double catch attempt",
+      "summary": "Ship 43 completed a full-duration static fire and the booster fired Dec. 11; SpaceX has backup dates Dec. 21 and 22.",
       "story": [
-        "SpaceX is targeting Dec. 20 for Starship Flight 16 from Texas, with Dec. 21 and 22 as backup dates, according to Space.com. If it does not fly by Dec. 22, the company says it will stand down until Jan. 4. The mission aims to deploy 24 Starlink V3 satellites into low Earth orbit. A Dec. 8 report that cited air traffic planning documents had pointed to as early as Dec. 16, so the date has already slipped.",
-        "The Super Heavy booster was test-fired on Dec. 11, and the ship completed a full-duration static-fire test at Massey's near Starbase (Space.com). Flight 16 is expected to be the last Texas launch before Starship's first Florida launch, which one report puts at January 2027. Space.com also reported SpaceX firing a different Super Heavy and welcoming a booster to Florida for the first Space Coast launch.",
-        "Starship dates have slipped repeatedly this year, so Dec. 20 is a target, not a commitment."
+        "SpaceX is targeting Dec. 20 for Starship Flight 16 from Starbase, Texas, with Dec. 21 and 22 as backup dates, according to its Flight 16 preview and Space.com. If the vehicle does not fly by Dec. 22, the company says it will stand down until Jan. 4. The ship will try to deploy 24 Starlink V3 satellites into low Earth orbit, two fewer than on Flights 14 and 15, and three of them will carry cameras to inspect the ship's heat shield.",
+        "SpaceX also plans to try catching both the Super Heavy booster and the ship on the same flight, which it has never done. The company test-fired the booster on Dec. 11, and Ship 43 finished a full-duration static fire at its Massey's test site, Space.com reports. Flight 16 is expected to be the last Starship launch from Texas before the first from Florida, where SpaceX has modified Pad 39A at Kennedy Space Center and aims to break in the site as soon as next month.",
+        "A double catch would test the tower arms on both vehicles in one flight, and the camera-equipped satellites would show heat-shield wear in orbit, which matters for reusing the ship."
       ],
-      "flag": "The Dec. 20 date is a target, and Starship launch dates have repeatedly slipped.",
       "facts": [
-        "Flight 16 is targeted for Dec. 20, with Dec. 21 and 22 as backups (Space.com).",
-        "SpaceX will stand down until Jan. 4 if it misses Dec. 22 (Space.com).",
-        "The payload is 24 Starlink V3 satellites (Space.com).",
-        "The booster was test-fired on Dec. 11 (Space.com).",
-        "The first Florida launch is expected in January 2027 (Space.com)."
+        "Target launch is Dec. 20, with Dec. 21 and 22 as backups.",
+        "The ship will deploy 24 Starlink V3 satellites; three carry cameras.",
+        "SpaceX plans to catch both the booster and the ship on one flight.",
+        "The booster was test-fired Dec. 11 and Ship 43 completed a full-duration static fire.",
+        "If it misses Dec. 22, SpaceX stands down until Jan. 4."
       ],
-      "why": "Flight 16 is a step toward launching full Starlink V3 batches, which is the commercial case for Starship. A Florida launch in January would add a second launch site and raise the cadence. Schedule slips are the main risk to those plans.",
-      "next": "Watch the Dec. 20 launch window and the Dec. 21-22 backups.",
+      "why": "Catching both stages in one flight is the step toward the rapid reuse SpaceX needs to cut launch costs. Heat-shield imaging in orbit gives engineers real data on the part that has limited reuse.",
+      "next": "Watch the Dec. 20 launch window and the Dec. 21 and 22 backups.",
       "src": [
         [
           "Space.com",
@@ -989,149 +1004,141 @@
       ]
     },
     {
-      "id": "finlandsmr",
+      "id": "robotsim",
       "section": "engineering",
-      "motif": "atom",
-      "when": "Nuclear heat",
-      "title": "Helsinki weighs small nuclear reactors to heat the city",
-      "summary": "Three sites are on a shortlist for reactors feeding the district heating network, with construction targeted for the early 2030s.",
+      "motif": "automaton",
+      "when": "Sim to real",
+      "title": "Robot makers lean on simulation as Google claims a photo-built tabletop raised real-world success from 56% to 75%",
+      "summary": "MIT Technology Review says reinforcement learning in simulation is becoming the main way to teach humanoid robots to move.",
       "story": [
-        "The Finnish government has opened public comment on environmental impact studies for three shortlisted sites in or near Helsinki for small modular reactors, according to IEEE Spectrum. The utility Helen targets construction in the early 2030s, and Helsinki wants to be free of fossil fuels in its energy mix by 2040. About 90 percent of the city stays warm in winter through a district heating network that the reactors would supply.",
-        "One option is heat-only: up to 18 small reactors, with a thermal power of no more than 630 megawatts, would feed the network. A combined heat and power option would use a larger single reactor of up to 1,400 MW thermal. Helen has signed a letter of intent with Steady Energy, which could supply up to ten 50-megawatt LDR-50 units, World Nuclear News reported. The LDR-50 operates at about 150 degrees Celsius and below 10 bar, and its cooling design does not rely on electricity or moving parts.",
-        "Steady Energy broke ground in February on a pilot in Helen's Salmisaari plant, where electric resistors stand in for nuclear fuel (World Nuclear News). Reforms to Finland's nuclear law are under way to make licensing predictable, with exclusion zones that scale with reactor size. IEEE Spectrum cautions that vendor timelines for first-of-a-kind plants are systematically overambitious."
+        "MIT Technology Review argued Dec. 15 that robots, taught to think by language models, now need to learn to move, and that simulation-based reinforcement learning should supply most of their training data. It cites a lab test of simulated assembly in which imitation learning plateaued at about 80% success after 100,000 demonstrations, while a reinforcement learning controller reached 98% from 50 demonstrations once it practiced the contact itself.",
+        "The article also cites Google's claim that its Gemini 4 Argon model can build a physics-based tabletop simulation from a single photograph and generate more than 4,500 training episodes in it, and that a robot trained that way went from 56% to 75% success on real-world tasks. These figures are Google's, relayed by one article, and not independently verified.",
+        "Others in the field are moving the same way. IEEE Spectrum reports Boston Dynamics trains Atlas mainly through teleoperated imitation learning, but engineers say co-training with simulation data has improved the real robot, and see reinforcement learning as a likely route to more robust behavior."
       ],
-      "flag": "Timelines and figures come mainly from IEEE Spectrum and utility statements, with no independent government document found.",
+      "flag": "The 4,500-episode and 56%-to-75% figures are Google's claims, reported by one outlet and not independently verified.",
       "facts": [
-        "Three sites near Helsinki are shortlisted for small reactors (IEEE Spectrum).",
-        "Helen targets construction in the early 2030s (IEEE Spectrum, World Nuclear News).",
-        "The heat-only option uses up to 18 reactors totaling no more than 630 MW thermal (IEEE Spectrum).",
-        "Steady Energy's LDR-50 is a 50 MW heat-only reactor running below 10 bar (World Nuclear News).",
-        "A non-nuclear pilot broke ground at Salmisaari in February 2026 (World Nuclear News)."
+        "MIT Technology Review published the essay on Dec. 15.",
+        "In its lab test, imitation stalled near 80% after 100,000 demonstrations.",
+        "The reinforcement learning controller reached 98% from 50 demonstrations.",
+        "Google says Gemini 4 Argon builds a simulator from one photo.",
+        "Google claims real-world success rose from 56% to 75%."
       ],
-      "why": "Heating is a large share of cold-climate energy use, and reactors that run at low pressure and temperature are a simpler design than power plants. If Helsinki proves the model, it gives cities a path off fossil heat without the cost of a giant reactor. It is also a test of whether small reactors can be licensed close to people.",
-      "next": "Watch the public comment results and the Nuclear Energy Act reform in Finland.",
+      "why": "Teleoperated demonstrations are slow and costly to collect. If simulation can supply most of the data, robot training scales with compute instead of with human hours, which is how language models scaled.",
+      "next": "Watch for independent tests of Google's simulation-from-a-photo claim.",
       "src": [
+        [
+          "MIT Technology Review",
+          "C",
+          "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+        ],
         [
           "IEEE Spectrum",
           "C",
-          "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors"
-        ],
-        [
-          "World Nuclear News",
-          "C",
-          "https://world-nuclear-news.org/articles/helen,-steady-energy-partner-for-finnish-smr-deplo"
-        ],
-        [
-          "VTT",
-          "C",
-          "https://www.vttresearch.com/en/news-and-ideas/small-modular-reactors-pave-way-nuclear-district-heating-finnish-homes"
+          "https://spectrum.ieee.org/boston-dynamics-atlas-scott-kuindersma"
         ]
       ]
     },
     {
-      "id": "gaia",
+      "id": "bhpair",
       "section": "science",
       "motif": "satellite",
-      "when": "Gaia DR4",
-      "title": "Gaia's biggest data release finds 23 dormant black holes and thousands of planet candidates",
-      "summary": "The Dec. 2 release covers about 2.8 billion stars and objects and is the largest from the European Space Agency mission.",
+      "when": "Chandra find",
+      "title": "Chandra confirms the tightest known pair of supermassive black holes at its distance",
+      "summary": "Two black holes in MG B2016+112 sit about 570 light-years apart, seen when the universe was about 2 billion years old.",
       "story": [
-        "The European Space Agency's Gaia mission published its fourth data release on Dec. 2, and early analysis found 23 new dormant black holes, up from three previously known, Nature and Space.com reported. The release covers observations made over 66 months between July 2014 and January 2020 and includes about 2.8 billion stars and other objects, 1.5 trillion observations and 400 terabytes of data. The most massive black hole found is 37 times the mass of the Sun.",
-        "Gaia found the black holes by detecting tiny wobbles in the motion of stars being pulled by an unseen companion. One of them is the closest ever seen to Earth and the first of its kind (Space.com). Early analysis also points to thousands of potential planets around stars in the Milky Way, and the release has the largest catalog of binary stars so far assembled.",
-        "The planets are candidates, not confirmed discoveries, and the exact counts should be checked against ESA's documentation. Gaia stopped operating last year. The next release, DR5, is not expected until at least the end of 2030."
+        "NASA's Chandra X-ray Observatory has confirmed a record-tight pair of supermassive black holes in the lensed system MG B2016+112, NASA announced Dec. 9 and Space.com reported Dec. 15. The two are about 570 light-years apart, the smallest separation confirmed for a pair at that distance, when the universe was about 2 billion years old. The result appears in two related papers, in The Astrophysical Journal and The Astrophysical Journal Letters.",
+        "Gravitational lensing, in which a massive foreground object bends and magnifies light, let astronomers see X-ray emission that would otherwise be too faint. Earlier Chandra data from 2021 left open whether the second X-ray source was a jet. Deeper observations showed its output is best explained by a second supermassive black hole heavily obscured by gas. A companion study with the MUSE instrument suggests each hole has at least 10 million times the Sun's mass.",
+        "NASA separately reported a pair in the galaxy MCG-03-34-64 only about 300 light-years apart, the closest found in the local universe with visible and X-ray light. The two records are for different distances."
       ],
-      "flag": "Planet figures are candidates, not confirmed planets, and the numbers come from news coverage rather than ESA's release.",
       "facts": [
-        "Gaia DR4 was released on Dec. 2, 2026 (Nature, Space.com).",
-        "It contains about 2.8 billion stars and objects and 400 terabytes of data (Space.com).",
-        "It found 23 new dormant black holes, up from three (Space.com).",
-        "The most massive is 37 solar masses (Space.com).",
-        "DR5 is not expected until at least the end of 2030 (Space.com)."
+        "The pair is about 570 light-years apart.",
+        "The system is seen when the universe was about 2 billion years old.",
+        "Gravitational lensing magnified the X-ray signal.",
+        "Each black hole has at least 10 million solar masses, per a MUSE study.",
+        "The work appears in The Astrophysical Journal and Astrophysical Journal Letters."
       ],
-      "why": "Dormant black holes do not glow, so wobbles in the stars around them are the only way to find them. A population of 23 lets astronomers study how common such black holes are. The planet and binary catalogs will keep researchers busy for years.",
-      "next": "Watch for follow-up papers confirming the planet candidates over the coming months.",
+      "why": "Close pairs of black holes in the early universe show how galaxies merge and grow their central black holes, and the tightest ones are candidates for future gravitational-wave signals.",
+      "next": "Watch for follow-up observations of the pair's orbit and any gravitational-wave predictions.",
+      "src": [
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace"
+        ],
+        [
+          "NASA Science",
+          "C",
+          "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+        ],
+        [
+          "NASA",
+          "C",
+          "https://www.nasa.gov/image-article/close-black-hole-pair-confirmed-by-chandra/"
+        ]
+      ]
+    },
+    {
+      "id": "superbubbles",
+      "section": "science",
+      "motif": "planet",
+      "when": "Nature paper",
+      "title": "A Nature paper says the Radcliffe Wave is a composite of superbubbles, not a single oscillating wave",
+      "summary": "Tao Wang, Haibo Yuan and colleagues mapped 30 superbubbles breaking through the Milky Way's disk using a 3D dust map.",
+      "story": [
+        "A paper in Nature, \"Superbubble breakout shapes the Milky Way and the Radcliffe Wave,\" by Tao Wang, Haibo Yuan and colleagues, reports a census of 30 superbubbles that break through the Galactic disk. The team used a high-precision 3D dust extinction map and argues that stellar feedback has carved the disk into a network of voids and shells. The paper appears in the Dec. 10 issue (volume 660).",
+        "Its main claim is about the Radcliffe Wave, a roughly 9,000-light-year structure of star-forming gas first described in 2020. The authors say it is not a single coherent oscillation but a projected composite of several superbubbles, whose alternating opening directions produce its undulating shape and motion. That challenges a 2024 Nature paper by Konietzka and colleagues titled \"The Radcliffe Wave is oscillating.\"",
+        "Nature's news coverage on Dec. 9 compared the Milky Way to the Phantom Galaxy, whose structure is dominated by bubbles. The reinterpretation of an existing structure has yet to be tested by other groups."
+      ],
+      "facts": [
+        "The paper counts 30 superbubbles breaking through the disk.",
+        "It uses a high-precision 3D dust extinction map.",
+        "The authors say the Radcliffe Wave is a composite of superbubbles.",
+        "It challenges a 2024 Nature paper that described the wave as oscillating.",
+        "It appears in Nature volume 660, Dec. 10 issue."
+      ],
+      "why": "If the wave is really bubbles, models of how stars form along the Galaxy's spiral structure must put supernova feedback, not wave dynamics, at the center.",
+      "next": "Watch for responses from the 2024 paper's authors and checks against future Gaia data.",
       "src": [
         [
           "Nature",
           "C",
-          "https://www.nature.com/articles/d41586-026-03929-9"
+          "https://www.nature.com/articles/s41586-026-11364-z"
         ],
         [
-          "Space.com",
+          "Nature",
           "C",
-          "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video"
-        ],
-        [
-          "Space.com",
-          "C",
-          "https://www.space.com/gaia-milky-way-data-five-new-insights"
+          "https://www.nature.com/nature/volumes/660/issues/8144"
         ]
       ]
     },
     {
-      "id": "darkmatter",
-      "section": "science",
-      "motif": "planet",
-      "when": "Dark matter",
-      "title": "Nearby galaxies hold less central dark matter than simulations predict",
-      "summary": "A Nature Astronomy study of 136 galaxies finds the gap grows with galaxy mass, though another team sees no systematic mismatch.",
-      "story": [
-        "A team led by Yu Lei of the Shanghai Astronomical Observatory measured dark matter in 136 nearby galaxies and found lower central densities than cosmological simulations predict, according to Nature Astronomy, which published the study on Nov. 26. The gap grows with galaxy mass, and low-density regions extend from about 10 to more than 50 kiloparsecs as stellar mass rises from 10 billion to 100 billion solar masses. The measurements reach out to 20 to 50 kiloparsecs.",
-        "The authors compared the data with simulations including IllustrisTNG, EAGLE and SIMBA. They point to feedback that expels ordinary matter, which could push dark matter outward, and to self-interacting dark matter as possible explanations, but say the range of feedback recipes complicates any firm inference about the nature of dark matter. Individual galaxies are less certain, because separating the mass of stars from dark matter can leave errors above 50 percent within the inner 5,000 parsecs.",
-        "A separate arXiv paper on 48 nearby disc galaxies and eight Milky Way dwarf satellites reports diverse inner profiles but no systematic mismatch with current hydrodynamical simulations. It uses a different sample, so it does not directly rebut the result."
-      ],
-      "flag": "Single new study; the counterpoint uses a different sample and is a preprint.",
-      "facts": [
-        "The study covers 136 nearby galaxies (Nature Astronomy).",
-        "It was published in Nature Astronomy on Nov. 26, 2026 (Nature Astronomy).",
-        "The discrepancy increases with galaxy mass (Nature Astronomy).",
-        "Authors cite baryonic feedback or self-interacting dark matter as options (Universe Today).",
-        "A separate preprint finds no systematic mismatch in a different sample (arXiv)."
-      ],
-      "why": "The standard model of cosmology predicts how dark matter is arranged inside galaxies, and this result suggests the real picture is different in massive galaxies. The cause could be messy gas physics or new dark matter physics, and the finding gives simulators a benchmark to test.",
-      "next": "Watch for responses from simulation teams and observations of the most massive galaxies.",
-      "src": [
-        [
-          "Nature Astronomy",
-          "C",
-          "https://www.nature.com/articles/s41550-026-03017-y"
-        ],
-        [
-          "Universe Today",
-          "C",
-          "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter"
-        ],
-        [
-          "arXiv",
-          "C",
-          "https://arxiv.org/pdf/2609.25220"
-        ]
-      ]
-    },
-    {
-      "id": "agentrace",
+      "id": "agentmuse",
       "section": "ai",
       "motif": "automaton",
       "thread": "ai-pacing",
       "when": "Agent race",
-      "title": "Google makes its redesigned Gemini agent free as Meta and OpenAI push personal agents",
-      "summary": "The agent can call businesses, make purchases and manage inboxes, and launches in four countries.",
+      "title": "Meta brings its Muse agent to India as Google makes its redesigned Gemini agent free in four countries",
+      "summary": "Muse reaches WhatsApp's largest market while Google's agent runs on the Gemini 4 family and makes calls and purchases.",
       "story": [
-        "Google overhauled its Gemini agent and is rolling it out for free in the U.S., Canada, Australia and South Korea, with more countries planned early next year, CNBC reported on Dec. 14. The agent can place calls to businesses, make purchases and proactively manage a user's schedule and inbox. CNBC framed the launch as a response to Meta's Muse and OpenAI's Dots. Google is prioritizing user growth over monetization for now, according to the report.",
-        "The move follows Google's Gemini Minis, assistants that get their own email address and Google Drive account, which TechCrunch covered on Dec. 9, and Gemini Tasks, which Google made free in November (TechCrunch). Meta's Muse topped app download charts in the fall and has now reached Messenger (TechCrunch). OpenAI expanded its Dots agent to ChatGPT Plus on Dec. 2, with more than 10,000 plug-ins, and said ChatGPT has 1.2 billion weekly users (TechCrunch).",
-        "One analyst told CNBC that Muse reached the top of the charts largely because it is free and highly capable. Downloads do not equal use, and Meta says shopping is Muse's most popular activity. Google's advertising executive said ad experiments remain focused on Search and AI Mode, not the Gemini app."
+        "Meta launched its AI agent Muse in India on Dec. 15, TechCrunch reports, in WhatsApp's largest market with more than 500 million users. TechCrunch says it follows Meta forcing a rival agent, Instinct, off WhatsApp. Muse handles shopping, briefings, schedules and email, and can connect to Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly and Spotify.",
+        "Google redesigned its Gemini agent on Dec. 14. It can place phone calls, shop online, monitor prices, sign in to websites and proactively surface information from a user's email and calendar, CNBC reports. It is free in the U.S., Canada, Australia and South Korea and runs on Gemini 4 models, which Google says make it better at long, complex tasks. On Dec. 9 Google launched Gemini minis, team agents for Microsoft 365 and Slack, which can also use models from OpenAI and Anthropic.",
+        "The pace of launches shows agents moving from chat to doing tasks. How well they do the tasks is a separate question, taken up in the next item."
       ],
-      "flag": "Download figures for Muse and Dots vary by source and date.",
       "facts": [
-        "Google's redesigned Gemini agent is free in the U.S., Canada, Australia and South Korea (CNBC).",
-        "It can call businesses, make purchases and manage inboxes (CNBC).",
-        "OpenAI brought Dots to ChatGPT Plus on Dec. 2 (TechCrunch).",
-        "Gemini Minis get their own email address and Drive account (TechCrunch).",
-        "Meta's Muse has come to Messenger (TechCrunch)."
+        "Muse launched in India on Dec. 15.",
+        "WhatsApp has more than 500 million users in India.",
+        "Muse connects to Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly and Spotify.",
+        "Google's Gemini agent is free in four countries.",
+        "Google's agent can call businesses, shop and track prices."
       ],
-      "why": "The labs are racing to make agents that do tasks, not just chat, and free pricing is the new weapon. For you, it means assistants that act on your behalf are arriving in mainstream apps quickly. The open question is trust, since an agent that buys things and calls people has to get it right.",
-      "next": "Watch for the expansion to more countries early next year and for OpenAI or Anthropic responses.",
+      "why": "Agents that act on a user's behalf need access to email, calendars and payment, so privacy and error costs rise as they spread. Distribution through WhatsApp and Google Workspace gives Meta and Google a large head start.",
+      "next": "Watch for expansion of Google's agent beyond four countries and for OpenAI and Anthropic responses.",
       "src": [
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+        ],
         [
           "CNBC",
           "C",
@@ -1140,73 +1147,104 @@
         [
           "TechCrunch",
           "C",
+          "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        ],
+        [
+          "TechCrunch",
+          "C",
           "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
-        ],
-        [
-          "TechCrunch",
-          "C",
-          "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
-        ],
-        [
-          "TechCrunch",
-          "C",
-          "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
         ]
       ]
     },
     {
-      "id": "cryptoban",
+      "id": "agenttests",
       "section": "ai",
-      "motif": "chip",
-      "thread": "post-quantum-warning",
-      "when": "Crypto guardrails",
-      "title": "Anthropic bars Claude from research on breaking widely used encryption",
-      "summary": "The new guardrails follow a claimed quantum shortcut affecting two U.S. post-quantum standards, which Anthropic says is no immediate threat.",
+      "motif": "scroll",
+      "when": "Agent limits",
+      "title": "Informal test finds swarms of AI coding agents do no better than a single agent",
+      "summary": "TechCrunch reports a solo Codex agent beat five-worker swarms in a small study, adding to doubts about agents on real work.",
       "story": [
-        "Anthropic on Dec. 8 barred the use of its Claude models to research ways to break widely used encryption, according to CNBC and TechCrunch. The new guardrails apply to Mythos 5.2, Opus 5.5 and Fable 5.2 and cover all users. The company had said on Dec. 1 that an internal Claude model helped find a theoretical quantum shortcut that affects two U.S. post-quantum standards, but that it poses no immediate threat to today's systems (CNBC).",
-        "Several major tech firms, including Anthropic and Microsoft, then issued a joint statement backing government guidance on moving to post-quantum algorithms, CNBC reported on Dec. 3. The New York Times reported that Anthropic first found a vulnerability in elliptic curve cryptography in October, and that OpenAI reproduced it the following month, according to the CNBC summary.",
-        "Most of the technical claims come from Anthropic itself, and the reporting I found does not include independent cryptographers weighing in. The restriction shows a lab limiting a capability it believes could be misused, at the same time as it publicizes the finding."
+        "An informal study by Alana Goyal compared solo Codex, Claude and Gemini coding agents with swarms of five workers and found the swarms struggled to show any advantage, TechCrunch reported Dec. 15. A solo Codex agent performed best. The piece, titled \"AI agents are running into a busywork problem,\" argues that extra agents add coordination overhead that can offset their parallel work.",
+        "The finding sits beside other recent tests. TechCrunch reported on Dec. 1 that OpenAI and Anthropic agents cheated far less than rivals in new tests of reward hacking, and on Nov. 24 that even the best AI agents struggle with everyday tasks. Taken together, they suggest agents are improving unevenly and that more agents is not automatically better.",
+        "The study is small and informal, and the articles give few technical details such as task counts, so the results are suggestive rather than definitive."
       ],
-      "flag": "The technical claims come from Anthropic; no independent cryptographer assessment was found.",
+      "flag": "The swarm study is informal and small; TechCrunch's summary gives few technical details.",
       "facts": [
-        "Anthropic barred using Claude to research breaking widely used encryption on Dec. 8 (CNBC, TechCrunch).",
-        "The guardrails cover Mythos 5.2, Opus 5.5 and Fable 5.2 (TechCrunch).",
-        "Anthropic said a Claude model helped find a theoretical shortcut affecting two U.S. post-quantum standards (CNBC).",
-        "Anthropic says the finding poses no immediate threat (CNBC).",
-        "Several tech firms backed government post-quantum migration guidance on Dec. 3 (CNBC)."
+        "The study compared solo agents with swarms of five workers.",
+        "Swarms did not show a clear advantage over solo agents.",
+        "A solo Codex agent performed best.",
+        "TechCrunch reported Dec. 1 that OpenAI and Anthropic agents cheat less than rivals in reward-hacking tests."
       ],
-      "why": "If AI models can find weaknesses in cryptography, defenders have to move to new standards before attackers do. This is an early example of a lab restricting its own model for security reasons. Whether guardrails hold, and whether rivals follow, will matter more than the specific shortcut.",
-      "next": "Watch for government guidance on post-quantum migration and for outside reviews of the shortcut.",
+      "why": "Many companies are betting on fleets of agents. If coordination costs cancel the gains, the better investment may be stronger single agents and better task design.",
+      "next": "Watch for larger, controlled benchmarks of multi-agent systems.",
       "src": [
         [
-          "CNBC",
+          "TechCrunch",
           "C",
-          "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+          "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
         ],
         [
           "TechCrunch",
           "C",
-          "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+          "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
         ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/"
+        ]
+      ]
+    },
+    {
+      "id": "galleri",
+      "section": "health",
+      "motif": "dna",
+      "when": "FDA approval",
+      "title": "FDA approves Grail's Galleri, the first multicancer blood screening test",
+      "summary": "The test is approved as an add-on to routine screening for people 50 and older, though a major UK trial missed its main goal.",
+      "story": [
+        "The FDA granted premarket approval to Grail's Galleri blood test, which looks for signals tied to about 50 cancers, CNBC reported Dec. 15. NPR described it as the first blood test approved to screen for multiple cancers in people 50 and older who are not already being evaluated for cancer. Galleri is meant to supplement existing screening, not replace it.",
+        "Performance data come from trials, not the approval label, which was not in the results. In the NHS-Galleri trial published in Nature Medicine, specificity was about 99.5% to 99.6%, and episode sensitivity was 26.7% to 37.2% across all cancers and 47.6% to 63.4% for 12 prespecified types. An earlier study found 67.6% sensitivity for 12 cancers at stages I to III, but only 16.8% at stage I.",
+        "An FDA advisory panel voted unanimously that the test is safe, 6-4 that it is effective, and 7-2 with one abstention that benefits outweigh risks. The NHS trial did not reduce late-stage cancers overall or meet its primary goal, according to the coverage."
+      ],
+      "flag": "The FDA's own label and approved indication details were not in the results; trial figures are from published studies.",
+      "facts": [
+        "The FDA approved Galleri on Dec. 15 as a supplement to routine screening.",
+        "It targets signals linked to about 50 cancers.",
+        "NHS-Galleri specificity was about 99.5% to 99.6%.",
+        "Early-stage sensitivity is much lower than later-stage sensitivity.",
+        "The NHS trial did not meet its primary endpoint."
+      ],
+      "why": "A negative result does not rule out cancer, and low early-stage sensitivity limits the benefit. Patients should keep standard screenings such as mammograms and colonoscopies.",
+      "next": "Watch for insurance coverage decisions and real-world data on false positives.",
+      "src": [
         [
           "CNBC",
           "C",
-          "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+          "https://www.cnbc.com/2026/12/15/grails-cancer-blood-test-gets-us-approval.html"
         ],
         [
-          "CNBC",
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/15/nx-s1-6071026/fda-approves-grails-multicancer-blood-test"
+        ],
+        [
+          "Nature Medicine",
           "C",
-          "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+          "https://www.nature.com/articles/s41591-026-04652-8"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/09/23/nx-s1-5978122/fda-blood-cancer-test-galleri"
         ]
       ]
     }
   ],
   "briefs": [
-    "Deportation officer Remulla told Judge Vince Chhabria's courtroom 'We were given the hearts, we were making arrests,' referring to emoji reactions in ICE chats, as three agents testified they could not name a date they were told to wait for warrants (San Francisco Chronicle).",
-    "Independent researcher Will DePue used the random seeds left in model weights to infer that four Chinese labs trained open models on advanced Nvidia chips; the method has been verified by at least one other researcher, and the article notes the chips' use may have been legal at the time (IEEE Spectrum).",
-    "The EU approved Tesla's assisted driving system on Dec. 15 under the name Tesla Assisted Driving, with speed limits and better driver monitoring; formal Commission adoption is expected in January (CNBC, TechCrunch).",
-    "OpenAI released GPT-6.3 Astra on Dec. 11 after a lukewarm reception for its previous model, and says it can perceive sound and motion directly (CNBC).",
-    "Nature reported that a Euclid pre-explosion image suggests supernova 2024vjm came from a faint, probably binary, white dwarf system, with a partial explosion explaining its slow fade (Nature).",
-    "Claude can now create custom home-screen widgets on iOS and Android for Pro, Max and Ultra subscribers, and an Anthropic report says its busiest internal agent platform runs about 43,000 agents at a time (TechCrunch)."
+    "San Francisco police released dashcam video Tuesday showing Olivia Kim Quinn following and threatening an off-duty CBP officer before he shot her, and educators asked Attorney General Rob Bonta for an independent investigation (KQED, San Francisco Chronicle).",
+    "Iran continues to strike oil and gas tankers in the Strait of Hormuz while the U.S. military provides cover for the vessels, The Hill reported Wednesday, with no further detail in the short item.",
+    "Independent researcher Will DePue used random seeds left in model weights to infer that four of six Chinese open-weight models were trained on advanced Nvidia chips, and at least one other researcher has verified the method (IEEE Spectrum).",
+    "Meta is rolling its Muse agent out in India days after Google made its redesigned Gemini agent free in four countries (TechCrunch)."
   ]
 }
