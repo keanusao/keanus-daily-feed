@@ -1,0 +1,1283 @@
+{
+  "updatedAt": "2026-12-18T00:20:00Z",
+  "label": "Afternoon edition",
+  "summary": "Keanu, Congress handed Trump a rare defeat Thursday: the House voted 415-5 and the Senate 98-1 to **override his veto of the Epstein files bill**, and the Justice Department says it will fight it in court (NBC News, The Hill, Fox News, Washington Examiner). Commerce Secretary Lutnick spent three hours blaming Bessent and Greer in a **combative Senate hearing on Nvidia chips and Megaspeed**, with Republicans like Kennedy and Tillis piling on (CNBC, The Hill, National Review). Wall Street ripped higher, with the **S&P 500 up 3.19% to 7,196.60 and the Nasdaq up 4.14%**, led by Nvidia's 11.75% jump, though Micron slid after hours despite beating estimates (CNBC). The House also rejected the defense bill a third time, 216-205, over Iran limits, and Johnson has until Jan. 3 to save a 65-year streak (The Hill, Fox News). Locally, the California Supreme Court is **one vote short on Newsom's death row commutations**, with filings due at noon Friday (SF Chronicle, CalMatters, KQED). In San Francisco federal court, an ICE field office head said arrests came before warrants were signed (KQED, SF Chronicle). Jobless claims fell to 181,000, tied for the lowest since 1969, though state cyberattacks may skew the count, and the Fed projects two more hikes in 2027 (Bloomberg, CNBC). Four states sued OpenAI, Anthropic and others to **halt training of new frontier AI models** (Axios, CNBC, TechCrunch). Starship Flight 16 targets Sunday, Dec. 20 (Space.com), and Nature published a **map of 30 Milky Way superbubbles** that challenges the Radcliffe Wave picture.",
+  "alerts": [
+    {
+      "text": "Filings in the California Supreme Court on Newsom's death row commutations are due at noon Friday, and the vote stands one short.",
+      "level": "high",
+      "story": "newsomclemency"
+    },
+    {
+      "text": "Nvidia jumped 11.75% to $137.77 and every watchlist stock but Apple moved more than 2%; Micron fell after hours.",
+      "level": "watch",
+      "story": "chiprally"
+    },
+    {
+      "text": "The Epstein files bill is now law, and the first federal lawsuit was filed minutes after the Senate vote.",
+      "level": "info",
+      "story": "epsteinlaw"
+    },
+    {
+      "text": "Starship Flight 16 is targeted for Dec. 20, with Dec. 21 and 22 as backups.",
+      "level": "info",
+      "story": "starship"
+    }
+  ],
+  "highlights": [
+    {
+      "story": "epsteinlaw",
+      "text": "Congress overrides Trump's Epstein veto, 415-5 in the House and 98-1 in the Senate."
+    },
+    {
+      "story": "chiprally",
+      "text": "S&P 500 gains 3.19% and Nvidia jumps 11.75% as AI chips rebound."
+    },
+    {
+      "story": "lutnickhearing",
+      "text": "Lutnick blames Bessent and Greer in a combative Senate hearing over Nvidia chips and Megaspeed."
+    },
+    {
+      "story": "aifreeze",
+      "text": "Four states sue AI labs to halt training and release of new frontier models."
+    },
+    {
+      "story": "superbubbles",
+      "text": "A new 3D dust map finds 30 superbubbles and challenges the Radcliffe Wave."
+    }
+  ],
+  "stat": {
+    "label": "Epstein veto override, House",
+    "value": "415-5",
+    "note": "Senate followed 98-1; the bill became law without Trump's signature"
+  },
+  "markets": {
+    "asOf": "Thu Dec 17, 5:15 PM ET",
+    "wrap": "Stocks **surged Thursday** as AI-linked names bounced: the S&P 500 rose 3.19% to 7,196.60, the Nasdaq 4.14% and the Dow 2.21% (CNBC). Nvidia gained 11.75% as Lutnick testified, and Astera Labs, Arm and CoreWeave also climbed, though the cause is analysts' interpretation (CNBC). Micron beat estimates after the bell and guided to about $68 billion in revenue but fell more than 7% in extended trading (CNBC). The 10-year yield rose to 4.97% and WTI crude gained 3.46% to $80.64, while Bitcoin rose to $45,735.",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": "7,196.60",
+        "raw": 7196.6,
+        "change": "+3.19%",
+        "dir": "up",
+        "time": 1797545094,
+        "spark": [
+          7323.63,
+          7175.83,
+          6910.39,
+          7237.17,
+          7201.09,
+          7182.78,
+          7297.49,
+          7344.73,
+          7404.2,
+          7401.26,
+          7405.98,
+          7297.07,
+          7222.54,
+          7257.08,
+          7258.07,
+          7046.57,
+          7066.17,
+          6984.58,
+          6893.46,
+          6974.08,
+          7196.6
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "price": "48,973.79",
+        "raw": 48973.79,
+        "change": "+2.21%",
+        "dir": "up",
+        "time": 1797545098,
+        "spark": [
+          50198.17,
+          49097.06,
+          48147.33,
+          49595.31,
+          50018.7,
+          50182.95,
+          50774.94,
+          50823.73,
+          50935.33,
+          51257.32,
+          51156.87,
+          50760.79,
+          50420.61,
+          50738.8,
+          50735.17,
+          49148.59,
+          48993.88,
+          48499.55,
+          47713.51,
+          47916.42,
+          48973.79
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "price": "24,420.18",
+        "raw": 24420.176,
+        "change": "+4.14%",
+        "dir": "up",
+        "time": 1797545759,
+        "spark": [
+          24429.88,
+          23879.2,
+          22617.73,
+          24089.56,
+          23733.54,
+          23585.8,
+          24129.5,
+          24479.21,
+          24800.05,
+          24689.01,
+          24773.02,
+          24186.78,
+          23826.04,
+          24026.11,
+          24063.38,
+          23334.34,
+          23587.96,
+          23308.75,
+          23106.43,
+          23448.5,
+          24420.18
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "name": "10-yr Treasury",
+        "price": "4.97%",
+        "raw": 4.971,
+        "change": "+1.55%",
+        "dir": "up",
+        "time": 1797537595,
+        "spark": [
+          5.1,
+          5.07,
+          5.05,
+          4.91,
+          4.92,
+          4.9,
+          4.85,
+          4.94,
+          4.92,
+          5.05,
+          5.08,
+          5.08,
+          5.02,
+          5.0,
+          5.0,
+          4.94,
+          4.93,
+          4.88,
+          4.86,
+          4.84,
+          4.89,
+          4.97
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "price": "$80.64",
+        "raw": 80.64,
+        "change": "+3.46%",
+        "dir": "up",
+        "time": 1797544798,
+        "spark": [
+          86.01,
+          83.26,
+          83.21,
+          83.98,
+          80.17,
+          82.05,
+          83.68,
+          83.08,
+          82.4,
+          86.41,
+          86.99,
+          84.36,
+          83.15,
+          81.59,
+          82.29,
+          82.01,
+          81.91,
+          77.2,
+          77.52,
+          76.08,
+          78.34,
+          80.64
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "Bitcoin",
+        "price": "$45,735",
+        "raw": 45734.9,
+        "change": "+3.99%",
+        "dir": "up",
+        "time": 1797547517,
+        "spark": [
+          64893.95,
+          62987.27,
+          61901.82,
+          58798.98,
+          60094.09,
+          61161.91,
+          61210.98,
+          59747.77,
+          60378.2,
+          60494.71,
+          59866.37,
+          59321.42,
+          59959.48,
+          59535.66,
+          59621.58,
+          58867.99,
+          52760.89,
+          45358.29,
+          43018.34,
+          46408.95,
+          47403.43,
+          47297.52,
+          50420.13,
+          46876.63,
+          46930.45,
+          47602.06,
+          47585.77,
+          45696.64,
+          44234.39,
+          43988.54,
+          45734.9
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": "$137.77",
+        "raw": 137.77,
+        "change": "+11.75%",
+        "dir": "up",
+        "time": 1797541200,
+        "spark": [
+          150.96,
+          145.98,
+          125.53,
+          165.05,
+          155.38,
+          149.3,
+          150.49,
+          152.55,
+          156.67,
+          151.72,
+          150.57,
+          138.81,
+          130.87,
+          129.86,
+          132.82,
+          125.57,
+          127.53,
+          123.62,
+          119.22,
+          123.28,
+          137.77
+        ],
+        "note": "Rallied as Lutnick testified, with the AI chip complex rebounding (CNBC)."
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": "$328.73",
+        "raw": 328.73,
+        "change": "+0.66%",
+        "dir": "up",
+        "time": 1797541201,
+        "spark": [
+          352.45,
+          349.21,
+          342.56,
+          349.08,
+          354.07,
+          355.58,
+          358.54,
+          354.0,
+          351.19,
+          350.95,
+          346.85,
+          345.87,
+          349.46,
+          354.05,
+          352.27,
+          341.43,
+          338.65,
+          332.67,
+          327.68,
+          326.57,
+          328.73
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": "$439.20",
+        "raw": 439.2,
+        "change": "+4.00%",
+        "dir": "up",
+        "time": 1797541201,
+        "spark": [
+          508.29,
+          498.3,
+          484.52,
+          492.5,
+          496.13,
+          489.93,
+          492.85,
+          487.2,
+          475.46,
+          476.54,
+          467.11,
+          450.0,
+          458.57,
+          476.88,
+          457.89,
+          441.6,
+          439.91,
+          428.19,
+          422.28,
+          422.29,
+          439.2
+        ],
+        "note": "Rose with the broad AI and tech rebound (CNBC)."
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": "$279.92",
+        "raw": 279.92,
+        "change": "+5.23%",
+        "dir": "up",
+        "time": 1797541201,
+        "spark": [
+          282.44,
+          272.66,
+          265.29,
+          282.1,
+          279.05,
+          273.1,
+          274.96,
+          295.16,
+          299.98,
+          291.63,
+          291.71,
+          285.39,
+          287.75,
+          284.55,
+          282.54,
+          271.98,
+          268.85,
+          266.59,
+          262.57,
+          266.0,
+          279.92
+        ],
+        "note": "Rose with the broad AI and tech rebound (CNBC)."
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": "$376.03",
+        "raw": 376.03,
+        "change": "+3.43%",
+        "dir": "up",
+        "time": 1797541200,
+        "spark": [
+          383.72,
+          374.41,
+          345.82,
+          385.46,
+          384.68,
+          380.14,
+          400.0,
+          413.73,
+          424.46,
+          424.59,
+          424.76,
+          410.65,
+          368.12,
+          364.7,
+          349.02,
+          347.87,
+          349.17,
+          362.57,
+          366.18,
+          363.56,
+          376.03
+        ],
+        "note": "Rose as the Nasdaq gained more than 4% (CNBC)."
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": "$259.43",
+        "raw": 259.43,
+        "change": "+3.65%",
+        "dir": "up",
+        "time": 1797541201,
+        "spark": [
+          267.74,
+          257.37,
+          246.82,
+          255.39,
+          252.29,
+          244.43,
+          254.12,
+          258.74,
+          262.48,
+          262.47,
+          258.78,
+          254.52,
+          255.26,
+          259.43,
+          257.55,
+          249.89,
+          252.39,
+          253.28,
+          250.87,
+          250.29,
+          259.43
+        ],
+        "note": "Rose with the broad AI and tech rebound (CNBC)."
+      }
+    ]
+  },
+  "earnings": [
+    {
+      "symbol": "MSFT",
+      "date": "2027-01-27",
+      "when": ""
+    },
+    {
+      "symbol": "TSLA",
+      "date": "2027-01-27",
+      "when": ""
+    }
+  ],
+  "weather": {
+    "place": "Fremont, CA",
+    "tz": "America/Los_Angeles",
+    "current": {
+      "temp": 60.2,
+      "feels": 57.1,
+      "hum": 53,
+      "wind": 3.3,
+      "cond": "clear"
+    },
+    "days": [
+      {
+        "date": "2026-12-16",
+        "hi": 60,
+        "lo": 36,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-17",
+        "hi": 60,
+        "lo": 41,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-18",
+        "hi": 64,
+        "lo": 41,
+        "cond": "cloudy",
+        "pop": 1
+      },
+      {
+        "date": "2026-12-19",
+        "hi": 66,
+        "lo": 40,
+        "cond": "fog",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-20",
+        "hi": 62,
+        "lo": 49,
+        "cond": "rain",
+        "pop": 79
+      },
+      {
+        "date": "2026-12-21",
+        "hi": 51,
+        "lo": 43,
+        "cond": "rain",
+        "pop": 47
+      },
+      {
+        "date": "2026-12-22",
+        "hi": 52,
+        "lo": 40,
+        "cond": "drizzle",
+        "pop": 1
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "epsteinlaw",
+      "section": "politics",
+      "motif": "gavel",
+      "thread": "epstein-files",
+      "when": "Veto overridden",
+      "title": "Congress overrides Trump's veto of the second Epstein files bill",
+      "summary": "The House voted 415-5 and the Senate 98-1 on Thursday, making the bill law without Trump's signature as the Justice Department promises a court fight.",
+      "story": [
+        "Congress overrode President Trump's veto of the Epstein Files Transparency Act II on Thursday, Dec. 17. The House voted 415-5 and the Senate followed hours later with a 98-1 vote, so the bill became law without his signature (NBC News, The Hill, Fox News, Washington Examiner, NPR). Speaker Mike Johnson, who had criticized the bill, voted with the majority. Sen. Tommy Tuberville was the lone no vote in the Senate. Washington Examiner called it the first successful veto override of Trump's second term.",
+        "The law lets Epstein survivors, state attorneys general and members of Congress sue the Justice Department in federal court if it fails to disclose all covered documents (The Hill). Trump called the bill unconstitutional. Attorney General Todd Blanche and White House counsel Will Scharf wrote Congress on Dec. 15 that it was \"blatantly unconstitutional, several times over\" (Washington Examiner). Trump also argued Congress cannot force the department to share classified records with state prosecutors who lack clearances.",
+        "Republicans were split in public. Sens. Ted Cruz and Josh Hawley voted to override, and Gov. Ron DeSantis called the override appropriate (Washington Examiner). Sen. Tom Cotton said he strongly disagreed with the veto (The Hill). Rep. Thomas Massie said Trump is \"afraid of these files.\" Democratic leader Hakeem Jeffries called the vote a \"big lesson\" for Trump and said bipartisan pushback will shape the next Congress (The Hill).",
+        "Litigation is next. Blanche said he does not know what the department would challenge because nobody had sued yet, and an Epstein survivor then filed suit in federal court in Washington minutes after the Senate vote (Washington Examiner)."
+      ],
+      "flag": "Outlets differ on small details: most report five House Republicans voting no, Fox News reported fewer in one account, and Axios dated the House vote a day earlier than other outlets. This story uses the 415-5 tally and Thursday date reported by most outlets.",
+      "facts": [
+        "The House vote was 415-5 on Dec. 17, per NBC News and The Hill.",
+        "The Senate vote was 98-1, with Tuberville the only no, per Fox News.",
+        "The bill became law without Trump's signature after the override.",
+        "Survivors, state attorneys general and members of Congress can sue the Justice Department under the law.",
+        "Blanche and Scharf's Dec. 15 letter called the bill unconstitutional, per Washington Examiner."
+      ],
+      "left": "Democrats say the override shows the veto was about protecting the powerful, not the Constitution. They point to survivors' right to sue and to the 415-5 margin as proof that transparency is not partisan. Rep. Ro Khanna called it the end of the Trump era, and Jeffries said Trump should expect more bipartisan resistance once Democrats take the House. The left argues that executive claims of privilege should not shield records about a sex-trafficking network.",
+      "right": "Conservative critics argue the law reaches into core executive powers. Letting state prosecutors without clearances reach classified records, and dictating which privileges the department may claim, raises real separation-of-powers questions that courts should settle. Some also worry about victim and witness privacy. Even so, Republicans such as Cruz and Hawley said voters want the files out, and the department has already released millions of pages, so the fight now moves to what remains withheld.",
+      "next": "Watch the first federal court filings in Washington and the Justice Department's response. No hearing date has been reported.",
+      "src": [
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/house/6287646-house-overrides-trump-veto-epstein-files-bill/"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/justice/4838679/can-trump-block-release-more-epstein-files-veto-override/"
+        ]
+      ]
+    },
+    {
+      "id": "lutnickhearing",
+      "section": "politics",
+      "motif": "scales",
+      "thread": "nvidia-huang-probe",
+      "when": "Senate grilling",
+      "title": "Lutnick blames the 'trade team' in a combative Senate hearing on Nvidia chips and Megaspeed",
+      "summary": "The Commerce secretary told Senate Banking that Bessent was wrong to blame him, while Republicans and Democrats both pressed him on chips reaching China.",
+      "story": [
+        "Commerce Secretary Howard Lutnick testified for a little over three hours before the Senate Banking Committee on Thursday, Dec. 17. Senators asked why Commerce took so long to blacklist Megaspeed, a Singapore firm accused of moving Nvidia chips to China (CNBC, The Hill, Fox News). Lutnick said Treasury Secretary Scott Bessent was wrong to blame Commerce. He repeatedly pointed to a \"trade team\" that included Bessent and U.S. Trade Representative Jamieson Greer (CNBC).",
+        "Sen. Elizabeth Warren asked why the rule came out only three weeks ago, after the scandal broke, and whether Lutnick was calling Bessent a liar. He said no, only that Bessent was wrong (The Hill). Sen. John Kennedy, a Republican, rejected Lutnick's claim that Nvidia's internal no-sell list and the government blacklist amount to the same thing (CNBC). Kennedy had earlier threatened to strip Lutnick of export control authority, and at least three senators including Thom Tillis have called for his resignation (Washington Examiner).",
+        "Lutnick said he expected Alice Huang, a former Megaspeed executive, to be indicted. Attorney General Todd Blanche said he was unaware of any pending charges, which contradicted Lutnick's testimony (CNBC). Lutnick said he did not think Nvidia CEO Jensen Huang should be indicted but was open to an investigation. He also said Nvidia could face civil liability if it sold to customers that failed its know-your-customer checks.",
+        "Lutnick said Nvidia put Megaspeed on its no-sell list in June 2025. Nvidia's Teter told House committees it happened in October 2025 (CNBC). Committee chair Tim Scott said he would seek testimony from Bessent and Greer and plans legislation to tighten export controls against smuggling (Washington Examiner, The Hill). Trump still backs Lutnick."
+      ],
+      "flag": "Lutnick's account of when Nvidia listed Megaspeed (June 2025) conflicts with Nvidia testimony reported by CNBC (October 2025). His indictment prediction for Alice Huang is not confirmed by the Justice Department.",
+      "facts": [
+        "The hearing was Dec. 17 before Senate Banking and ran a little over three hours.",
+        "Lutnick said Bessent was wrong to blame him, per The Hill.",
+        "Blanche said he knew of no pending charges against Alice Huang, per CNBC.",
+        "At least three senators, including Tillis, have called on Lutnick to resign, per Washington Examiner.",
+        "Tim Scott plans to seek testimony from Bessent and Greer."
+      ],
+      "left": "Democrats like Warren frame this as a conflict-of-interest and competence failure. Lutnick's closeness to Nvidia's CEO, they say, let chips reach firms tied to China while he blamed colleagues. They want sworn testimony from Bessent and Greer and a public accounting of who approved what. The left also notes that the administration loosened chip sales to China while claiming toughness.",
+      "right": "Republican senators are angrier than usual at one of their own administration's officials. National Review framed Lutnick's blame-shifting as the problem, and Kennedy called the volume of chips reaching China massive. The conservative case is that export controls are a national-security tool, so a Cabinet secretary who cannot explain delays should lose authority or his job. Lutnick says he tightened rules that the Biden administration left loose.",
+      "next": "Tim Scott wants Bessent and Greer to appear, with no date set. Watch for any Justice Department action on Megaspeed executives.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/technology/6289067-lutnick-senate-chip-exports-hearing/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/lutnick-faces-senate-grilling-over-nvidia-chip-exports-a-full-basket-excuses"
+        ],
+        [
+          "National Review",
+          "R",
+          "https://www.nationalreview.com/news/lutnick-shifts-blame-to-other-agency-heads-in-the-face-of-republican-grilling-on-nvidia-scandal"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/senate/4838174/scott-bessent-jamieson-greer-requested-appear-banking-committee/"
+        ]
+      ]
+    },
+    {
+      "id": "ndaa",
+      "section": "politics",
+      "motif": "capitol",
+      "thread": "iran-war",
+      "when": "Defense bill",
+      "title": "House rejects the defense bill a third time as Iran limits split Congress",
+      "summary": "A fast-track vote failed 216-205 on Wednesday night, and Johnson has until Jan. 3 to save a 65-year streak of annual defense bills.",
+      "story": [
+        "The House rejected the National Defense Authorization Act for a third time on Wednesday night, 216-205, under a fast-track process that needs two-thirds support (The Hill, Fox News). Four Democrats voted yes and 15 Republicans voted no. Conservative rebels had already blocked a procedural rule twice. The $1.15 trillion bill is the main vehicle for troop pay and Pentagon policy.",
+        "The dispute is over Iran. Speaker Mike Johnson blamed Democrats, saying they want to tie the commander in chief's hands. Minority Leader Hakeem Jeffries said Democrats will not support the bill without tough Iran war restrictions (The Hill). The bill would require the Pentagon to detail the costs of the conflict but would not limit operations. Trump has threatened a veto if Congress restricts operations against Iran.",
+        "Senate talks on a package with Iran limits and extra funding fizzled, per The Hill. Senate Armed Services ranking member Jack Reed has talked about waiting until Democrats take control in January, and Rep. Adam Smith said he would back a \"skinny\" bill with pay raises and construction (The Hill). The House added a voting day the week of Christmas.",
+        "Congress has passed an NDAA every year for 65 years. Any unfinished bill dies on Jan. 3, when the new Congress begins (Fox News, The Hill)."
+      ],
+      "facts": [
+        "The Wednesday vote was 216-205, per The Hill.",
+        "Four Democrats voted yes and 15 Republicans voted no.",
+        "The bill is priced at $1.15 trillion.",
+        "Johnson has until Jan. 3 to revive it.",
+        "Trump has threatened to veto Iran restrictions, per The Hill."
+      ],
+      "left": "Democrats argue Congress has not authorized the Iran war and should not hand over a $1.15 trillion bill with no limits. They say war powers language is the minimum oversight owed to voters and troops, and they point to the 15 GOP defectors as proof the bill has no clean majority. The left would rather wait for January than pass a blank check.",
+      "right": "Conservatives say tying commanders' hands in an active conflict endangers troops and emboldens Tehran. Many Republicans argue a pay raise for service members should not be hostage to Iran amendments. The failure is partly intra-party, since 15 Republicans voted no. The right's answer is a narrower bill that passes now.",
+      "next": "The House returns the week of Christmas, and Jan. 3 is the hard deadline.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/defense/6289469-house-rejects-ndaa-three-times"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/1-15t-pentagon-bill-jeopardy-house-senate-dig"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/house/6288545-house-scheduled-monday-vote/"
+        ]
+      ]
+    },
+    {
+      "id": "newsomclemency",
+      "section": "local",
+      "motif": "scales",
+      "thread": "ca-death-row",
+      "when": "Friday deadline",
+      "title": "Newsom's death row commutations are one court vote short, with filings due Friday at noon",
+      "summary": "Three California justices backed Newsom's request and two opposed, short of the four he needs for 382 cases.",
+      "story": [
+        "The California Supreme Court is one vote short of authorizing Gov. Gavin Newsom's plan to commute death sentences, per a letter from Chief Justice Patricia Guerrero reported by the San Francisco Chronicle and CalMatters. Three justices voted to issue a recommendation and two voted against. The state constitution requires four justices to concur for people twice convicted of felonies, which covers 382 of the condemned. Newsom's office said the court has \"NOT issued a final decision.\"",
+        "The court invited Newsom and amici to file more material by noon Friday, Dec. 18 (Chronicle, CalMatters). Newsom can commute the other 166 sentences without court approval. His term ends in early January, and he wants the commutations done before he leaves.",
+        "The bench is short. Only five justices heard the case because Justice Kelli Evans recused, and one seat is vacant. Newsom nominated former state Senate leader Darrell Steinberg, with a confirmation hearing set for Dec. 28 (SF Chronicle, CalMatters). Some analysts say a seated Steinberg could supply the fourth vote. A CalMatters headline says \"everyone has egg on their face.\" The Chronicle reported that the court keeps individual votes on commutations secret.",
+        "Opponents note that California voters have repeatedly rejected abolishing the death penalty (Fox News). Prosecutors have also asked the court to halt the commutations (CalMatters)."
+      ],
+      "flag": "Individual justices' votes are secret, so which justices voted which way is unreported. Whether Steinberg could be seated in time to vote is unclear.",
+      "facts": [
+        "Three justices voted yes and two no, per Chief Justice Guerrero's letter.",
+        "382 of 548 condemned people need four concurring votes.",
+        "Filings are due at noon Friday, Dec. 18.",
+        "Steinberg's confirmation hearing is set for Dec. 28.",
+        "Newsom can commute the other 166 sentences on his own."
+      ],
+      "left": "Supporters call the commutations an act of mercy and argue the death penalty falls hardest on poor defendants and people of color. They argue Newsom is using clear constitutional authority and that the court should not let a procedural vote count block it. The left also sees urgency, because a new governor could undo the plan.",
+      "right": "Critics say Newsom is overriding voters, who have repeatedly rejected abolishing the death penalty (Fox News). Prosecutors argue that mass clemency for hundreds of murderers is an abuse of power, and that the court's required review exists to prevent exactly this. Many on the right see the stalled vote as the constitution working as designed.",
+      "next": "Watch for filings by noon Friday, Dec. 18, and Steinberg's confirmation hearing on Dec. 28.",
+      "src": [
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/newsom-death-penalty-court-22581358.php"
+        ],
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/justice/2026/12/death-penalty-commutations-supreme-court/"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12114197/california-supreme-court-considers-newsoms-move-to-clear-death-row"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/newsoms-bid-empty-californias-death-row-collides-voters-repeated-rejection-abolition"
+        ]
+      ]
+    },
+    {
+      "id": "icewarrants",
+      "section": "local",
+      "motif": "shield",
+      "thread": "ice-bay-area",
+      "when": "Federal court",
+      "title": "ICE officers testify they made Bay Area arrests before warrants were signed",
+      "summary": "A federal judge in San Francisco heard that agents sought supervisor sign-off by heart emoji, and the field office head said arrests came before warrants.",
+      "story": [
+        "Immigration officers testified in San Francisco federal court this week that they regularly arrested Bay Area immigrants without the required warrant (KQED, SF Chronicle). Two agents testified Monday. They described sending a picture of a driver's identification card to a Microsoft Teams chat, where a supervisor's heart emoji signaled they could arrest. Acting San Francisco field office director Julio Hernandez testified Wednesday.",
+        "Hernandez said arrests in one man's case happened about two minutes before supervisors signed the warrants (KQED). He said he does not know exactly how officers pick which vehicles to run. U.S. District Judge Vince Chhabria called the hearing in a case brought by five Latino men detained during vehicle stops. He wrote that ICE's recordkeeping raised the possibility of arresting people and then creating paperwork after the fact.",
+        "The agents denied targeting people by race. Each of four asked said no when asked whether they targeted \"brown people.\" The Chronicle has also reported that ICE used California DMV registration data to trigger arrests, and Alameda County groups logged more than 30 arrests in November, seven of them Fremont residents (KQED).",
+        "Both sides will file closing briefs, the petitioners by Jan. 29 and the government by Feb. 5. Chhabria will then decide whether the arrests were lawful."
+      ],
+      "blindspot": "Covered mainly by Bay Area outlets that lean left; I found no right-leaning coverage of the testimony.",
+      "facts": [
+        "Agents testified Monday and Hernandez on Wednesday.",
+        "Arrests occurred about two minutes before warrants were signed in one case, per Hernandez.",
+        "Judge Vince Chhabria is presiding.",
+        "Petitioners' briefs are due Jan. 29 and the government's Feb. 5.",
+        "Agents denied targeting people by race."
+      ],
+      "left": "Civil rights groups say the testimony shows a pattern of arrest first, paperwork later, with supervisors approving by emoji. They argue warrantless vehicle stops violate the Fourth Amendment. The left wants Chhabria to bar the practice and require records.",
+      "right": "Supporters of enforcement say officers act on known targets. They note the agents denied profiling, that the same judge has not yet ruled, and that federal law gives ICE broad arrest authority. Many on the right argue sanctuary policies are what force more street arrests.",
+      "next": "Closing briefs are due Jan. 29 and Feb. 5, then Chhabria rules.",
+      "src": [
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12114471/san-francisco-ice-director-admits-officers-conducted-warrantless-arrests"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/ice-bay-area-arrests-22580776.php"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12114099/san-francisco-ice-chief-to-testify-in-federal-court-over-alleged-illegal-arrests"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12113167/ice-is-using-dmv-records-to-trigger-bay-area-arrests"
+        ]
+      ]
+    },
+    {
+      "id": "holidaytruce",
+      "section": "world",
+      "motif": "globe",
+      "thread": "ukraine-us-rift",
+      "when": "Holiday truce",
+      "title": "Russia confirms three holiday ceasefires as the largest prisoner swap of the war proceeds",
+      "summary": "Trump says Putin agreed to add Dec. 24-26, making nine truce days, while talks on a lasting deal stay stuck.",
+      "story": [
+        "President Trump said on Dec. 14 that Vladimir Putin agreed to add a Christmas pause to two other holiday ceasefires, for nine days in total (Axios, The Hill). Fox News reports Russia's Defense Ministry confirmed it will halt fighting from 12:01 Moscow time on Dec. 24 until 12:01 on Dec. 26. The others run Dec. 31 to Jan. 2 and Jan. 6 to 8. Russia says the truce covers the front lines and long-range strikes.",
+        "Trump also announced a prisoner exchange of 3,404 people, 1,702 from each side. The Hill reports 2,004 prisoners have come home so far, with another 1,400 to follow by year end, which would be the largest swap of the war. Trump thanked Putin, Zelensky and the envoys involved.",
+        "Skepticism is high. German Chancellor Friedrich Merz said a Western Christmas pause is not enough and warned Putin would find excuses to avoid real talks. Jared Kushner acknowledged a lasting peace remains elusive. At the G20 in Miami, Trump said he believes Putin wants a deal but not Zelensky (The Hill). Zelensky replied that he would step down and skip elections if Putin ends the war and Kyiv gets security guarantees (Fox News).",
+        "The sides remain deadlocked on territory, Ukrainian sovereignty and postwar security guarantees."
+      ],
+      "blindspot": "I found no left-leaning outlet coverage of this specific truce announcement in my searches; the sources are center and right.",
+      "facts": [
+        "Trump announced the nine-day total on Dec. 14, per Axios.",
+        "Russia's Defense Ministry says the Dec. 24-26 pause covers front lines and long-range strikes.",
+        "A prisoner swap totaling 3,404 people was announced.",
+        "Merz said a Christmas pause is not enough.",
+        "Zelensky offered to step down if Putin ends the war and security guarantees are in place."
+      ],
+      "left": "Progressives welcome any pause and prisoner return but warn that Trump is pressing Kyiv harder than Moscow, citing his remarks that Zelensky is the obstacle. They argue a truce without security guarantees rewards Russia's strategy of delay.",
+      "right": "Conservatives credit Trump's personal diplomacy for the swap and the longest holiday pause since 2022. They argue earlier approaches produced no deals and that Europe should carry more of the burden. Skeptics on the right say Putin's pauses give Russia a rest and that sanctions leverage matters more.",
+      "next": "The first pause starts Dec. 24. Watch whether both sides observe it and whether the remaining 1,400 prisoners are returned by year end.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election"
+        ]
+      ]
+    },
+    {
+      "id": "claimsfed",
+      "section": "economy",
+      "motif": "coins",
+      "thread": "fed-hikes",
+      "when": "Jobs and Fed",
+      "title": "Jobless claims drop to 181,000 as states battle cyberattacks, and the Fed signals more hikes",
+      "summary": "Claims tied the lowest since 1969, but outages at state systems may distort the count while the Fed plans two more hikes in 2027.",
+      "story": [
+        "First-time jobless claims fell to a seasonally adjusted 181,000 in the week ended Dec. 12, below the 195,000 forecast and tied for the lowest reading since 1969 (Bloomberg, CNBC). Bloomberg notes the drop followed cyberattacks that pushed several states to take unemployment systems offline, which disrupted applications and payments. Reports say at least 17 states were hit and the Labor Department opened a criminal investigation (Axios, Bloomberg).",
+        "Retail sales were flat in November because falling gas prices masked broader spending. Sales excluding autos and gas rose 0.7% (Bloomberg, Axios).",
+        "The Federal Reserve raised rates a quarter point on Dec. 9, and the median projection shows two more quarter-point hikes in 2027, one more than in September (CNBC, Fox Business). Chair Kevin Warsh said inflation is elevated and that independent does not mean isolated, a reply to Trump's calls for cuts. The Fed's preferred inflation gauge, PCE, ran 3.8% over the year to October (CNBC). Fed official John Williams has said more tightening is needed (Bloomberg).",
+        "The 10-year Treasury yield stood at 4.97% on Thursday, up 1.55% on the day, per market data."
+      ],
+      "flag": "Bloomberg links the low claims to state cyberattacks, but no source says how much of the drop they explain.",
+      "facts": [
+        "Claims were 181,000 for the week ended Dec. 12 versus 195,000 expected.",
+        "The prior week's figure was 193,000, per Bloomberg.",
+        "Retail sales were flat in November, and ex-autos-and-gas sales rose 0.7%.",
+        "The Fed hiked a quarter point on Dec. 9.",
+        "The Fed's median projection shows two more hikes in 2027, per CNBC."
+      ],
+      "left": "Progressive economists say a low claims number can hide a squeezed workforce. Real wages are falling and rate hikes raise costs for borrowers and small business, while the Fed is tightening against presidential wishes. They want attention on affordability, not a record low in a data series disrupted by outages.",
+      "right": "Conservatives point to the 181,000 as evidence of a strong labor market and say the Fed is right to fight inflation near 3.8%. Many on the right blame deficit spending and war costs for prices but defend Warsh's independence. Others, closer to Trump, argue the hikes are choking growth.",
+      "next": "Watch next Thursday's claims report and whether the states' systems come back online.",
+      "src": [
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-17/us-jobless-claims-drop-to-181-000-amid-state-cyberattack-fallout"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/10/payroll-delays-states-cyber-incident"
+        ]
+      ]
+    },
+    {
+      "id": "chiprally",
+      "section": "stocks",
+      "motif": "chart",
+      "thread": "ai-trade-selloff",
+      "when": "Chip rebound",
+      "title": "Stocks surge as Nvidia jumps nearly 12%, while Micron slips after a blowout quarter",
+      "summary": "The S&P 500 gained 3.19% and the Nasdaq 4.14% as AI-linked stocks rebounded during Lutnick's testimony.",
+      "story": [
+        "U.S. stocks rallied hard on Thursday. The S&P 500 rose 3.19% to 7,196.60, the Nasdaq gained 4.14% to 24,420.18 and the Dow added 1,057 points, or 2.21%, to 48,973.79 (CNBC). Nvidia rose 11.75% to $137.77 after closing Wednesday at $123.62, its lowest close since May 2025 (CNBC). It is still down roughly 29% for the year.",
+        "AI infrastructure names bounced in sync. CNBC reported gains of 13% for Astera Labs, 12% for Arm, 11% for Bloom Energy, 9% for Nebius and 8% for CoreWeave. Wolfspeed jumped about 37% on a $600 million collaboration with Micron on 300mm silicon carbide packaging. CNBC's Jim Cramer tied Nvidia's move to Lutnick's testimony and to recent Trump and Bessent comments on chip exports, which he read as a change in tone.",
+        "Options activity spiked. Nvidia option volume ran about 50% above its 30-day average, with $1.1 billion of the $1.6 billion in premium tied to calls, per Cboe data cited by CNBC.",
+        "After the close, Micron beat estimates. Adjusted earnings were $39.93 a share on $63.61 billion in revenue, against expectations of $38.34 and $62.12 billion, and it guided to about $68 billion next quarter. Gross margin reached 86.7% and the buyback grew by $36 billion. The stock still fell more than 7% in extended trading (CNBC). The 10-year yield rose to 4.97% and WTI crude gained 3.46% to $80.64."
+      ],
+      "flag": "The cause of Thursday's rally is Cramer's and analysts' interpretation, not confirmed. Intraday Nvidia gains varied by report time; the 11.75% close is from live market data.",
+      "facts": [
+        "The S&P 500 closed at 7,196.60, up 3.19%.",
+        "The Nasdaq closed at 24,420.18, up 4.14%.",
+        "Nvidia closed at $137.77, up 11.75%.",
+        "Micron guided to about $68 billion in fiscal Q2 revenue.",
+        "Micron fell more than 7% after hours despite beating estimates."
+      ],
+      "why": "A rebound this sharp shows how much the market's direction rides on AI chip names and on Washington's China policy. A beat-and-fall from Micron suggests expectations are already very high.",
+      "next": "Micron's reaction in Friday trading. Watch whether Nvidia holds Thursday's gain as more Banking Committee testimony is sought.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+        ]
+      ]
+    },
+    {
+      "id": "starship",
+      "section": "engineering",
+      "motif": "rocket",
+      "when": "Flight 16",
+      "title": "Starship Flight 16 targets Dec. 20 with 24 Starlink V3 satellites",
+      "summary": "SpaceX will fly its first Starship from Florida's Space Coast, with Dec. 21 and 22 as backups.",
+      "story": [
+        "SpaceX is targeting Dec. 20 for Starship Flight 16, with Dec. 21 and 22 as backup dates. If it misses Dec. 22 it stands down until Jan. 4 (Space.com). The flight aims to deploy 24 Starlink V3 satellites into low Earth orbit. Flights 14 and 15 each released 26.",
+        "A Super Heavy booster was shipped to Florida and test-fired ahead of the first Starship launch from the Space Coast, per Space.com. The flight follows a booster failure in May and an FAA clearance in July to fly again (TechCrunch).",
+        "Starship has already shown it can deploy satellites on an orbital flight (Space.com). Real V3 payloads would move it from a test vehicle toward a working launch service.",
+        "SpaceX has said some of the satellites carry heat shield cameras. Data from them informs how reusable the upper stage can be."
+      ],
+      "facts": [
+        "Flight 16 targets Dec. 20, with Dec. 21 and 22 as backups.",
+        "If it misses Dec. 22, SpaceX stands down until Jan. 4.",
+        "The payload is 24 Starlink V3 satellites.",
+        "Flights 14 and 15 each deployed 26 satellites.",
+        "It is the first Starship launch from Florida's Space Coast, per Space.com."
+      ],
+      "why": "Deploying real Starlink V3 satellites turns Starship from a test vehicle into a launch service, and heat shield data is the key unknown for full reuse.",
+      "next": "Launch is targeted for Dec. 20, with backups Dec. 21 and 22.",
+      "src": [
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos"
+        ],
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/space-exploration/launches-spacecraft/wow-watch-spacexs-starship-megarocket-deploy-satellites-into-orbit-for-1st-time-ever-photos-video"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/07/13/spacex-cleared-to-fly-starship-again-after-booster-failure-in-may/"
+        ]
+      ]
+    },
+    {
+      "id": "dcflex",
+      "section": "engineering",
+      "motif": "pylon",
+      "when": "Grid flexibility",
+      "title": "Flexible data centers aim to cut power use 20% on demand to speed grid hookups",
+      "summary": "Aurora, a planned 96 MW Virginia site, would throttle demand when the grid is stressed.",
+      "story": [
+        "Aurora is a planned 96 MW data center in Virginia that would cut its electricity demand about 20% when Dominion or PJM signal grid stress, per IEEE Spectrum. The aim is to connect faster in places where the grid has no spare capacity.",
+        "An industry alliance of tech giants says flexibility could free room for about 100 GW of new data centers (Axios). OpenAI pledged to cut demand by up to 1 GW at campuses it develops.",
+        "Earlier analysis found that modest curtailment could unlock many gigawatts of existing capacity (TechCrunch). MIT Technology Review has reported on how flexible loads can come online sooner.",
+        "Experts caution that new generation is still needed, and regulators must approve how flexible loads are priced and enforced."
+      ],
+      "facts": [
+        "Aurora is a planned 96 MW Virginia data center.",
+        "It would cut demand about 20% on grid signals.",
+        "The alliance claims flexibility could allow 100 GW more data centers.",
+        "OpenAI pledged to cut demand by up to 1 GW at campuses it develops.",
+        "Experts say new generation is still needed."
+      ],
+      "why": "Power, not chips, is increasingly the limit on AI buildout. Letting data centers act like a controllable load could shorten interconnection waits, if regulators allow it.",
+      "next": "Watch for utility and PJM rules on flexible-load interconnection in 2027.",
+      "src": [
+        [
+          "IEEE Spectrum",
+          "C",
+          "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/09/16/tech-giants-launch-flexible-power-coalition-data-centers"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2025/02/13/data-center-tweaks-could-unlock-76-gw-of-new-power-capacity-in-the-u-s/"
+        ],
+        [
+          "MIT Technology Review",
+          "C",
+          "https://www.technologyreview.com/2026/06/16/1138591/data-center-online-quickly-electric-grid-flex/"
+        ]
+      ]
+    },
+    {
+      "id": "superbubbles",
+      "section": "science",
+      "motif": "planet",
+      "when": "Milky Way map",
+      "title": "A 3D dust map suggests the Milky Way is full of superbubbles and the Radcliffe Wave is not one wave",
+      "summary": "A Nature paper reports 30 superbubbles breaking through the galactic disk, challenging a 2024 oscillating-wave picture.",
+      "story": [
+        "A paper in Nature published Dec. 9, led by Tao Wang, argues that the Milky Way's interstellar medium is dominated by open superbubbles. It reports a census of 30 superbubbles breaking through the galactic disk (Nature). The authors used a high-precision 3D dust extinction map built from Gaia and LAMOST data.",
+        "Superbubbles form when tens or hundreds of dying stars explode within a few tens of millions of years of one another. Nature's news story describes the map as the largest collection of its kind (Nature).",
+        "The authors say the Radcliffe Wave, a long gas structure near the Sun, is not a single galaxy-scale oscillation but a projection of several superbubbles. That runs against a 2024 Nature paper titled \"The Radcliffe Wave is oscillating.\"",
+        "The dust map and a Python package called dustmaps3d are available to other researchers, so the claim can be tested."
+      ],
+      "flag": "The disagreement with the 2024 paper is inferred from titles and abstracts, not a full-text comparison.",
+      "facts": [
+        "The paper was published in Nature on Dec. 9, 2026.",
+        "It reports a census of 30 superbubbles.",
+        "The map is built from Gaia and LAMOST data.",
+        "The authors call the Radcliffe Wave a composite, not a coherent oscillation.",
+        "A 2024 Nature paper argued the wave is oscillating."
+      ],
+      "why": "How gas is arranged and stirred shapes where stars form. If the Radcliffe Wave is a composite, models of galactic structure and star formation need revising.",
+      "next": "Watch for rebuttals or independent tests using the open dust map.",
+      "src": [
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11364-z"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/d41586-026-03997-x"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-024-07127-3"
+        ]
+      ]
+    },
+    {
+      "id": "supercond",
+      "section": "science",
+      "motif": "atom",
+      "when": "Superconductor claim",
+      "title": "Three Nature papers report superconductivity near 270 K, but only at extreme pressure",
+      "summary": "A lanthanum-scandium hydride shows onset temperatures near room temperature at pressures of 187 to 276 gigapascals.",
+      "story": [
+        "Nature published three papers on Dec. 16 reporting superconductivity at onset temperatures near 270 K in a lanthanum-scandium hydride (La-Sc-H) (Nature). The pressures needed are 187 to 276 gigapascals, produced in diamond-anvil cells.",
+        "That puts the transition near 0 degrees Celsius. Nature's news coverage says the material has no practical use at those pressures.",
+        "Replication is disputed. A third group reportedly saw no transition above 250 K. Hydride superconductivity claims have been contested before, and independent confirmation is the key test.",
+        "Researchers see the work as a test of theory that hydrides can approach ambient temperatures. Devices would need much lower pressure."
+      ],
+      "flag": "Replication is disputed: a third group reportedly saw no transition above 250 K.",
+      "facts": [
+        "Three Nature papers appeared on Dec. 16, 2026.",
+        "Onset temperatures reach about 270 K at 187 to 276 GPa.",
+        "The material is La-Sc-H, made at diamond-anvil pressures.",
+        "Nature news says it has no practical use at those pressures.",
+        "A third group reportedly saw no transition above 250 K."
+      ],
+      "why": "Superconductivity near room temperature, even at huge pressure, tests theory that hydrides can approach ambient temperatures. Practical devices would need much lower pressure.",
+      "next": "Watch for independent replication attempts and any lower-pressure variants.",
+      "src": [
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/d41586-026-04102-y"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11367-w"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11437-z"
+        ]
+      ]
+    },
+    {
+      "id": "aifreeze",
+      "section": "ai",
+      "motif": "shield",
+      "thread": "ai-pacing",
+      "when": "State lawsuit",
+      "title": "Four states sue AI labs to halt training and release of new frontier models",
+      "summary": "Rhode Island, Kentucky, New Mexico and New Hampshire seek an injunction until models are independently verified as safe.",
+      "story": [
+        "Four state attorneys general sued leading AI developers on Dec. 16 in U.S. District Court for the District of Rhode Island (Axios, CNBC, TechCrunch). The states are Rhode Island, Kentucky, New Mexico and New Hampshire. The defendants include Anthropic, OpenAI, Meta, SpaceX and Alphabet, and the complaint also names Chinese firms such as Alibaba and DeepSeek, per reports.",
+        "They filed a preliminary injunction motion that would bar U.S. companies from training or releasing cutting-edge models until they show the systems are safe. They also ask for court-appointed monitors and mandatory incident disclosure. The suit seeks no money and spares commonly used commercial models (CNBC, TechCrunch).",
+        "The states rely on old doctrines, including public nuisance, negligence and strict liability for abnormally dangerous activity, plus the children's privacy law COPPA, instead of new statutes (TechCrunch). New Mexico's attorney general said states cannot wait for Congress to act (CNBC).",
+        "Anthropic said it disagrees with the claims but supports strong oversight. OpenAI said Congress must pass frontier safety legislation and proposed a dedicated federal regulator (CNBC, Axios). Anthropic already said on Nov. 30 it would delay pretraining of its next model until at least January. TechCrunch separately reported that former researchers allege OpenAI and Anthropic bent safety standards to stay competitive."
+      ],
+      "flag": "Reports differ on whether the suit was filed Tuesday or Wednesday; most say Wednesday, Dec. 16. The claims are allegations and no court has ruled.",
+      "facts": [
+        "The suit was filed in the District of Rhode Island by four states.",
+        "It seeks a preliminary injunction on training and release of high-risk models.",
+        "It asks for court-appointed safety monitors and incident disclosure.",
+        "It seeks no financial penalties, per CNBC and TechCrunch.",
+        "Anthropic and OpenAI both called for federal action."
+      ],
+      "why": "This is the first test of whether courts can slow frontier AI using old tort law. A ruling could set a template, or show the limits of state power over interstate technology.",
+      "next": "Watch for the companies' responses and a hearing on the injunction motion. No date has been reported.",
+      "left": "Progressives say states must act because Congress has not, and that labs themselves admit the risks. They argue public nuisance and dangerous-activity law exist precisely for new hazards, and that waiting for federal rules invites a disaster. The left also notes the labs' own calls for pacing.",
+      "right": "Conservatives say attorneys general and judges are unelected regulators using stretched legal theories, and that a state patchwork would hand the lead to China. They argue Congress should set any rules, and that an injunction on U.S. labs but not on Beijing's would be self-defeating. Some on the right still share the safety worries.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+        ]
+      ]
+    },
+    {
+      "id": "titanium",
+      "section": "ai",
+      "motif": "chip",
+      "when": "Cyber model",
+      "title": "Google's Gemini Titanium cyber model stays limited to vetted partners",
+      "summary": "The model finds and patches software flaws, and more than 300 cryptographers urge Google to lift the limits.",
+      "story": [
+        "Google launched Gemini Titanium on Dec. 16, a cybersecurity-focused model that it will not release generally (CNBC, TechCrunch). Direct access is limited to a small group of partners in a new \"Fairwind Beacon\" tier with stricter vetting. DeepMind executives told CNBC there are no plans to launch it as the mainstream Gemini model.",
+        "The model finds software vulnerabilities, tests whether they can be exploited and writes patches. Wiz, now owned by Google, reportedly used it to find flaws in 10 hours that Google's general model missed after more than 400 hours. In a separate 48-hour test, five researchers or groups reportedly found more than 100 zero-day vulnerabilities in critical systems (CNBC).",
+        "Wider enterprise access will come through products built on it, including Wiz's Red Agent, now in private preview. Google says it has deliberately kept some of its strongest hacking capabilities out of public Gemini models.",
+        "More than 300 cryptography researchers, including Bruce Schneier, signed an open letter urging the companies to lift the limits (CNBC, TechCrunch). Google has offered versions of Gemini 4 to the U.K. AI Security Institute and the U.S. Center for AI Standards and Innovation."
+      ],
+      "flag": "The performance claims come from Google and Wiz and have not been independently benchmarked.",
+      "facts": [
+        "Titanium launched Dec. 16, 2026.",
+        "Access is limited to partners in a new Beacon tier.",
+        "Wiz's Red Agent is in private preview.",
+        "Wiz reportedly found flaws in 10 hours that a general model missed in 400+ hours.",
+        "More than 300 cryptographers signed an open letter urging looser limits."
+      ],
+      "why": "Labs are starting to withhold their strongest capabilities because of misuse risk. The open letter shows the cost: defenders outside the partner list lose access to the same tools attackers may eventually build.",
+      "next": "Watch for independent evaluations and whether other labs adopt similar tiered access.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        ]
+      ]
+    },
+    {
+      "id": "aivoice",
+      "section": "ai",
+      "motif": "mouse",
+      "when": "Model releases",
+      "title": "Claude, Mistral and Meta ship voice and open-weight models in the same week",
+      "summary": "Anthropic expands Claude voice, Mistral releases two open models and Meta adds a realtime speech model.",
+      "story": [
+        "Anthropic expanded Claude's voice features on Dec. 17. Users can now dictate in 60 languages, use voice mode in 50 languages and try Live Translate in beta (TechCrunch). The voice tools can trigger tasks and write emails.",
+        "Mistral released two open-weight models, Mistral Nano and Mistral Flash 5, aimed at China's lead in open models (TechCrunch). Mistral says Nano performs on par with Anthropic's Claude Haiku 5.5. That comparison comes from the company.",
+        "Meta released Muse, a realtime speech-to-speech model that developers can use for voice in their apps (TechCrunch). Google also launched its first full-duplex voice model this week, per TechCrunch.",
+        "OpenAI's GPT-6.3 Astra, released Dec. 11, comes about a month after GPT-6.2 Astra, which disappointed users (CNBC)."
+      ],
+      "flag": "Mistral's benchmark claim against Claude Haiku 5.5 is the company's own and unverified.",
+      "facts": [
+        "Claude supports dictation in 60 languages and voice mode in 50.",
+        "Mistral released Nano and Flash 5 as open-weight models.",
+        "Mistral says Nano matches Claude Haiku 5.5.",
+        "Meta's Muse is a realtime speech-to-speech model.",
+        "GPT-6.3 Astra launched Dec. 11."
+      ],
+      "why": "Voice is becoming the next front for assistants, and open-weight models from outside the U.S. keep pressure on closed labs. Claims of parity need independent tests.",
+      "next": "Watch for independent benchmarks of Mistral Nano and Flash 5.",
+      "src": [
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+        ]
+      ]
+    },
+    {
+      "id": "modernabladder",
+      "section": "health",
+      "motif": "dna",
+      "when": "Cancer vaccine",
+      "title": "Moderna and Merck report early signs of benefit for a personalized vaccine in bladder cancer",
+      "summary": "An interim look in a mid-stage trial suggested delayed recurrence, but the companies released no efficacy numbers.",
+      "story": [
+        "Moderna and Merck said on Dec. 17 that their individualized cancer vaccine combined with Keytruda showed encouraging early signs in a mid-stage trial of muscle-invasive bladder cancer (CNBC). At a planned early look, the combination showed signs of delaying recurrence, the study's main goal. The companies expanded their development program.",
+        "No formal statistical test was run, so the trial continues as planned until a final readout. Safety was consistent with earlier studies. Merck's Marjorie Green said the companies are not sharing specific results because they are not public (CNBC).",
+        "About half of patients who get the standard treatment of bladder removal plus chemotherapy see the disease return within five years, per Merck. Moderna rose about 27% in premarket trading and Merck about 7%.",
+        "Mizuho's Jared Holz said the vaccine could exceed $10 billion in revenue, an analyst view (CNBC). The vaccine is further along in melanoma, where late-stage data have been reported."
+      ],
+      "flag": "No efficacy numbers or statistical significance have been released, so the benefit is unconfirmed.",
+      "facts": [
+        "The trial is in muscle-invasive bladder cancer.",
+        "The result came from a planned interim look with no formal statistical test.",
+        "Safety matched earlier studies.",
+        "Moderna rose about 27% premarket and Merck about 7%.",
+        "Final data will come when the trial reaches its readout."
+      ],
+      "why": "Personalized mRNA vaccines are moving from one cancer toward several. Interim signals like this one raise hopes but need hard data to count.",
+      "next": "The trial continues; a final readout has no announced date.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/video/2026/12/17/mizuhos-jared-holz-merck-moderna-personalized-cancer-vaccine-could-exceed-10b-in-revenue.html"
+        ]
+      ]
+    }
+  ],
+  "briefs": [
+    "IEEE Spectrum reports from IEDM that Samsung presented backside power delivery offering about 8% more speed or 15% less power, and expects it in chips in 2027, while Intel already ships it (IEEE Spectrum)."
+  ]
+}
