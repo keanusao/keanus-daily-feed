@@ -1,23 +1,16 @@
 {
-  "updatedAt": "2026-12-21T01:58:51Z",
+  "updatedAt": "2026-12-21T08:46:27Z",
   "weather": {
     "place": "Fremont, CA",
     "tz": "America/Los_Angeles",
     "current": {
-      "temp": 53.8,
-      "feels": 48.7,
-      "hum": 79,
-      "wind": 10.4,
+      "temp": 47.2,
+      "feels": 44.7,
+      "hum": 88,
+      "wind": 2.3,
       "cond": "cloudy"
     },
     "days": [
-      {
-        "date": "2026-12-19",
-        "hi": 63,
-        "lo": 38,
-        "cond": "cloudy",
-        "pop": 0
-      },
       {
         "date": "2026-12-20",
         "hi": 64,
@@ -27,43 +20,50 @@
       },
       {
         "date": "2026-12-21",
-        "hi": 50,
+        "hi": 49,
         "lo": 39,
-        "cond": "rain",
-        "pop": 61
+        "cond": "snow",
+        "pop": 73
       },
       {
         "date": "2026-12-22",
-        "hi": 53,
-        "lo": 37,
+        "hi": 52,
+        "lo": 36,
         "cond": "cloudy",
         "pop": 1
       },
       {
         "date": "2026-12-23",
-        "hi": 56,
-        "lo": 44,
+        "hi": 55,
+        "lo": 42,
         "cond": "cloudy",
         "pop": 0
       },
       {
         "date": "2026-12-24",
-        "hi": 57,
+        "hi": 55,
         "lo": 45,
         "cond": "rain",
-        "pop": 71
+        "pop": 70
       },
       {
         "date": "2026-12-25",
-        "hi": 57,
+        "hi": 59,
         "lo": 49,
         "cond": "rain",
-        "pop": 71
+        "pop": 70
+      },
+      {
+        "date": "2026-12-26",
+        "hi": 60,
+        "lo": 52,
+        "cond": "rain",
+        "pop": 62
       }
     ]
   },
   "markets": {
-    "asOf": "Sun Dec 20, 8:48 PM ET",
+    "asOf": "Mon Dec 21, 3:36 AM ET",
     "indices": [
       {
         "symbol": "^GSPC",
@@ -197,13 +197,12 @@
       {
         "symbol": "CL=F",
         "name": "WTI crude",
-        "price": "$81.33",
-        "raw": 81.33,
-        "change": "+0.79%",
-        "dir": "up",
-        "time": 1797817723,
+        "price": "$80.53",
+        "raw": 80.53,
+        "change": "-0.20%",
+        "dir": "down",
+        "time": 1797842184,
         "spark": [
-          83.98,
           80.17,
           82.05,
           83.68,
@@ -223,17 +222,17 @@
           78.34,
           81.51,
           81.25,
-          81.33
+          80.53
         ]
       },
       {
         "symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": "$46,067",
-        "raw": 46067.04,
-        "change": "-0.73%",
+        "price": "$45,590",
+        "raw": 45589.51,
+        "change": "-1.76%",
         "dir": "down",
-        "time": 1797818327,
+        "time": 1797842785,
         "spark": [
           60094.09,
           61161.91,
@@ -264,7 +263,8 @@
           44772.54,
           45702.83,
           47046.84,
-          46067.04
+          46406.33,
+          45589.51
         ]
       }
     ],
