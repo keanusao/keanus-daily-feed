@@ -1,0 +1,1247 @@
+{
+  "updatedAt": "2026-12-21T14:20:00Z",
+  "label": "Morning edition",
+  "summary": "Keanu, the Senate **ended a 65-year defense bill streak** early Sunday, voting 56-42 against advancing the $1.15 trillion NDAA as Democrats demanded Iran war limits (The Hill, Washington Examiner, NPR). Congress's Epstein files law is now in court, with Oklahoma's Republican attorney general suing the Justice Department while DOJ says parts are unconstitutional (Axios, Fox News). In California, Newsom's death row plan remains one vote short, and **Steinberg's Dec. 28 hearing** could shift the court (KQED, CalMatters). A federal judge will rule on Bay Area ICE arrests after briefs due Jan. 29 and Feb. 5 (SF Chronicle, KQED). Stocks ended last week strong, with the S&P 500 up 1.46% to 7,301.33, and **Anthropic joins the Nasdaq-100 today** after closing above $2 trillion (CNBC, Bloomberg). Traders see an 83% chance of a January Fed hike, and **PCE inflation lands Wednesday** (CNBC). Russia confirmed a Dec. 24-26 Christmas ceasefire as Trump says 2,004 prisoners came home (Fox News, The Hill). Starship retries its double-catch attempt at **1 p.m. Pacific today** after Sunday's fuel-leak scrub (Space.com, CNBC). Nature papers now put superconductivity near 270 K, though at crushing pressure (Nature).",
+  "alerts": [
+    {
+      "text": "Starship Flight 16 retries its launch today at 1 p.m. Pacific, with backup Dec. 22, then Jan. 4.",
+      "level": "high",
+      "story": "starship"
+    },
+    {
+      "text": "Anthropic joins the Nasdaq-100 before today's open, so expect heavy index buying and volatility in AI names.",
+      "level": "watch",
+      "story": "anthropicndx"
+    },
+    {
+      "text": "November PCE inflation is due Wednesday, Dec. 23, and it will shape bets on a January Fed hike.",
+      "level": "watch",
+      "story": "fedhold"
+    },
+    {
+      "text": "Steinberg's California Supreme Court confirmation hearing is Dec. 28, key to Newsom's death row plan.",
+      "level": "info",
+      "story": "newsomclemency"
+    }
+  ],
+  "highlights": [
+    {
+      "story": "ndaa",
+      "text": "Senate vote ends the 65-year NDAA streak over Iran war limits."
+    },
+    {
+      "story": "anthropicndx",
+      "text": "Anthropic joins the Nasdaq-100 today after a $2 trillion close."
+    },
+    {
+      "story": "newsomclemency",
+      "text": "Newsom's death row plan stays one vote short before Steinberg's Dec. 28 hearing."
+    },
+    {
+      "story": "starship",
+      "text": "Starship Flight 16 retries its double catch at 1 p.m. Pacific."
+    },
+    {
+      "story": "supercond",
+      "text": "Three Nature papers report superconductivity near 270 K, at extreme pressure."
+    }
+  ],
+  "stat": {
+    "label": "Chance of a January Fed hike",
+    "value": "83%",
+    "note": "CME FedWatch, via CNBC"
+  },
+  "markets": {
+    "asOf": "Mon Dec 21, 3:36 AM ET",
+    "wrap": "U.S. stocks ended last week with a **strong three-day rally**, with the S&P 500 up 1.46% to 7,301.33, the Dow up 1.23% and the Nasdaq up 1.92% (live market data). The Philadelphia semiconductor index posted its best two-day run since 2002 midweek, and Micron fell about 6% Friday despite record revenue (CNBC). Anthropic rose 12% Friday to a market value above $2 trillion and joins the Nasdaq-100 today (CNBC). Treasury yields were steady, with the 10-year near 4.98%, and traders price about an 83% chance of a January Fed hike ahead of **Wednesday's PCE inflation report** (CNBC).",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": "7,301.33",
+        "raw": 7301.33,
+        "change": "+1.46%",
+        "dir": "up",
+        "time": 1797630032,
+        "spark": [
+          7175.83,
+          6910.39,
+          7237.17,
+          7201.09,
+          7182.78,
+          7297.49,
+          7344.73,
+          7404.2,
+          7401.26,
+          7405.98,
+          7297.07,
+          7222.54,
+          7257.08,
+          7258.07,
+          7046.57,
+          7066.17,
+          6984.58,
+          6893.46,
+          6974.08,
+          7196.6,
+          7301.33
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "price": "49,574.63",
+        "raw": 49574.63,
+        "change": "+1.23%",
+        "dir": "up",
+        "time": 1797630041,
+        "spark": [
+          49097.06,
+          48147.33,
+          49595.31,
+          50018.7,
+          50182.95,
+          50774.94,
+          50823.73,
+          50935.33,
+          51257.32,
+          51156.87,
+          50760.79,
+          50420.61,
+          50738.8,
+          50735.17,
+          49148.59,
+          48993.88,
+          48499.55,
+          47713.51,
+          47916.42,
+          48973.79,
+          49574.63
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "price": "24,888.18",
+        "raw": 24888.18,
+        "change": "+1.92%",
+        "dir": "up",
+        "time": 1797632159,
+        "spark": [
+          23879.2,
+          22617.73,
+          24089.56,
+          23733.54,
+          23585.8,
+          24129.5,
+          24479.21,
+          24800.05,
+          24689.01,
+          24773.02,
+          24186.78,
+          23826.04,
+          24026.11,
+          24063.38,
+          23334.34,
+          23587.96,
+          23308.75,
+          23106.43,
+          23448.5,
+          24420.18,
+          24888.18
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "name": "10-yr Treasury",
+        "price": "4.98%",
+        "raw": 4.979,
+        "change": "+0.16%",
+        "dir": "up",
+        "time": 1797623994,
+        "spark": [
+          5.07,
+          5.05,
+          4.91,
+          4.92,
+          4.9,
+          4.85,
+          4.94,
+          4.92,
+          5.05,
+          5.08,
+          5.08,
+          5.02,
+          5.0,
+          5.0,
+          4.94,
+          4.93,
+          4.88,
+          4.86,
+          4.84,
+          4.89,
+          4.97,
+          4.98
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "price": "$80.53",
+        "raw": 80.53,
+        "change": "-0.20%",
+        "dir": "down",
+        "time": 1797842184,
+        "spark": [
+          80.17,
+          82.05,
+          83.68,
+          83.08,
+          82.4,
+          86.41,
+          86.99,
+          84.36,
+          83.15,
+          81.59,
+          82.29,
+          82.01,
+          81.91,
+          77.2,
+          77.52,
+          76.08,
+          78.34,
+          81.51,
+          81.25,
+          80.53
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "Bitcoin",
+        "price": "$45,590",
+        "raw": 45589.51,
+        "change": "-1.76%",
+        "dir": "down",
+        "time": 1797842785,
+        "spark": [
+          60094.09,
+          61161.91,
+          61210.98,
+          59747.77,
+          60378.2,
+          60494.71,
+          59866.37,
+          59321.42,
+          59959.48,
+          59535.66,
+          59621.58,
+          58867.99,
+          52760.89,
+          45358.29,
+          43018.34,
+          46408.95,
+          47403.43,
+          47297.52,
+          50420.13,
+          46876.63,
+          46930.45,
+          47602.06,
+          47585.77,
+          45696.64,
+          44234.39,
+          43988.54,
+          44772.54,
+          45702.83,
+          47046.84,
+          46406.33,
+          45589.51
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": "$141.22",
+        "raw": 141.22,
+        "change": "+2.50%",
+        "dir": "up",
+        "time": 1797627601,
+        "spark": [
+          145.98,
+          125.53,
+          165.05,
+          155.38,
+          149.3,
+          150.49,
+          152.55,
+          156.67,
+          151.72,
+          150.57,
+          138.81,
+          130.87,
+          129.86,
+          132.82,
+          125.57,
+          127.53,
+          123.62,
+          119.22,
+          123.28,
+          137.77,
+          141.22
+        ],
+        "note": "Chip stocks led last week's rebound (CNBC)."
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": "$337.76",
+        "raw": 337.76,
+        "change": "+2.75%",
+        "dir": "up",
+        "time": 1797627600,
+        "spark": [
+          349.21,
+          342.56,
+          349.08,
+          354.07,
+          355.58,
+          358.54,
+          354.0,
+          351.19,
+          350.95,
+          346.85,
+          345.87,
+          349.46,
+          354.05,
+          352.27,
+          341.43,
+          338.65,
+          332.67,
+          327.68,
+          326.57,
+          328.73,
+          337.76
+        ],
+        "note": "Rose with the broad tech rebound; no company-specific reason found."
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": "$452.15",
+        "raw": 452.15,
+        "change": "+2.95%",
+        "dir": "up",
+        "time": 1797627601,
+        "spark": [
+          498.3,
+          484.52,
+          492.5,
+          496.13,
+          489.93,
+          492.85,
+          487.2,
+          475.46,
+          476.54,
+          467.11,
+          450.0,
+          458.57,
+          476.88,
+          457.89,
+          441.6,
+          439.91,
+          428.19,
+          422.28,
+          422.29,
+          439.2,
+          452.15
+        ],
+        "note": "Rose with the broad tech rebound; no company-specific reason found."
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": "$282.49",
+        "raw": 282.49,
+        "change": "+0.92%",
+        "dir": "up",
+        "time": 1797627602,
+        "spark": [
+          272.66,
+          265.29,
+          282.1,
+          279.05,
+          273.1,
+          274.96,
+          295.16,
+          299.98,
+          291.63,
+          291.71,
+          285.39,
+          287.75,
+          284.55,
+          282.54,
+          271.98,
+          268.85,
+          266.59,
+          262.57,
+          266.0,
+          279.92,
+          282.49
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": "$393.33",
+        "raw": 393.33,
+        "change": "+4.60%",
+        "dir": "up",
+        "time": 1797627600,
+        "spark": [
+          374.41,
+          345.82,
+          385.46,
+          384.68,
+          380.14,
+          400.0,
+          413.73,
+          424.46,
+          424.59,
+          424.76,
+          410.65,
+          368.12,
+          364.7,
+          349.02,
+          347.87,
+          349.17,
+          362.57,
+          366.18,
+          363.56,
+          376.03,
+          393.33
+        ],
+        "note": "Rose with the tech rebound; Starship Flight 16 retries today (Space.com)."
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": "$264.38",
+        "raw": 264.38,
+        "change": "+1.91%",
+        "dir": "up",
+        "time": 1797627601,
+        "spark": [
+          257.37,
+          246.82,
+          255.39,
+          252.29,
+          244.43,
+          254.12,
+          258.74,
+          262.48,
+          262.47,
+          258.78,
+          254.52,
+          255.26,
+          259.43,
+          257.55,
+          249.89,
+          252.39,
+          253.28,
+          250.87,
+          250.29,
+          259.43,
+          264.38
+        ]
+      }
+    ]
+  },
+  "earnings": [
+    {
+      "symbol": "MSFT",
+      "date": "2027-01-27",
+      "when": ""
+    },
+    {
+      "symbol": "TSLA",
+      "date": "2027-01-27",
+      "when": ""
+    }
+  ],
+  "weather": {
+    "place": "Fremont, CA",
+    "tz": "America/Los_Angeles",
+    "current": {
+      "temp": 47.2,
+      "feels": 44.7,
+      "hum": 88,
+      "wind": 2.3,
+      "cond": "cloudy"
+    },
+    "days": [
+      {
+        "date": "2026-12-20",
+        "hi": 64,
+        "lo": 40,
+        "cond": "rain",
+        "pop": 68
+      },
+      {
+        "date": "2026-12-21",
+        "hi": 49,
+        "lo": 39,
+        "cond": "snow",
+        "pop": 73
+      },
+      {
+        "date": "2026-12-22",
+        "hi": 52,
+        "lo": 36,
+        "cond": "cloudy",
+        "pop": 1
+      },
+      {
+        "date": "2026-12-23",
+        "hi": 55,
+        "lo": 42,
+        "cond": "cloudy",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-24",
+        "hi": 55,
+        "lo": 45,
+        "cond": "rain",
+        "pop": 70
+      },
+      {
+        "date": "2026-12-25",
+        "hi": 59,
+        "lo": 49,
+        "cond": "rain",
+        "pop": 70
+      },
+      {
+        "date": "2026-12-26",
+        "hi": 60,
+        "lo": 52,
+        "cond": "rain",
+        "pop": 62
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "ndaa",
+      "section": "politics",
+      "motif": "capitol",
+      "thread": "iran-war",
+      "when": "Defense bill",
+      "title": "Senate falls short on defense bill, ending a 65-year streak",
+      "summary": "Senators voted 56-42 against advancing the $1.15 trillion NDAA, four votes short of 60, as Democrats demanded Iran war limits.",
+      "story": [
+        "The Senate voted 56-42 late Saturday into early Sunday against advancing the $1.15 trillion National Defense Authorization Act, four votes short of the 60 needed (The Hill, Washington Examiner, NPR). Democrats blocked the motion because it lacked language barring new offensive operations against Iran. The failure ends a 65-year run of annual passage. The Hill dates the vote Sunday morning and the Washington Examiner says Saturday night; NPR places the Senate's final session in the early hours of Sunday, Dec. 20.",
+        "The bill had already stumbled in the House, where Republican defectors sank a procedural vote twice in two weeks (Axios). Those holdouts also wanted Iran limits, though Rep. Tim Burchett said his concerns were about other provisions (Fox News). The Senate has no more scheduled days this year, so the bill can return only in the new Congress in January, possibly as a slimmer version that Rep. Adam Smith has floated (The Hill).",
+        "Five members of the Democratic caucus voted yes: Jeanne Shaheen, John Fetterman, Sheldon Whitehouse, Jack Reed and independent Angus King (The Hill). Shaheen said she opposes the war but backed the bill. Sen. John Kennedy said Trump did not like the Democrats' Iran language (The Hill), and Trump had urged passage to let the U.S. \"finish the job\" in Iran. Sen. Roger Wicker said a veto-proof 60-plus majority existed for the bill (The Hill). Sen. Jim Banks called the Democratic stance games with troop support (Fox News).",
+        "If nothing passes before Jan. 3, the rewrite could fall to Democrats, who take over House committees (Fox News). Adam Smith, the incoming House Armed Services chair, opposes the bill over its price and lack of Iran limits."
+      ],
+      "flag": "Reports differ on whether the vote came Saturday night or Sunday morning.",
+      "facts": [
+        "The Senate vote was 56-42; 60 were needed.",
+        "The bill authorizes about $1.15 trillion.",
+        "Annual passage had held for 65 years.",
+        "House Republican defectors sank procedural votes twice in two weeks.",
+        "The Senate has no more scheduled session days this year."
+      ],
+      "left": "Democrats argue Congress should not write a blank check for a war the president started without authorization. They say attaching a ban on new offensive Iran operations is a modest ask, and that Republicans chose to let the bill die rather than accept any limit. Sen. Tim Kaine also said the source of money for the higher topline remains unexplained.",
+      "right": "Republicans argue a must-pass troop-pay and readiness bill should not be held hostage to a war-powers fight. Sen. Rick Scott urged colleagues to proceed and amend the bill on the floor. Sen. Jim Banks called the blockade a game with troop support, and Marco Rubio has said efforts to defund Iran operations put U.S. troops at risk.",
+      "next": "Watch the new Congress in January for a revived or slimmed-down NDAA, and the Jan. 3 handover.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/policy/defense/4840874/ndaa-annual-defense-bill-fails-senate/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt"
+        ]
+      ]
+    },
+    {
+      "id": "epsteinlaw",
+      "section": "politics",
+      "motif": "gavel",
+      "thread": "epstein-files",
+      "when": "Epstein law",
+      "title": "Epstein files law moves to court after veto override",
+      "summary": "After the override, Oklahoma's Republican attorney general sued the Justice Department, which says parts of the law are unconstitutional.",
+      "story": [
+        "Congress overrode President Trump's veto of the Epstein Files Transparency Act II on Dec. 17, with the House voting 415-5 and the Senate 98-1 (NPR, Fox News, Washington Examiner). In the House, 204 Republicans joined 210 Democrats; Sen. Tommy Tuberville was the lone Senate no (Fox News). Attorney General Todd Blanche said \"There's parts of the statute that we're going to have to fight in court\" (Axios, Washington Examiner). The fight now moves from Congress to the courts.",
+        "On Dec. 18 Oklahoma Attorney General Gentner Drummond, a Republican, sued the Justice Department in the Northern District of Oklahoma under the new law, which lets state attorneys general enforce disclosure (Oklahoma AG office, Washington Examiner). His office says DOJ found more than 6 million potentially responsive pages and released about 3.5 million. Survivors have also sued (Axios).",
+        "Trump's veto message called the bill unconstitutional, citing the Supremacy Clause, due process and separation of powers (Fox News). A letter from Blanche and White House Counsel William Scharf objected that it lets state officials supervise federal officers and could force disclosure of personal information that other law bars (Axios). The White House and Blanche had lobbied Republicans to sustain the veto (Washington Examiner).",
+        "Republican reaction split. Sen. Tom Cotton said he strongly disagreed with the veto, and Gov. Ron DeSantis called the override appropriate (Fox News). Speaker Mike Johnson voted to override while saying Trump views it as unconstitutional. National Review called the veto self-destructive."
+      ],
+      "flag": "Reports describe a possible Dec. 24 release demand from Rep. Robert Garcia; I could not confirm that date.",
+      "facts": [
+        "The House override vote was 415-5 and the Senate's was 98-1.",
+        "Oklahoma's attorney general sued DOJ on Dec. 18.",
+        "DOJ says parts of the law are unconstitutional.",
+        "The law lets state attorneys general, victims and members of Congress sue.",
+        "The president claimed more than 3.5 million pages were already released."
+      ],
+      "left": "Democrats and survivors argue the executive branch cannot be trusted to police itself on Epstein records, which is why Congress wrote enforcement into the law. They say a veto-proof, bipartisan vote shows the public wants answers, and that survivors deserve access without more delay. Reps. Garcia and Raskin say DOJ already missed a deadline under the first law.",
+      "right": "Conservative critics of the override say the law lets states supervise federal law enforcement and could expose private information, which raises real constitutional questions. Five House Republicans voted no, and Rep. John Rutherford said existing law already meets the goal. Other conservatives, including National Review's writers, say the veto was a political mistake that fed suspicion.",
+      "next": "Watch for DOJ's first court filings and the Oklahoma judge's schedule in the coming weeks.",
+      "src": [
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/justice/4838679/can-trump-block-release-more-epstein-files-veto-override/"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://washingtonexaminer.com/news/justice/4840441/oklahoma-gop-attorney-general-sues-doj-epstein-files"
+        ],
+        [
+          "National Review",
+          "R",
+          "https://www.nationalreview.com/the-morning-jolt/trump-s-self-destructive-epstein-bill-veto"
+        ]
+      ]
+    },
+    {
+      "id": "congresswrap",
+      "section": "politics",
+      "motif": "scroll",
+      "thread": "funding-deadline",
+      "when": "Session ends",
+      "title": "Senate closes the 119th Congress with a nomination and spending push",
+      "summary": "The Senate ended its session early Sunday after confirming more than 100 Trump nominees and extending a surveillance program.",
+      "story": [
+        "The Senate finished its work for the 119th Congress in the early hours of Sunday, Dec. 20, after an overnight session (NPR). Senators confirmed more than 100 of President Trump's nominees, passed a college sports overhaul and extended a foreign surveillance program, NPR reported. The Hill described the final marathon of votes as passing Trump's remaining priorities.",
+        "Government funding was settled earlier. The Senate advanced a House spending plan on Dec. 11 that keeps the government funded into March (Axios). An effort to attach a large defense supplemental with disaster money and Iran restrictions was dropped (Axios).",
+        "The session ended without the NDAA, and Axios separately reported that bipartisan AI safeguards stalled in Congress this month. The new Congress arrives in January with Democrats set to lead House committees, according to coverage of the defense bill fight (Fox News)."
+      ],
+      "blindspot": "I found no right-leaning outlet's own account of the session wrap-up; coverage came from NPR, The Hill and Axios.",
+      "facts": [
+        "The Senate adjourned in the early hours of Sunday, Dec. 20.",
+        "More than 100 Trump nominees were confirmed.",
+        "Government funding runs into March.",
+        "A college sports overhaul passed.",
+        "The defense bill and AI safeguards did not pass."
+      ],
+      "left": "Democrats say Republicans used the final hours to push through nominees and skipped hard oversight on the Iran war. They point to the dropped Iran language as proof the majority avoided a vote on limits.",
+      "right": "Republicans say the lame-duck session delivered on voters' priorities: confirmed judges and officials, a spending deal that avoided a shutdown, and an extension of surveillance tools. They argue Democrats' blockade of the NDAA, not the majority, left troops waiting.",
+      "next": "Congress returns in January with a new majority in the House; the spending deadline lands in March.",
+      "src": [
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress"
+        ]
+      ]
+    },
+    {
+      "id": "newsomclemency",
+      "section": "local",
+      "motif": "scales",
+      "thread": "ca-death-row",
+      "when": "Death row",
+      "title": "Newsom's death row commutations still one vote short at the state Supreme Court",
+      "summary": "The chief justice told Newsom he lacks four votes for 382 multi-felony cases; Steinberg's confirmation hearing on Dec. 28 could change the math.",
+      "story": [
+        "Gov. Gavin Newsom commuted all 548 California death sentences to life without parole, but the state Supreme Court must approve cases involving the 382 inmates with two or more felony convictions (KQED, CalMatters). After a Dec. 14 hearing, Chief Justice Patricia Guerrero wrote that he was one vote short of the four justices needed, and the court adjourned without announcing a decision (KQED, CalMatters).",
+        "Newsom named former Sacramento Mayor Darrell Steinberg to a vacancy. His confirmation is up to the three-member Commission on Judicial Appointments, which meets Dec. 28 (CalMatters). One CalMatters columnist calls confirmation a slam dunk, while another CalMatters piece says the situation changes if Steinberg is confirmed or a pro tem justice is seated. The other 166 inmates have one felony and are handled separately, and filings indicate Newsom plans to act on them in early January (CalMatters).",
+        "About 30 district attorneys, law enforcement groups and victims' advocates asked the court to halt the plan (Fox News). Marc Klaas called it a betrayal of voters. Not every family agrees: Jess Nichol, whose sister was killed in 1993, supports the commutations (CalMatters). Trump criticized the plan, and Florida Attorney General James Uthmeier led 14 attorneys general in condemning it (Fox News)."
+      ],
+      "facts": [
+        "Newsom commuted all 548 death sentences.",
+        "382 inmates with two or more felonies need court approval.",
+        "Chief Justice Guerrero said he is one vote short of four.",
+        "Steinberg's confirmation hearing is Dec. 28.",
+        "The 166 single-felony cases do not need court approval."
+      ],
+      "left": "Supporters argue the death penalty is applied unevenly, risks executing innocent people and has not been carried out in California for years. They say commuting every sentence avoids creating two classes of victims, and that victims' families are split. Legal commentators have criticized the court's handling as opaque.",
+      "right": "Opponents argue juries and voters chose these sentences and one governor should not erase them in a single stroke. Prosecutors say the plan skips case-by-case review and notice to families. Victims' relatives call it an offense to the people the sentences were meant to honor.",
+      "next": "Steinberg's confirmation hearing on Dec. 28, then early-January action on the 166 single-felony cases.",
+      "src": [
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12113844/california-supreme-court-weighs-newsoms-bid-to-spare-382-people-on-death-row"
+        ],
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/commentary/2026/12/newsom-could-still-win-commutations/"
+        ],
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/justice/2026/11/death-penalty-commutations-families/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/media/fathers-murdered-californians-criticize-newsom-offensive-last-minute-push-clear-death-row"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/justice/4815508/with-a-swipe-of-a-pen-victims-families-condemn-newsoms-plan-to-commute-548-death-sentences/"
+        ]
+      ]
+    },
+    {
+      "id": "icebay",
+      "section": "local",
+      "motif": "shield",
+      "thread": "ice-bay-area",
+      "when": "ICE hearing",
+      "title": "Judge sets January schedule on Bay Area ICE arrests after warrant testimony",
+      "summary": "Judge Chhabria will rule after briefs due Jan. 29 and Feb. 5, following testimony that arrests came before warrants.",
+      "story": [
+        "U.S. District Judge Vince Chhabria heard testimony that ICE agents in San Francisco arrested people before warrants existed (KQED, SF Chronicle). Acting field office director Julio Hernandez testified that arrests happened before warrants were issued, a practice he changed only after five men filed habeas petitions last month. Agents said a supervisor's heart emoji in a Teams chat meant clearance to arrest. Petitioners' closing briefs are due Jan. 29 and the government's reply Feb. 5, after which Chhabria will rule (SF Chronicle). He extended all five petitioners' restraining orders until then.",
+        "Chhabria wrote that ICE's recordkeeping raises \"the alarming possibility\" that the agency backdated warrants to \"paper over unlawful arrests\" (SF Chronicle). The Habeas Institute counts at least 44 releases ordered in the Northern District of California over six weeks, 26 of them because ICE lacked a valid warrant (SF Chronicle).",
+        "KQED and the Chronicle also report that ICE is using DMV records to trigger arrests of drivers. ICE declined to discuss operations, citing operational security and officer safety, and agents denied targeting \"brown people\" when asked directly (SF Chronicle)."
+      ],
+      "blindspot": "Covered mainly by left-leaning local outlets; no right-leaning coverage found.",
+      "facts": [
+        "Closing briefs are due Jan. 29, the government's reply Feb. 5.",
+        "At least 44 people were ordered released in six weeks.",
+        "26 of those releases cited no valid warrant before arrest.",
+        "The restraining orders for five petitioners stay in place until the ruling.",
+        "ICE declined to discuss operations."
+      ],
+      "left": "Civil liberties advocates argue warrantless, after-the-fact paperwork arrests violate the Fourth Amendment and that judges are seeing a pattern. They say targeting drivers through DMV data erodes trust in everyday state services.",
+      "right": "Supporters of enforcement argue ICE must be able to act on immigration violations quickly and that paperwork errors do not mean agents lack legal authority. They say ICE cited safety reasons for limiting public detail, and that the court should weigh the agency's account before ruling.",
+      "next": "Closing briefs Jan. 29 and Feb. 5, then Chhabria's ruling.",
+      "src": [
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12114471/san-francisco-ice-director-admits-officers-conducted-warrantless-arrests"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/ice-bay-area-arrests-22580776.php"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12113167/ice-is-using-dmv-records-to-trigger-bay-area-arrests"
+        ]
+      ]
+    },
+    {
+      "id": "holidaytruce",
+      "section": "world",
+      "motif": "globe",
+      "thread": "ukraine-us-rift",
+      "when": "Holiday truce",
+      "title": "Russia and Ukraine plan holiday pauses as prisoner swaps continue",
+      "summary": "Russia confirmed a Dec. 24-26 ceasefire, and Trump says 2,004 prisoners have gone home with about 1,400 more expected.",
+      "story": [
+        "Russia's Defense Ministry confirmed a pause in fighting from 12:01 a.m. Moscow time Dec. 24 until 12:01 a.m. Dec. 26, after Trump announced it at the G20 summit in Miami (Fox News, The Hill). Earlier, after a Dec. 11 call with Putin, Trump said the sides would also pause Dec. 31 to Jan. 2 and Jan. 6 to Jan. 8 (Axios, NBC News).",
+        "Trump said the deal would return 3,404 prisoners, split evenly. He later said 2,004 prisoners of war came home over two days, with about 1,400 more expected by year's end (The Hill, NPR). Envoys Steve Witkoff and Jared Kushner oversaw the swap in Belarus, and a Ukrainian official reported a preliminary deal on another exchange of about 700 people (Fox News).",
+        "German Chancellor Friedrich Merz called the Christmas pause insufficient and warned Putin could invent excuses to avoid real talks (Fox News). Kushner credited both leaders but said lasting peace remains elusive. At the G20, Trump said he believed Putin wanted a deal and doubted Zelensky did (Fox News). Past holiday truces drew violation accusations from both sides, and some analysts say the swap does not show Putin is ready to end the war."
+      ],
+      "facts": [
+        "Russia's Christmas pause runs 12:01 a.m. Dec. 24 to 12:01 a.m. Dec. 26 Moscow time.",
+        "Trump said 2,004 prisoners were returned in two days.",
+        "About 1,400 more are expected before year's end.",
+        "Pauses are also planned Dec. 31 to Jan. 2 and Jan. 6 to Jan. 8.",
+        "Merz called the Christmas pause insufficient."
+      ],
+      "left": "Critics on the left and in Europe argue the truces are short and symbolic, and that Trump pressures Kyiv more than Moscow. They say Putin gains time while real security guarantees for Ukraine stay undefined, and that Merz's warning shows allies' doubts.",
+      "right": "Supporters argue Trump's direct talks with Putin produced the largest prisoner exchange since 2022, something earlier approaches did not deliver. They say pauses can build trust and open a path to talks, and that the president is right to test Moscow's willingness while pressing Kyiv to engage.",
+      "next": "The Christmas ceasefire starts Dec. 24; watch for violation claims and the next prisoner exchange before year's end.",
+      "src": [
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"
+        ],
+        [
+          "NBC News",
+          "LL",
+          "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095"
+        ]
+      ]
+    },
+    {
+      "id": "fedhold",
+      "section": "economy",
+      "motif": "coins",
+      "thread": "fed-hikes",
+      "when": "Fed and inflation",
+      "title": "Traders weigh a January Fed hike as PCE inflation data arrives Wednesday",
+      "summary": "Markets price about an 83% chance of another quarter-point hike, and November PCE inflation is due Wednesday.",
+      "story": [
+        "The Federal Reserve raised its benchmark rate a quarter point to 4% to 4.25% on Dec. 9, its second hike of 2026, in a 12-0 vote, and signaled at least two more in 2027 (CNBC, Fox Business). CME's FedWatch tool shows about an 83% chance of another quarter-point hike in January (CNBC). The key data this week is the November PCE report on Wednesday, with economists polled by Dow Jones expecting roughly flat monthly headline inflation and 3.7% over the year, and FactSet seeing core PCE at 3.2% (CNBC).",
+        "Fed Chair Kevin Warsh cited headline PCE growth of 3.8% over the year as of October (Fox Business). Trump criticized the move and the board, calling it hostile and political, and Warsh said the Fed's policy conduct is independent (Fox Business, Washington Examiner). A CNBC Fed survey sees consumer inflation ending the year at 3.7% and easing to 2.6% next year, with 12-month recession risk at 26%.",
+        "Economists disagree on the next step. Torsten Slok of Apollo called a hike a mistake and pointed to a weakening labor market, while Bank of America argues risks lean toward a stronger economy with stickier inflation (CNBC). Peter Boockvar of OnePoint BFG said the Fed might hold in January if tech stocks keep falling (CNBC). The Cato Institute's Jai Kedia called the hike defensible but late (Fox Business). Treasury yields were steady, with the 10-year near 4.98%."
+      ],
+      "facts": [
+        "The Fed funds range is 4% to 4.25% after the Dec. 9 hike.",
+        "The December vote was 12-0.",
+        "Traders see about an 83% chance of a January hike.",
+        "November PCE inflation is due Wednesday, Dec. 23.",
+        "Economists expect headline PCE up 3.7% year over year."
+      ],
+      "left": "Progressive economists argue more hikes risk a weakening job market and make borrowing costlier for families and small businesses. They defend the Fed's independence while warning it should watch jobs as closely as prices.",
+      "right": "Conservative economists argue stubborn inflation near 3.7% erodes paychecks and the Fed was late to act. Cato's Jai Kedia called the hike defensible but late. Many also warn that Trump's push for lower rates undermines the central bank's credibility, even if they share concern about growth.",
+      "next": "November PCE inflation Wednesday, Dec. 23; the next Fed meeting is in January.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/policy/finance-and-economy/4828308/fed-raises-interest-rates-defiance-of-trump/"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/11/10/federal-reserve-rate-hikes"
+        ]
+      ]
+    },
+    {
+      "id": "anthropicndx",
+      "section": "stocks",
+      "motif": "chart",
+      "thread": "anthropic-ipo",
+      "when": "Nasdaq-100 day",
+      "title": "Anthropic joins the Nasdaq-100 today after closing above $2 trillion",
+      "summary": "Index funds must buy roughly 153 million shares as the AI company enters the Nasdaq-100 before Monday's open.",
+      "story": [
+        "Anthropic, trading as ANT, joins the Nasdaq-100 before the market opens today, Monday, Dec. 21 (Bloomberg, CNBC). Shares jumped 12% on Friday to close above a $2 trillion market value for the first time (CNBC). CNBC estimates funds tracking the index, including the Invesco QQQ ETF, must buy about 153 million shares. JPMorgan estimates put the demand above $12 billion (Bloomberg) and, in a later CNBC piece, at $18.7 billion from ETF investors.",
+        "Anthropic listed on Nov. 19 after raising more than $81 billion, the largest offering on record (CNBC). Fox Business reported a debut price of $111.50, and CNBC said the stock jumped 17% on its first day. Since Nov. 25 it has posted only two down days (CNBC). An early dip below the IPO price added to volatility in AI stocks, Reuters reported via CNBC.",
+        "Index inclusion creates forced buying but no guarantee of gains. Micron fell after a record quarter on Friday, a reminder that AI names can sell off on good news (CNBC)."
+      ],
+      "flag": "Passive-demand estimates differ by source and outlet.",
+      "facts": [
+        "Anthropic joins the Nasdaq-100 before the open on Monday, Dec. 21.",
+        "Shares rose 12% on Friday to a market value above $2 trillion.",
+        "Index funds must buy about 153 million shares, per CNBC.",
+        "The IPO raised more than $81 billion, the largest on record.",
+        "The S&P 500 rose 1.46% on Friday to 7,301.33."
+      ],
+      "why": "Index inclusion forces large funds to buy, which can lift a stock but also concentrates the Nasdaq-100 further in AI names. Anthropic's weight means moves in it can now ripple through popular ETFs.",
+      "next": "Watch today's open and how ANT trades once the index buying is done.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/markets/anthropic-makes-stock-market-debut-who-could-gain-from-blockbuster-ipo"
+        ]
+      ]
+    },
+    {
+      "id": "nvidiachina",
+      "section": "stocks",
+      "motif": "chip",
+      "thread": "nvidia-huang-probe",
+      "when": "Nvidia China",
+      "title": "Nvidia reportedly halts shipments of legal AI chips to China",
+      "summary": "Reuters-sourced reports say Nvidia told Chinese customers it is pausing several export-compliant chips amid congressional scrutiny.",
+      "story": [
+        "Reuters reported on Dec. 15 that Nvidia told Chinese customers it is halting shipments of several AI chips that comply with U.S. export rules (TechCrunch, Decrypt). Most outlets name the L20, RTX Pro 5000 and RTX Pro 6000D, and Decrypt and Gizmodo report December deliveries of a newer RTX Pro 5500 were canceled. Outlets differ on the exact list, and the report rests on anonymous sources.",
+        "TechCrunch notes the chips are legally sellable, so the pause reverses Nvidia's long push to keep China sales. Nvidia has not explained the decision or said when shipments might resume (Decrypt). The report arrives as CEO Jensen Huang faces bipartisan scrutiny over alleged chip diversion to China and a former Megaspeed executive, and Sen. Elizabeth Warren asked for export license records (IBTimes).",
+        "Three bills are in play, the AI Overwatch Act, the MATCH Act and the Chip Security Act, and Democrats want tighter chip oversight added to the defense bill (IBTimes). With the NDAA stalled, those provisions now wait for the new Congress. Nvidia shares rose 2.50% on Friday to $141.22 (live data)."
+      ],
+      "flag": "The report relies on anonymous sources, and outlets differ on which chips are affected.",
+      "facts": [
+        "Reuters reported the pause on Dec. 15.",
+        "The affected chips are legally exportable under U.S. rules.",
+        "Nvidia has not publicly explained the decision.",
+        "Warren requested export license records back to January 2025.",
+        "NVDA closed Friday at $141.22, up 2.50%."
+      ],
+      "why": "China sales are a big revenue question for Nvidia, and a voluntary pause suggests the company expects tougher export rules or political risk. It also shows how Congress's chip oversight push shapes AI supply chains.",
+      "next": "Watch for Nvidia's explanation and for chip export provisions in the new Congress in January.",
+      "src": [
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        ],
+        [
+          "Decrypt",
+          "C",
+          "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips"
+        ],
+        [
+          "Gizmodo",
+          "C",
+          "https://gizmodo.com/nvidia-reportedly-pausing-legal-ai-chip-sales-to-china-amid-congressional-scrutiny-2000852842"
+        ],
+        [
+          "IBTimes",
+          "C",
+          "https://www.ibtimes.com/nvidia-suspends-ai-chip-shipments-china-3810904"
+        ]
+      ]
+    },
+    {
+      "id": "starship",
+      "section": "engineering",
+      "motif": "rocket",
+      "when": "Starship Flight 16",
+      "title": "Starship Flight 16 retries its double-catch attempt after a pad abort",
+      "summary": "SpaceX scrubbed Sunday's launch over a ground-side fuel leak and now targets 1 p.m. Pacific today.",
+      "story": [
+        "SpaceX scrubbed Starship Flight 16 about 20 minutes before liftoff on Sunday because of a fuel leak in the ground-side propellant loading system, spokesperson Dan Huot said on the webcast (Space.com, CNBC). Elon Musk cited questionable weather, ships too close to the flight path and launchpad glitches. The new target is today, Monday, Dec. 21, with the same 75-minute window opening at 3 p.m. Central, or 1 p.m. Pacific (Space.com).",
+        "The plan is a double catch: the Super Heavy booster returns to the Starbase tower arms about 6 minutes 29 seconds after liftoff, and the ship, carrying 24 Starlink V3 satellites, returns for its own catch Tuesday around 2:30 p.m. Eastern, per Space.com's timeline. SpaceX says it is holding more propellant reserve for the booster's boostback and landing burns, a fix for the shortfall that doomed the Flight 15 booster (Light Reading).",
+        "On Flight 15 in November, SpaceX caught the ship from orbit for the first time while the booster was lost over the Gulf of Mexico (The Next Web). Light Reading cautions that a double catch is far from guaranteed. Backup dates are Dec. 22, and if weather blocks both, SpaceX will wait until Jan. 4 (Space.com)."
+      ],
+      "flag": "Launch status could change before the window opens; check Space.com's live blog.",
+      "facts": [
+        "The window opens at 1 p.m. Pacific today and lasts 75 minutes.",
+        "Sunday's attempt was scrubbed for a ground-side fuel leak.",
+        "The ship carries 24 Starlink V3 satellites.",
+        "The booster catch is planned about 6.5 minutes after liftoff.",
+        "The backup dates are Dec. 22, then Jan. 4."
+      ],
+      "why": "Catching both stages would show Starship can be reused on a fast turnaround, which is the key to SpaceX's cost targets for Starlink and lunar missions. A miss on either catch keeps full reuse unproven.",
+      "next": "Today's launch at 1 p.m. Pacific; the ship catch comes Tuesday afternoon Eastern if the flight goes well.",
+      "src": [
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline"
+        ],
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+        ],
+        [
+          "Light Reading",
+          "C",
+          "https://lightreading.com/satellite/spacex-targets-historic-rocket-recovery-on-next-starship-flight"
+        ],
+        [
+          "The Next Web",
+          "C",
+          "https://thenextweb.com/news/spacex-catches-starship-upper-stage-flight-15"
+        ]
+      ]
+    },
+    {
+      "id": "gridflex",
+      "section": "engineering",
+      "motif": "pylon",
+      "when": "Grid flexibility",
+      "title": "Nvidia and Emerald AI build a data center that eases off when the grid is strained",
+      "summary": "The 96-megawatt Aurora site in Virginia is designed to cut its power draw about 20% during grid stress.",
+      "story": [
+        "Nvidia and Emerald AI are building Aurora, a 96-megawatt data center in Manassas, Virginia, designed to cut its electricity demand by about 20 percent when the grid is strained, IEEE Spectrum reports. It does this by slowing, pausing or delaying compute workloads, not by switching to backup generators. Full operation is expected in 2027.",
+        "Emerald's Conductor software decides which jobs slow down and which keep full speed. In a Phoenix test with 256 Nvidia A100 GPUs, it cut chip power 25 percent for three hours with acceptable performance, results published in Nature Energy in December 2025 (IEEE Spectrum). Testing starts with components, then compute comes online 8 megawatts at a time, with Nvidia as tenant running its own AI jobs.",
+        "PJM's head of applied innovation said the grid needs every megawatt it can get, and that the pilot still has to prove the technology at scale (IEEE Spectrum). Emerald is also part of an alliance with Google, Nvidia and Anthropic that aims to free 100 gigawatts of grid capacity for new data centers (TechCrunch). MIT Technology Review has argued that flexibility is a faster path to getting data centers online."
+      ],
+      "flag": "Reports differ on when early testing begins; check the primary articles for the timeline.",
+      "facts": [
+        "Aurora is a 96-megawatt facility in Manassas, Virginia.",
+        "It aims to cut demand about 20% when the grid is strained.",
+        "A Phoenix test cut GPU power 25% for three hours.",
+        "Full operation is expected in 2027.",
+        "Compute comes online 8 MW at a time."
+      ],
+      "why": "Grid connections are a bottleneck for AI data centers. A site that can throttle on demand may get approved and connected faster, and it eases the strain that drives up power costs for everyone.",
+      "next": "Watch for Aurora's first commissioning milestones and PJM's evaluation in 2027.",
+      "src": [
+        [
+          "IEEE Spectrum",
+          "C",
+          "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/09/17/google-nvidia-and-anthropic-want-emerald-ai-to-find-space-on-the-grid-for-more-data-centers/"
+        ],
+        [
+          "MIT Technology Review",
+          "C",
+          "https://www.technologyreview.com/2026/06/16/1138591/data-center-online-quickly-electric-grid-flex/"
+        ]
+      ]
+    },
+    {
+      "id": "supercond",
+      "section": "science",
+      "motif": "atom",
+      "when": "Superconductivity",
+      "title": "Three Nature papers report superconductivity near 270 K in pressurized La-Sc-H",
+      "summary": "Independent labs now report onset near 270 K, near water's freezing point, but only at extreme pressure.",
+      "story": [
+        "Nature published three papers in mid-December reporting superconductivity onset near or above 270 K in pressurized lanthanum-scandium hydride (Nature). One team, using focused-ion-beam sample preparation at 240 to 260 gigapascals, reports onset from 258 K to 267 K with zero resistance up to 243 K. Another reports onset above 270 K at 195 to 268 GPa, with zero resistance up to 262 K on cooling and 287 K on warming, and says 14 independent samples support it.",
+        "A third paper, from Jilin University, reports onset above 270 K with zero resistance near 236 K at 187 to 276 GPa and cites an isotope effect as supporting evidence. Nature's news story says other labs replicated the Jilin result, which matters after the retracted Ranga Dias claims. One paper acknowledges that an earlier study near 200 GPa saw a transition below 250 K and another group did not reproduce the high-temperature state.",
+        "Nature's news piece calls the work a demonstration of principle. Pressures of 1.8 to 2.7 million atmospheres make practical use unlikely, and today's commercial superconductors still need cryogenic cooling. One paper notes that beyond-doubt reproduction needs better experimental precision and standardization."
+      ],
+      "facts": [
+        "Nature published three La-Sc-H papers in mid-December.",
+        "Onset temperatures reach about 270 K, near water's freezing point.",
+        "The pressure needed is roughly 190 to 276 gigapascals.",
+        "Zero-resistance temperatures are lower, from about 236 K to 262 K.",
+        "One group saw no transition above 250 K."
+      ],
+      "why": "Replication across independent labs raises confidence that hydrides can superconduct near 0 °C, which guides theory. The pressure requirement keeps it a physics result, not a technology.",
+      "next": "Watch for further replication attempts and any lower-pressure variants in 2027.",
+      "src": [
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/d41586-026-04102-y"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11367-w"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11438-y"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11437-z"
+        ]
+      ]
+    },
+    {
+      "id": "saskemycin",
+      "section": "science",
+      "motif": "flask",
+      "when": "New antibiotic",
+      "title": "A 20-year-old soil sample yields saskemycin, a new antibiotic against tuberculosis bacteria",
+      "summary": "Gerry Wright's McMaster team reported an oddly shaped compound from archived Saskatchewan soil that targets mycobacteria.",
+      "story": [
+        "Researchers at McMaster University led by Gerry Wright reported saskemycin, an antibiotic with an unusual structure that targets the mycobacteria behind tuberculosis, in Nature (Business Today, Nature). Wright called it a \"unicorn\" because \"We've never seen anything that looks like this before,\" he told Nature. The compound is named for Saskatchewan, where the soil was collected.",
+        "The source was an archived sample scooped from a farmer's field in Saskatchewan more than 20 years ago. The team screened roughly 4,000 extracts from various bacteria, including the old soil sample, and grew microbes for about a year to reveal slow-growing species (Business Today).",
+        "The same lab previously reported lariocidin, a lasso peptide from a Hamilton backyard soil sample. I found no details on clinical testing for saskemycin, so how close it is to use in patients is unknown. Business Today cites WHO data of about 4.5 million deaths a year tied to antibiotic resistance."
+      ],
+      "flag": "Clinical testing status was not found in coverage.",
+      "facts": [
+        "The compound is called saskemycin.",
+        "It comes from soil collected in Saskatchewan more than 20 years ago.",
+        "It targets the mycobacteria that cause tuberculosis.",
+        "The team screened about 4,000 extracts.",
+        "Clinical testing status is unreported."
+      ],
+      "why": "Few new antibiotic classes reach the clinic. Slow-growing soil microbes and old archived samples offer a source of structurally new compounds, which matter against drug-resistant tuberculosis.",
+      "next": "Watch for animal-model and safety data before any human trials.",
+      "src": [
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/d41586-026-04168-8"
+        ],
+        [
+          "Business Today",
+          "C",
+          "https://www.businesstoday.in/science/story/unicorn-in-the-dirt-how-a-20-year-old-soil-sample-yielded-a-potent-tb-fighting-antibiotic-574010-2026-12-18"
+        ]
+      ]
+    },
+    {
+      "id": "aifreeze",
+      "section": "ai",
+      "motif": "automaton",
+      "thread": "ai-pacing",
+      "when": "AI lawsuits",
+      "title": "Four states ask a federal court to halt frontier AI training; advocacy groups seek a California freeze",
+      "summary": "Attorneys general from four states sued nine AI developers, and a separate group asked a California court for a similar freeze.",
+      "story": [
+        "Attorneys general from Rhode Island, New Mexico, Kentucky and New Hampshire sued in federal court in Rhode Island and moved for a preliminary injunction that would block training or release of cutting-edge models until the companies show their systems are appropriately safe (Axios, CNBC, Fox Business). The complaint names Anthropic, OpenAI, Meta, Google and SpaceX, plus the Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai, nine companies in all.",
+        "The states also ask for court-appointed safety monitors, a ban on letting AI improve itself autonomously and at least 10% of computing power devoted to safety research (Fox Business). TechCrunch reported the attorneys general say they do not need new laws to act. Anthropic said it agrees AI needs strong government oversight but disagrees with the lawsuit; I found no response from the others.",
+        "On Dec. 17, Axios reported that advocacy groups asked a California court for a similar freeze on frontier models. TechCrunch separately reported that former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive, and I found no company response in the coverage."
+      ],
+      "facts": [
+        "The suit was filed in federal court in Rhode Island.",
+        "Nine companies are named, five American and four Chinese.",
+        "The states seek a preliminary injunction on training and release.",
+        "They also seek safety monitors and 10% of compute for safety.",
+        "Advocacy groups filed a separate California freeze motion on Dec. 17."
+      ],
+      "left": "Safety advocates argue frontier labs are racing ahead of understanding and that courts and states can act where Congress has not, since bipartisan AI safeguards stalled in Washington. They say public-nuisance law is a legitimate tool when risks are shared by everyone.",
+      "right": "Skeptics argue a court freeze on training would hand ground to China, pick winners through litigation and override Congress by judicial order. They say the right path is targeted federal rules, not a ban on a general-purpose technology, and note the suit's list includes Chinese firms the courts cannot easily reach.",
+      "next": "Watch for a hearing date on the injunction in Rhode Island and the companies' formal responses.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/fox-news-tech/states-sue-openai-google-meta-spacex-cap-ai-computing-power"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/policy/technology/4835848/four-states-sue-stop-training-frontier-ai-models/"
+        ]
+      ]
+    },
+    {
+      "id": "aibuildout",
+      "section": "ai",
+      "motif": "gear",
+      "thread": "ai-trade-selloff",
+      "when": "AI buildout",
+      "title": "Micron's record quarter tests the AI buildout trade",
+      "summary": "Micron's revenue quadrupled, but its stock fell as the company warned of slower phone and laptop shipments.",
+      "story": [
+        "Micron's fiscal first-quarter revenue more than quadrupled from a year earlier to $63.61 billion, beating expectations, and it guided to about $68 billion next quarter (CNBC). Shares still fell more than 7% in extended trading, and about 6% on Friday, after the company said global smartphone and laptop shipments should slow next year (CNBC).",
+        "The reaction came after a violent rebound. The Philadelphia semiconductor index gained 15.16% over two sessions, its best two-day run since 2002, according to Deutsche Bank analysts cited by CNBC, and the Nasdaq surged 4.1% in one session. Micron's CEO said \"we do not see when supply catches up with demand.\"",
+        "Analyst Ben Bajarin argued the worry for everyone is what happens in 2028 (CNBC). Bernstein downgraded Micron to market perform while Goldman Sachs upgraded it to buy. Micron has also broken ground on a $100 billion megafab in Clay, New York, a 20-year project, CNBC reported."
+      ],
+      "facts": [
+        "Micron revenue rose to $63.61 billion, more than four times a year earlier.",
+        "The company guided to about $68 billion next quarter.",
+        "Shares fell more than 7% after hours and about 6% on Friday.",
+        "The semiconductor index logged its best two-day run since 2002.",
+        "Micron plans a $100 billion megafab in New York."
+      ],
+      "why": "AI chips and memory are driving index earnings, so signs that demand growth could slow elsewhere hit the whole trade. Micron's reaction shows investors now ask when the buildout peaks, not whether it is real.",
+      "next": "Watch Wednesday's PCE data and Anthropic's index debut for the next read on AI sentiment.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+        ]
+      ]
+    }
+  ],
+  "briefs": [
+    "CNBC: OpenAI launched Voyager on Monday, a program giving select companies and researchers access to advanced capabilities, built around GPT-Ada, with AMD, Epic Games and Shopify among early testers.",
+    "NPR: U.S. life expectancy hit a record 79.3 years in 2025, up 0.3 years, mainly from fewer overdose deaths.",
+    "NPR and NBC News: Anti-government protests in Israel turned violent on Dec. 19, with police using water cannons and tear gas, and officer injury counts reported as 29 or 43.",
+    "CalMatters: California counties are cutting some on-the-ground mental health services as Proposition 1 shifts how county mental health money is spent."
+  ]
+}
