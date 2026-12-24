@@ -1,23 +1,16 @@
 {
-  "updatedAt": "2026-12-24T03:11:49Z",
+  "updatedAt": "2026-12-24T11:23:24Z",
   "weather": {
     "place": "Fremont, CA",
     "tz": "America/Los_Angeles",
     "current": {
-      "temp": 44.2,
-      "feels": 37.9,
-      "hum": 53,
-      "wind": 4.5,
+      "temp": 42.5,
+      "feels": 36.0,
+      "hum": 51,
+      "wind": 4.4,
       "cond": "cloudy"
     },
     "days": [
-      {
-        "date": "2026-12-22",
-        "hi": 53,
-        "lo": 36,
-        "cond": "clear",
-        "pop": 0
-      },
       {
         "date": "2026-12-23",
         "hi": 56,
@@ -30,47 +23,54 @@
         "hi": 56,
         "lo": 41,
         "cond": "cloudy",
-        "pop": 72
+        "pop": 83
       },
       {
         "date": "2026-12-25",
         "hi": 58,
-        "lo": 47,
+        "lo": 46,
         "cond": "rain",
-        "pop": 96
+        "pop": 100
       },
       {
         "date": "2026-12-26",
         "hi": 57,
         "lo": 48,
         "cond": "rain",
-        "pop": 95
+        "pop": 93
       },
       {
         "date": "2026-12-27",
-        "hi": 57,
+        "hi": 56,
         "lo": 45,
         "cond": "cloudy",
-        "pop": 8
+        "pop": 4
       },
       {
         "date": "2026-12-28",
-        "hi": 58,
+        "hi": 56,
         "lo": 45,
+        "cond": "drizzle",
+        "pop": 69
+      },
+      {
+        "date": "2026-12-29",
+        "hi": 56,
+        "lo": 50,
         "cond": "rain",
-        "pop": 74
+        "pop": 87
       }
     ]
   },
   "markets": {
-    "asOf": "Wed Dec 23, 10:01 PM ET",
+    "asOf": "Thu Dec 24, 6:13 AM ET",
     "indices": [
       {
         "symbol": "^GSPC",
         "name": "S&P 500",
         "price": "7,378.44",
         "raw": 7378.44,
-        "change": "+0.82%",
+        "change": "+0.40%",
         "dir": "up",
         "time": 1798061484,
         "spark": [
@@ -102,7 +102,7 @@
         "name": "Dow Jones",
         "price": "50,106.46",
         "raw": 50106.46,
-        "change": "+0.65%",
+        "change": "+0.62%",
         "dir": "up",
         "time": 1798061703,
         "spark": [
@@ -197,13 +197,12 @@
       {
         "symbol": "CL=F",
         "name": "WTI crude",
-        "price": "$81.12",
-        "raw": 81.12,
-        "change": "-0.21%",
+        "price": "$81.15",
+        "raw": 81.15,
+        "change": "-0.17%",
         "dir": "down",
-        "time": 1798081302,
+        "time": 1798110800,
         "spark": [
-          80.17,
           82.05,
           83.68,
           83.08,
@@ -225,17 +224,17 @@
           81.94,
           84.34,
           81.29,
-          81.12
+          81.15
         ]
       },
       {
         "symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": "$47,067",
-        "raw": 47066.93,
-        "change": "+0.14%",
+        "price": "$48,147",
+        "raw": 48146.62,
+        "change": "+2.44%",
         "dir": "up",
-        "time": 1798081897,
+        "time": 1798111402,
         "spark": [
           59747.77,
           60378.2,
@@ -266,7 +265,8 @@
           46406.33,
           44984.32,
           47983.52,
-          47065.08
+          46998.79,
+          48146.62
         ]
       }
     ],
