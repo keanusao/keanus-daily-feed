@@ -1,0 +1,1057 @@
+{
+  "updatedAt": "2026-12-27T14:05:52Z",
+  "label": "Morning edition",
+  "summary": "Keanu, **the Senate's defense bill stalled over Iran war limits** on Dec. 20, ending a 65-year streak, and the fight moves to the new Congress (Washington Examiner, Defense News). Trump says he will sign the unanimous AI chip export bill, and Beijing is weighing rare earth curbs in response (Axios, Fox Business, Washington Examiner). **Darrell Steinberg's confirmation hearing is Monday, Dec. 28**, and his vote could decide Newsom's death row commutations (KQED, Fox News). Fremont is dry today, but **rain returns Monday and an atmospheric river arrives late Tuesday** (SF Chronicle). Russia struck Kyiv about an hour after the Christmas truce ended, and two more 48-hour pauses are planned (NPR, Fox News, The Hill). Markets reopen Monday after the S&P 500 closed at 7,430.93 on Christmas Eve, and **the Fed's minutes land Wednesday** (CNBC, Reuters). SpaceX caught both Starship stages on Flight 16, though neither has flown again (Space.com, CNBC). In AI, **Anthropic's new safeguards will refuse pretraining help**, drawing fire from Musk and Nvidia-linked critics (CNBC, Bloomberg).",
+  "alerts": [
+    {
+      "text": "Steinberg's confirmation hearing is Monday, Dec. 28, the step Newsom needs before his death row commutations can move.",
+      "level": "high",
+      "story": "deathrow"
+    },
+    {
+      "text": "Rain returns Monday and an atmospheric river is forecast late Tuesday, with Tuesday and Wednesday the most impactful days (SF Chronicle).",
+      "level": "watch",
+      "story": "kingtides"
+    },
+    {
+      "text": "Trump says he will sign the chip export bill; China has promised countermeasures if he does.",
+      "level": "watch",
+      "story": "chipbill"
+    },
+    {
+      "text": "Fed minutes come out Wednesday, Dec. 30; the next watchlist earnings are Microsoft and Tesla on Jan. 27.",
+      "level": "info",
+      "story": "holidaywk"
+    }
+  ],
+  "highlights": [
+    {
+      "story": "chipbill",
+      "text": "Trump says he will sign the AI chip export bill; China threatens rare earth countermeasures."
+    },
+    {
+      "story": "deathrow",
+      "text": "Steinberg's Monday hearing could decide Newsom's death row commutations."
+    },
+    {
+      "story": "ndaa",
+      "text": "Senate defense bill stalls over Iran war limits, ending a 65-year streak."
+    },
+    {
+      "story": "starship",
+      "text": "SpaceX catches both Starship stages on one flight for the first time."
+    },
+    {
+      "story": "pretrain",
+      "text": "Anthropic's Claude will refuse to help pretrain new AI models, drawing criticism."
+    }
+  ],
+  "stat": {
+    "label": "Starship Flight 16",
+    "value": "2 of 2",
+    "note": "stages caught by the tower"
+  },
+  "markets": {
+    "asOf": "Thu Dec 24, 2:59 PM ET",
+    "wrap": "Stocks rose on the shortened **Christmas Eve session**, with the S&P 500 up 0.71% to 7,430.93, the Dow up 0.86% above 50,000 and the Nasdaq up 0.63% (CNBC). The year-end rally followed the extended U.S.-China trade truce (CNBC). Attention now turns to **Wednesday's Fed minutes** from the meeting that lifted rates to 4%-4.25% and pointed to two more hikes in 2027 (CNBC, Reuters). The 10-year yield sits at 5.03%, and trading is expected to be thin through year-end (Reuters).",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": "7,430.93",
+        "raw": 7430.93,
+        "change": "+0.71%",
+        "dir": "up",
+        "time": 1798137666,
+        "spark": [
+          7182.78,
+          7297.49,
+          7344.73,
+          7404.2,
+          7401.26,
+          7405.98,
+          7297.07,
+          7222.54,
+          7257.08,
+          7258.07,
+          7046.57,
+          7066.17,
+          6984.58,
+          6893.46,
+          6974.08,
+          7196.6,
+          7301.33,
+          7349.16,
+          7318.07,
+          7378.44,
+          7430.93
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "price": "50,539.15",
+        "raw": 50539.15,
+        "change": "+0.86%",
+        "dir": "up",
+        "time": 1798138251,
+        "spark": [
+          50182.95,
+          50774.94,
+          50823.73,
+          50935.33,
+          51257.32,
+          51156.87,
+          50760.79,
+          50420.61,
+          50738.8,
+          50735.17,
+          49148.59,
+          48993.88,
+          48499.55,
+          47713.51,
+          47916.42,
+          48973.79,
+          49574.63,
+          49799.83,
+          49781.23,
+          50106.46,
+          50539.15
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "price": "25,187.15",
+        "raw": 25187.15,
+        "change": "+0.63%",
+        "dir": "up",
+        "time": 1798139759,
+        "spark": [
+          23585.8,
+          24129.5,
+          24479.21,
+          24800.05,
+          24689.01,
+          24773.02,
+          24186.78,
+          23826.04,
+          24026.11,
+          24063.38,
+          23334.34,
+          23587.96,
+          23308.75,
+          23106.43,
+          23448.5,
+          24420.18,
+          24888.18,
+          25017.28,
+          24745.98,
+          25028.96,
+          25187.15
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "name": "10-yr Treasury",
+        "price": "5.03%",
+        "raw": 5.028,
+        "change": "+0.00%",
+        "dir": "flat",
+        "time": 1798142394,
+        "spark": [
+          4.9,
+          4.85,
+          4.94,
+          4.92,
+          5.05,
+          5.08,
+          5.08,
+          5.02,
+          5.0,
+          5.0,
+          4.94,
+          4.93,
+          4.88,
+          4.86,
+          4.84,
+          4.89,
+          4.97,
+          4.98,
+          5.01,
+          5.01,
+          5.03,
+          5.03
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "price": "$80.63",
+        "raw": 80.63,
+        "change": "-0.37%",
+        "dir": "down",
+        "time": 1798137899,
+        "spark": [
+          83.08,
+          82.4,
+          86.41,
+          86.99,
+          84.36,
+          83.15,
+          81.59,
+          82.29,
+          82.01,
+          81.91,
+          77.2,
+          77.52,
+          76.08,
+          78.34,
+          81.51,
+          81.25,
+          81.94,
+          84.34,
+          81.29,
+          80.93
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "Bitcoin",
+        "price": "$49,768",
+        "raw": 49767.92,
+        "change": "+0.95%",
+        "dir": "up",
+        "time": 1798360981,
+        "spark": [
+          59866.37,
+          59321.42,
+          59959.48,
+          59535.66,
+          59621.58,
+          58867.99,
+          52760.89,
+          45358.29,
+          43018.34,
+          46408.95,
+          47403.43,
+          47297.52,
+          50420.13,
+          46876.63,
+          46930.45,
+          47602.06,
+          47585.77,
+          45696.64,
+          44234.39,
+          43988.54,
+          44772.54,
+          45702.83,
+          47046.84,
+          46406.33,
+          44984.32,
+          47983.52,
+          46998.79,
+          49187.5,
+          49856.13,
+          49297.64,
+          49767.92
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": "$141.83",
+        "raw": 141.83,
+        "change": "+0.72%",
+        "dir": "up",
+        "time": 1798135200,
+        "spark": [
+          149.3,
+          150.49,
+          152.55,
+          156.67,
+          151.72,
+          150.57,
+          138.81,
+          130.87,
+          129.86,
+          132.82,
+          125.57,
+          127.53,
+          123.62,
+          119.22,
+          123.28,
+          137.77,
+          141.22,
+          141.44,
+          134.93,
+          140.81,
+          141.83
+        ]
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": "$345.67",
+        "raw": 345.67,
+        "change": "+0.95%",
+        "dir": "up",
+        "time": 1798135201,
+        "spark": [
+          355.58,
+          358.54,
+          354.0,
+          351.19,
+          350.95,
+          346.85,
+          345.87,
+          349.46,
+          354.05,
+          352.27,
+          341.43,
+          338.65,
+          332.67,
+          327.68,
+          326.57,
+          328.73,
+          337.76,
+          342.01,
+          341.54,
+          342.43,
+          345.67
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": "$466.63",
+        "raw": 466.63,
+        "change": "+1.40%",
+        "dir": "up",
+        "time": 1798135201,
+        "spark": [
+          489.93,
+          492.85,
+          487.2,
+          475.46,
+          476.54,
+          467.11,
+          450.0,
+          458.57,
+          476.88,
+          457.89,
+          441.6,
+          439.91,
+          428.19,
+          422.28,
+          422.29,
+          439.2,
+          452.15,
+          458.76,
+          458.91,
+          460.21,
+          466.63
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": "$292.91",
+        "raw": 292.91,
+        "change": "+1.21%",
+        "dir": "up",
+        "time": 1798135201,
+        "spark": [
+          273.1,
+          274.96,
+          295.16,
+          299.98,
+          291.63,
+          291.71,
+          285.39,
+          287.75,
+          284.55,
+          282.54,
+          271.98,
+          268.85,
+          266.59,
+          262.57,
+          266.0,
+          279.92,
+          282.49,
+          290.16,
+          289.92,
+          289.42,
+          292.91
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": "$393.52",
+        "raw": 393.52,
+        "change": "-0.13%",
+        "dir": "down",
+        "time": 1798135200,
+        "spark": [
+          380.14,
+          400.0,
+          413.73,
+          424.46,
+          424.59,
+          424.76,
+          410.65,
+          368.12,
+          364.7,
+          349.02,
+          347.87,
+          349.17,
+          362.57,
+          366.18,
+          363.56,
+          376.03,
+          393.33,
+          391.54,
+          392.16,
+          394.02,
+          393.52
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": "$274.21",
+        "raw": 274.21,
+        "change": "+0.35%",
+        "dir": "up",
+        "time": 1798135201,
+        "spark": [
+          244.43,
+          254.12,
+          258.74,
+          262.48,
+          262.47,
+          258.78,
+          254.52,
+          255.26,
+          259.43,
+          257.55,
+          249.89,
+          252.39,
+          253.28,
+          250.87,
+          250.29,
+          259.43,
+          264.38,
+          269.62,
+          272.83,
+          273.24,
+          274.21
+        ]
+      }
+    ]
+  },
+  "earnings": [
+    {
+      "symbol": "MSFT",
+      "date": "2027-01-27",
+      "when": ""
+    },
+    {
+      "symbol": "TSLA",
+      "date": "2027-01-27",
+      "when": ""
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2027-02-03",
+      "when": ""
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2027-02-04",
+      "when": ""
+    },
+    {
+      "symbol": "AMZN",
+      "date": "2027-02-04",
+      "when": ""
+    }
+  ],
+  "weather": {
+    "place": "Fremont, CA",
+    "tz": "America/Los_Angeles",
+    "current": {
+      "temp": 45.4,
+      "feels": 42.2,
+      "hum": 91,
+      "wind": 3.3,
+      "cond": "fog"
+    },
+    "days": [
+      {
+        "date": "2026-12-26",
+        "hi": 57,
+        "lo": 46,
+        "cond": "rain",
+        "pop": 100
+      },
+      {
+        "date": "2026-12-27",
+        "hi": 60,
+        "lo": 43,
+        "cond": "fog",
+        "pop": 0
+      },
+      {
+        "date": "2026-12-28",
+        "hi": 54,
+        "lo": 46,
+        "cond": "rain",
+        "pop": 99
+      },
+      {
+        "date": "2026-12-29",
+        "hi": 56,
+        "lo": 48,
+        "cond": "rain",
+        "pop": 98
+      },
+      {
+        "date": "2026-12-30",
+        "hi": 58,
+        "lo": 51,
+        "cond": "rain",
+        "pop": 97
+      },
+      {
+        "date": "2026-12-31",
+        "hi": 56,
+        "lo": 51,
+        "cond": "rain",
+        "pop": 88
+      },
+      {
+        "date": "2027-01-01",
+        "hi": 52,
+        "lo": 46,
+        "cond": "rain",
+        "pop": 70
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "chipbill",
+      "section": "politics",
+      "motif": "chip",
+      "thread": "nvidia-huang-probe",
+      "when": "Chip bill",
+      "title": "Trump says he will sign the AI chip export bill as China threatens countermeasures",
+      "summary": "Congress passed the chip curbs unanimously, Trump says he will not veto, and Beijing says it will retaliate if he signs.",
+      "story": [
+        "The Senate passed the Export Controls Modernization Act unanimously on Dec. 20, and the House followed 331-0 on Dec. 21 (CNBC, Axios). On Thursday, Dec. 24, Trump told NBC News he thinks it \"can cause lots of problems\" but that he is going to sign it and will not veto it (Axios, The Hill). As of Sunday, none of the coverage found reports an actual signing (CNBC, Axios).",
+        "The package bundles the AI Overwatch Act, the MATCH Act and the Chip Security Act. It tightens limits on advanced AI chip sales, requires 15 days of notice to Congress before some license approvals, and blocks sales of advanced chipmaking equipment to firms in adversary countries (CNBC, NPR). Momentum grew after Nvidia CEO Jensen Huang admitted to affairs, including one with a woman suspected of ties to Chinese intelligence (The Hill).",
+        "China's Commerce Ministry said it would \"assuredly take resolute countermeasures\" if the bill becomes law (Fox Business, Washington Examiner). Reuters reported that Beijing is weighing rare earth export curbs, as relayed by Fox News and the Washington Examiner. Trump earlier warned the bill could cause a trade war and could push stocks down (The Hill, Fox Business).",
+        "The administration separately extended the U.S.-China trade truce to July 10, 2027. A senior official told Reuters the chip bill was not a factor in that decision (Fox Business)."
+      ],
+      "facts": [
+        "The Senate passed the bill unanimously on Dec. 20 and the House passed it 331-0 on Dec. 21 (CNBC, Axios).",
+        "Trump told NBC News on Dec. 24 that he will sign it and will not veto it (Axios, The Hill).",
+        "Licenses for less powerful chips would require 15 days of notice to Congress (CNBC).",
+        "China's Commerce Ministry promised \"resolute countermeasures\" if it is enacted (Fox Business).",
+        "No outlet found reports that Trump has signed it yet."
+      ],
+      "flag": "Whether and when Trump signs is unconfirmed as of Sunday morning.",
+      "left": "Democrats say the bill corrects years of chip-industry lobbying that put profit ahead of security. Sen. Chuck Schumer said the days of Nvidia selling out national security to pad profits are ending, and Sen. Elizabeth Warren said the company lobbied to kill earlier versions (The Hill). They argue congressional oversight of licenses is needed because the administration approved sales to China that lawmakers did not trust. They also want the Huang episode investigated as a security lapse, not only a personal scandal.",
+      "right": "Conservatives split. Trump warned the bill could cause a trade war and hurt stocks, and the argument is that a delicate truce with Beijing and executive flexibility in negotiations should not be hemmed in by Congress (The Hill, Fox Business). China hawks in both parties answer that Beijing has used every opening to build its AI and military base, and that unanimous votes show the threat is real. Industry and allies like Japan and the EU also worry about costs and cooperation, which is the free-market objection.",
+      "next": "Watch for Trump's signature and any Chinese rare earth announcement. The U.S.-China truce now runs to July 10, 2027.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/"
+        ]
+      ]
+    },
+    {
+      "id": "ndaa",
+      "section": "politics",
+      "motif": "gavel",
+      "thread": "iran-war",
+      "when": "Defense bill",
+      "title": "Defense bill stalls in the Senate over Iran war limits, leaving it for the next Congress",
+      "summary": "The Senate fell four votes short of advancing the $1.15 trillion defense bill, ending a 65-year streak of passage.",
+      "story": [
+        "The Senate voted 56-42 early Sunday, Dec. 20, on whether to advance the fiscal 2027 National Defense Authorization Act, four votes short of the 60 needed (Defense News, Washington Examiner). It is the first time in 65 years the annual bill has not passed. The bill carried a $1.15 trillion topline.",
+        "Democrats wanted a vote on an amendment from Sens. Tammy Duckworth and Tim Kaine to end offensive U.S. operations against Iran. Armed Services Chairman Roger Wicker and ranking Democrat Jack Reed tried overnight to craft a deal for such a vote, and it failed (Washington Examiner). Wicker had claimed a veto-proof majority for the bill itself.",
+        "The House has passed four Iran war powers resolutions. The fourth passed 213-208 with four Republicans, after the Senate repeatedly rejected similar measures (The Hill). The Hill also reported that Trump threatened a veto tied to Iran war funding in the defense bill.",
+        "Defense News reports the bill is now likely to fall to a Democratic-controlled Congress after the new session starts in January. Congress can try again, so the bill may not be permanently dead."
+      ],
+      "facts": [
+        "The Senate procedural vote was 56-42 on Dec. 20, four short of 60 (Defense News).",
+        "The bill has passed Congress every year for 65 years until now (Washington Examiner).",
+        "The Duckworth-Kaine amendment would end offensive operations against Iran (Washington Examiner).",
+        "The House passed its fourth Iran war powers resolution 213-208 with four Republicans (The Hill).",
+        "Leaders can retry in January."
+      ],
+      "blindspot": "Coverage found came from center and right-leaning outlets; no fresh left-leaning reporting on the Dec. 20 vote turned up.",
+      "left": "Democrats argue Congress never authorized a war that began Feb. 28 and that a $1.15 trillion bill should not move without a vote on limits. The Constitution gives Congress the power to declare war, they say, and blocking a must-pass bill is the only leverage left after repeated war powers votes fell short in the Senate. Reed said an amendment vote could well have succeeded.",
+      "right": "Republicans say Democrats put troop pay and weapons planning at risk to score a point on a war the commander in chief is already running. Wicker argued the bill had a veto-proof majority behind it. Conservatives add that the administration treats the ceasefire as ending hostilities for War Powers purposes, and that attaching war limits to the defense bill invites a veto and leaves the military without its annual guidance.",
+      "next": "Leaders can retry the NDAA when Congress returns in January; the new Democratic-controlled House takes over then.",
+      "src": [
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/policy/defense/4840874/ndaa-annual-defense-bill-fails-senate/"
+        ],
+        [
+          "Defense News",
+          "C",
+          "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/"
+        ]
+      ]
+    },
+    {
+      "id": "kingtides",
+      "section": "local",
+      "motif": "storm",
+      "when": "Bay storms",
+      "title": "Fremont is dry today, but rain returns Monday and an atmospheric river follows Tuesday",
+      "summary": "A Saturday storm flooded Bay Area roads during king tides, and forecasters say the biggest storm of the week is still ahead.",
+      "story": [
+        "Huge waves and heavy rain flooded Bay Area roads and highways on Saturday, Dec. 26, during December's highest king tides, the San Francisco Chronicle reported. Floodwater covered Highway 101 in Marin County, and Russian River tributaries overtopped their banks in Sonoma County. A tornado warning covered coastal San Mateo County and SFO saw delays (SF Chronicle).",
+        "Gauges in the Santa Cruz Mountains and the coastal ranges of Marin and Sonoma counties recorded more than 3 inches, according to the National Weather Service as cited by the Chronicle. Officials had warned of up to 2.3 feet of flooding in low-lying shoreline areas.",
+        "The Chronicle says rain returns Monday and an atmospheric river is forecast for late Tuesday. The weather service expects Tuesday and Wednesday to bring the most impactful storm of the week, and saturated soil raises runoff and flood risk.",
+        "For Fremont, the forecast in our weather data shows fog today, then a 99% chance of rain Monday and 98% on Tuesday."
+      ],
+      "facts": [
+        "Saturday's storm hit during December's highest king tides (SF Chronicle).",
+        "Highway 101 flooded in Marin County (SF Chronicle).",
+        "Rain returns Monday and an atmospheric river is forecast for late Tuesday (SF Chronicle).",
+        "The weather service called Tuesday and Wednesday the most impactful part of the week (SF Chronicle).",
+        "Soil is already saturated, which raises flood risk (SF Chronicle)."
+      ],
+      "blindspot": "Only Bay Area and left-of-center outlets covered this storm in the results; no right-leaning coverage found.",
+      "left": "Environmental and local-government voices point to sea level rise and a warming climate as turning routine king tides into flood events, and press for more spending on shoreline adaptation and drainage. They also stress warning systems and aid for renters and low-income neighborhoods that sit in flood zones.",
+      "right": "Conservative commentators on California stress basics: maintained levees, drainage and flood channels, faster permitting for flood-control projects and less reliance on emergency declarations after the fact. They question whether climate-driven spending priorities have crowded out routine upkeep, and want accountability for how past flood funds were used.",
+      "next": "Watch Monday's rain and Tuesday night into Wednesday for the strongest storm; check NWS Bay Area for watches.",
+      "src": [
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/weather/article/king-tides-waves-bay-area-22598130.php"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/weather/article/king-tides-storm-flooding-christmas-22597057.php"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/weather/article/storm-travel-sfo-sierra-22598103.php"
+        ]
+      ]
+    },
+    {
+      "id": "deathrow",
+      "section": "local",
+      "motif": "scales",
+      "thread": "ca-death-row",
+      "when": "Monday hearing",
+      "title": "Newsom's death row commutations wait on Steinberg's confirmation hearing Monday",
+      "summary": "Darrell Steinberg's Dec. 28 hearing could give the California Supreme Court the fourth vote Newsom needs for most commutations.",
+      "story": [
+        "Newsom wants to convert all 548 death sentences to life without parole. About 380 of them need California Supreme Court approval, and after a hearing the court split 3-2, one vote short of the four required (KQED, Fox News). Newsom asked the court to appoint temporary justices or wait until his nominee, former Senate leader Darrell Steinberg, is seated (Fox News, KQED).",
+        "Steinberg's confirmation hearing before the Commission on Judicial Appointments is Monday, Dec. 28 (CalMatters, SF Chronicle). The seat has been vacant since Justice Martin Jenkins retired in October 2025, and Justice Kelli Evans recused herself because of her prior work in Newsom's administration (KQED).",
+        "Opponents include district attorneys from 29 counties, who sued arguing victims were not given a chance to be heard (CalMatters). Fox News reports Trump and 14 Republican attorneys general have condemned the plan. The court has not said whether Steinberg would take part in the decision.",
+        "Newsom's filing says he will move ahead in early January with the roughly 166 single-felony cases that do not need court approval (Fox News)."
+      ],
+      "facts": [
+        "The court split 3-2 on the plan; four votes are required (KQED).",
+        "The hearing is Monday, Dec. 28 (CalMatters).",
+        "Newsom asked for temporary justices or a delay until Steinberg is seated (Fox News).",
+        "Prosecutors from 29 counties filed suit (CalMatters).",
+        "The single-felony group does not need court approval (Fox News)."
+      ],
+      "left": "Supporters say a death penalty system that executes no one while 548 people wait is cruel and costly, and that the governor's clemency power exists for this moment. They argue individual reviews would create two classes of victims, as Newsom put it, and that a confirmed justice taking part in the vote is ordinary court procedure.",
+      "right": "Critics say a lame-duck governor is overriding jury verdicts and two statewide votes to keep the death penalty, and that skipping victim notice violates Marsy's Law. Prosecutors call the plan immoral, and conservatives argue that rushing a friendly appointee onto the bench to supply the deciding vote shows the process is political.",
+      "next": "Steinberg's hearing Monday, Dec. 28; Newsom leaves office Jan. 4 per the Daily Journal.",
+      "src": [
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12114197/california-supreme-court-considers-newsoms-move-to-clear-death-row"
+        ],
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/commentary/2026/12/newsom-could-still-win-commutations/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/us/newsom-asks-court-fill-in-justices-last-ditch-bid-clear-nearly-400-death-row"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/newsom-s-commutation-plan-depend-court-vacancy-22586769.php"
+        ]
+      ]
+    },
+    {
+      "id": "xmastruce",
+      "section": "world",
+      "motif": "swords",
+      "thread": "ukraine-us-rift",
+      "when": "Truce ends",
+      "title": "Russia hits Kyiv after the Christmas truce ends, and both sides allege violations",
+      "summary": "Missiles struck Kyiv about an hour after the ceasefire expired, and two more 48-hour pauses are planned.",
+      "story": [
+        "Russian missiles hit Kyiv about an hour after the U.S.-brokered Christmas ceasefire ended at 11:01 p.m. Friday, Dec. 26, Mayor Vitali Klitschko said, reporting 14 casualties including one death (The Hill/AP, NPR). Zelensky said about 3,000 apartment buildings lost heating, and water was cut in large parts of the city. Russia's Defense Ministry said it hit a heat and power plant that served the Ukrainian military.",
+        "During the truce, Russia said Ukraine broke it 3,210 times in 24 hours, while Ukraine's General Staff counted 7,383 Russian violations, 6,213 of them drone strikes (The Hill/AP). The AP could not verify either side's figures.",
+        "Trump announced two more 48-hour pauses, Dec. 31 to Jan. 2 and Jan. 6 to Jan. 8, plus a prisoner exchange of 3,404 people (The Hill, Axios). The Kremlin said it had received no concrete proposals on extending the truce. Zelensky said he warned Trump hours before a heavy Russian attack earlier in the week (Axios).",
+        "Zelensky warns Russia is stockpiling missiles for a new large strike (Fox News)."
+      ],
+      "facts": [
+        "The truce ran from 11:01 p.m. Wednesday to 11:01 p.m. Friday (The Hill/AP).",
+        "Klitschko reported 14 casualties including one death in Kyiv (The Hill/AP).",
+        "Russia counted 3,210 Ukrainian violations; Ukraine counted 7,383 Russian ones (The Hill/AP).",
+        "The next planned pauses are Dec. 31-Jan. 2 and Jan. 6-8 (Axios).",
+        "A prisoner exchange of 3,404 people was announced (The Hill)."
+      ],
+      "left": "Progressive and center-left outlets stress the civilian toll and say Russia treats every pause as cover to restock. They argue the U.S. should press Putin harder, keep aid flowing and not pressure Kyiv into territorial concessions, and that Trump's holiday-truce diplomacy has produced announcements without enforcement.",
+      "right": "Right-leaning outlets such as Fox News stress that Russia hit Kyiv right after the truce ended and that Trump's push produced a prisoner swap and pauses where past efforts produced none. Conservative skeptics of open-ended aid say a negotiated end is the realistic goal and Europe should carry more of the burden.",
+      "next": "The next 48-hour pause starts Dec. 31; watch for a large Russian strike before then.",
+      "src": [
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire"
+        ]
+      ]
+    },
+    {
+      "id": "trucetariff",
+      "section": "economy",
+      "motif": "coins",
+      "when": "Trade truce",
+      "title": "U.S. and China extend their trade truce six months to July 10, 2027",
+      "summary": "Bessent and Greer announced the extension, but it does not cover export controls, and the chip bill still threatens it.",
+      "story": [
+        "Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced on Dec. 23 that the U.S.-China trade truce will run to July 10, 2027, six months past the old Jan. 10 expiry (CNBC, Fox Business). China's Commerce Ministry confirmed it and said talks will continue through the existing consultation mechanism.",
+        "The truce grows out of the October 2025 Busan deal between Trump and Xi. A senior administration official told Reuters the extension does not cover export controls and that the chip bill was not a factor (Fox Business). U.S. officials have complained that American companies struggle to get enough rare earths and other critical minerals from China under the deal (CNBC).",
+        "The Washington Examiner reports Beijing is weighing rare earth curbs if Trump signs the chip bill, and China refines most of the world's magnet rare earths (Washington Examiner, Fox News). An FDD analyst argued a full cutoff would also hurt China's economy."
+      ],
+      "facts": [
+        "The extension runs to July 10, 2027 (CNBC).",
+        "The previous deadline was Jan. 10, 2027 (CNBC).",
+        "It does not cover export controls (Fox Business).",
+        "China's Commerce Ministry confirmed the extension (CNBC).",
+        "China accounted for 91% of refined magnet rare earths in 2024, per the IEA (Fox News)."
+      ],
+      "blindspot": "No left-leaning outlet coverage of the extension turned up in these searches.",
+      "left": "Progressive critics say tariffs and truces by announcement raise costs for households and farmers while delivering vague promises, and that stable rules and allied coordination would work better. They want any deal to include enforceable labor and climate terms.",
+      "right": "Conservative commentators split. Supporters in the Washington Examiner's pages say reciprocity and a return to the status quo are right. Skeptics argue Beijing's commitments, such as soybean purchases, are hard to enforce and do little to slow China's push to dominate manufacturing.",
+      "next": "Trump's signature on the chip bill and any Chinese response; the truce itself now expires July 10, 2027.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/policy/energy-and-environment/4843551/china-chip-ban-supply-rare-earths/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths"
+        ]
+      ]
+    },
+    {
+      "id": "holidaywk",
+      "section": "stocks",
+      "motif": "chart",
+      "thread": "ai-trade-selloff",
+      "when": "Year-end week",
+      "title": "Wall Street returns Monday with the Fed minutes as the week's main event",
+      "summary": "Stocks ended the Christmas Eve half day higher, and investors now look to Wednesday's minutes from a hawkish December Fed meeting.",
+      "story": [
+        "The S&P 500 rose 0.71% to 7,430.93 in the shortened Christmas Eve session, the Dow added 0.86% to 50,539.15 and the Nasdaq gained 0.63% to 25,187.15 (CNBC; levels from our market data). The S&P 500 is still nearly 5% below its record close, CNBC reported. Markets are closed through the weekend.",
+        "The main scheduled event is Wednesday's minutes from the Fed's Dec. 8-9 meeting, when the central bank raised rates to 4%-4.25% on a 12-0 vote and projected two more hikes in 2027 (CNBC, Fox Business). Reuters says policymakers are divided over how many hikes 2027 will need, with a hike projected at the late-January meeting (Reuters via Kitco).",
+        "Trading volumes are expected to be thin in a light week for data (Reuters via Kitco). The Dow closed above 50,000 on Dec. 22 as the trade truce was extended (CNBC). The 10-year Treasury yield is 5.03%, and bitcoin is near $49,768 in our data.",
+        "Among watchlist names, all six of our tracked stocks gained or slipped less than 1.5%, so none carries a move over 2%."
+      ],
+      "facts": [
+        "The S&P 500 closed at 7,430.93 on Dec. 24, up 0.71%.",
+        "The Fed raised rates to 4%-4.25% on Dec. 9 on a 12-0 vote (CNBC).",
+        "Fed projections show two more hikes in 2027 (CNBC).",
+        "The Fed minutes are due Wednesday, Dec. 30 (Reuters via Kitco).",
+        "The next watchlist earnings are Microsoft and Tesla on Jan. 27."
+      ],
+      "why": "The minutes show how split the Fed is on 2027 hikes, which matters for tech valuations and a 10-year yield above 5%. Thin year-end trading can exaggerate moves.",
+      "next": "Fed minutes Wednesday, Dec. 30; markets reopen Monday, Dec. 28.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+        ],
+        [
+          "Reuters via Kitco",
+          "C",
+          "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
+        ]
+      ]
+    },
+    {
+      "id": "starship",
+      "section": "engineering",
+      "motif": "rocket",
+      "when": "Double catch",
+      "title": "SpaceX catches both Starship stages on Flight 16, the first full recovery of an orbital rocket",
+      "summary": "The tower caught the booster Dec. 21 and the ship Dec. 22; neither vehicle has flown again yet.",
+      "story": [
+        "SpaceX's launch tower caught the Super Heavy V3 booster about 6.5 minutes after liftoff on Dec. 21, then caught Ship 43 on Dec. 22 after a roughly 22.5-hour flight that included deploying 24 next-generation Starlink V3 satellites (Space.com, CNBC). Space.com called it the first full recovery of an orbital rocket.",
+        "One booster engine failed to relight, but the catch still worked (CNBC). Flight 15 in November caught the ship but lost the booster, and Flight 16 was delayed a day by a fuel leak at the pad.",
+        "Musk posted that both vehicles are in good shape and will be reflown. Analysts told CNBC reuse is unproven and watch turnaround time and launch cadence. TechCrunch also reported the milestone."
+      ],
+      "facts": [
+        "The booster was caught Dec. 21 and the ship Dec. 22 (Space.com).",
+        "Ship 43 deployed 24 Starlink V3 satellites (Space.com).",
+        "One booster engine failed to relight (CNBC).",
+        "Musk says both stages will be reflown (CNBC).",
+        "No reflight date has been announced (CNBC)."
+      ],
+      "why": "Catching both stages is the core requirement for rapid, cheap reuse. Reflying them would test whether it works.",
+      "next": "Watch for SpaceX naming the reflight vehicle and the next flight date.",
+      "src": [
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html"
+        ]
+      ]
+    },
+    {
+      "id": "auroradc",
+      "section": "engineering",
+      "motif": "pylon",
+      "when": "Flexible data center",
+      "title": "Nvidia and Emerald AI plan a 96-megawatt data center that can throttle for the grid",
+      "summary": "The Aurora project in Manassas, Virginia is designed to cut its power draw when the grid is strained.",
+      "story": [
+        "IEEE Spectrum describes Aurora as a 96 MW Nvidia and Emerald AI project in Manassas, Virginia, with operations starting in early 2027. It is designed to reduce its electricity demand, expected at about 20%, when utility Dominion Energy or grid operator PJM signals strain (IEEE Spectrum).",
+        "Software tells some workloads to pause, slow or delay while others run at full speed, and it can limit power to certain GPUs, rather than switching to backup generators. Compute comes online 8 MW at a time, with testing starting in March (IEEE Spectrum). Nvidia will be the tenant, so its own jobs are the test (IEEE Spectrum).",
+        "Axios reported that Digital Realty is building the facility. An earlier Phoenix trial cut a 96-GPU cluster's use by 25% for three hours (Nvidia case study). PJM is the country's most capacity-constrained grid operator (IEEE Spectrum)."
+      ],
+      "facts": [
+        "Aurora is a 96 MW project in Manassas, Virginia (IEEE Spectrum).",
+        "Operations start in early 2027 (IEEE Spectrum).",
+        "The target is about a 20% demand cut on utility signals (IEEE Spectrum).",
+        "Capacity comes online 8 MW at a time (IEEE Spectrum).",
+        "PJM is the most capacity-constrained U.S. grid operator (IEEE Spectrum)."
+      ],
+      "why": "Grid hookups are the bottleneck for AI data centers. Flexible loads could get capacity online faster without new plants.",
+      "next": "Testing begins in March 2027.",
+      "src": [
+        [
+          "IEEE Spectrum",
+          "C",
+          "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2025/10/29/nvidia-data-center-aurora-ai-electric-bill"
+        ],
+        [
+          "MIT Technology Review",
+          "C",
+          "https://www.technologyreview.com/2026/06/16/1138591/data-center-online-quickly-electric-grid-flex/"
+        ]
+      ]
+    },
+    {
+      "id": "yangmills",
+      "section": "science",
+      "motif": "atom",
+      "when": "AI math",
+      "title": "AI-built constructions make partial progress on the Yang-Mills Millennium problem",
+      "summary": "Two teams built the field at short distances, but the mass gap, the heart of the prize, is untouched.",
+      "story": [
+        "Quanta Magazine reported on Dec. 9 that Northwestern's Ethan Sussman and Anthropic's Levent Alp\u00f6ge, working with Claude, constructed a Yang-Mills field that is unique at short distances. Claude produced a 1,000-page outline that grew to a 1,400-page proof, posted Nov. 9 with a Lean verification added Nov. 20 (Quanta).",
+        "OpenAI released a similar short-distance construction in October (Quanta). Neither shows uniqueness at long distances, and neither addresses the mass gap (Science, Quanta).",
+        "Antti Kupiainen reportedly believes a full solution is now very likely within reach. Science named AI's transformation of math its 2026 Breakthrough of the Year."
+      ],
+      "facts": [
+        "The Alp\u00f6ge-Sussman work covers short distances only (Quanta).",
+        "The proof reached 1,400 pages with a Lean version posted Nov. 20 (Quanta).",
+        "OpenAI released a similar result in October (Quanta).",
+        "The mass gap is not claimed (Science).",
+        "Science's 2026 Breakthrough of the Year was AI-driven math (Science)."
+      ],
+      "why": "Machine-built, formally verified proofs of hard physics math would change how research works. The prize problem is still open.",
+      "next": "Watch for a human-readable manuscript from Sussman and responses on long-distance uniqueness.",
+      "src": [
+        [
+          "Quanta Magazine",
+          "C",
+          "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+        ],
+        [
+          "Science",
+          "C",
+          "https://www.science.org/content/article/ai-rivals-tackle-one-physics-deepest-mathematical-challenges"
+        ],
+        [
+          "Science",
+          "C",
+          "https://www.science.org/content/article/breakthrough-2026"
+        ]
+      ]
+    },
+    {
+      "id": "pretrain",
+      "section": "ai",
+      "motif": "automaton",
+      "thread": "ai-pacing",
+      "when": "Pretraining block",
+      "title": "Anthropic will block Claude from helping pretrain new AI models, drawing criticism",
+      "summary": "The safeguards cover training data, tokenizers, architectures, optimizers and scaling, and Musk, Nvidia and open-source voices object.",
+      "story": [
+        "Anthropic announced on Dec. 19 that its newest Opus model will refuse help with pretraining, including training data, tokenizers, model architectures, optimizers and scaling (CNBC). Users are told when work is blocked and can use an older model. Anthropic says the blocks will not be perfect and may flag some legitimate LLM-training work.",
+        "Anthropic argues compute-multiplier ideas spread through papers, leaks and job changes and cannot be recalled. Co-founder Sam McCandlish called it the right thing for safety (CNBC). The company also delayed its next major pretraining run by at least six weeks and is testing a 14-day wait before using a new model to build successors.",
+        "Elon Musk and Hugging Face CEO Cl\u00e9ment Delangue criticized the move, and Bloomberg reports critics from Nvidia, Musk and open-source circles accuse Anthropic of using safety as cover to hobble rivals (Bloomberg, TechCrunch). Reports differ on whether the limits apply to Opus 5.6 or only the next model."
+      ],
+      "facts": [
+        "Announced Dec. 19 (CNBC).",
+        "Blocks cover data, tokenizers, architectures, optimizers and scaling (CNBC).",
+        "Pretraining of the next model is delayed at least six weeks (CNBC).",
+        "Critics include Musk and Delangue (Bloomberg).",
+        "Which model is affected is unclear in coverage."
+      ],
+      "flag": "Reports differ on whether the limits apply to Opus 5.6 or only a later model.",
+      "why": "It is a rare case of a lab restricting AI help with AI research. It tests whether safety rules can hold when rivals do not follow.",
+      "left": "Safety advocates welcome a lab limiting recursive improvement and want similar rules enforced across the industry, possibly via a federal agency like the one Altman proposed Dec. 23 (TechCrunch).",
+      "right": "Critics on the right and in tech say a private firm deciding what research is allowed risks entrenching incumbents and handing China an edge. Washington Examiner framed Altman's agency pitch as a limit on AI progress.",
+      "next": "Watch for Anthropic's clarification on scope and rivals' responses in January.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-s-claude-limits-draws-critics-from-nvidia-musk-open-source"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
+        ]
+      ]
+    }
+  ],
+  "briefs": [
+    "Sam Altman proposed a new federal AI agency with an international counterpart, and Sen. Mark Warner doubted it would happen (TechCrunch, Dec. 23).",
+    "Trump signed the farm bill, which delays SNAP cuts for two years (Washington Examiner).",
+    "Trump signed a tariff on anthracite coal imports (Washington Examiner).",
+    "OpenAI and Anthropic floated multimillion-dollar deals for unreleased frontier models (Axios, Dec. 21)."
+  ]
+}
