@@ -1,0 +1,1323 @@
+{
+  "updatedAt": "2027-01-01T00:10:00Z",
+  "label": "Afternoon edition",
+  "summary": "Keanu, **Democrats plan a Jan. 5 House vote on Cuba** after Trump's Dec. 28 Havana strikes, and a Cuban official says no talks with Washington exist (The Hill, CNN). Republicans are split, with Thune and Jordan backing the reasoning while Sens. Lee, Curtis, Cassidy and Moran want Congress involved (Fox News, Washington Examiner). Axios and CNN report Trump met his national security team on Iran, and he told Axios he has made no decision on new strikes. Stocks fell again on the year's last day, with the S&P 500 at 7,242.62 midafternoon as the 10-year yield hit 5.20% and WTI rose 5.5% (Bloomberg, CNBC). Trump set a **15% tariff on refined copper** for Jan. 1 and lifted tariffs on Canadian cars and parts to 35% (CNBC, Axios, Fox Business). Google disclosed that an attacker **stole code for two Gemini 4 models**, and Alphabet called the breach material in an SEC filing (CNBC, Bloomberg). Closer to home, a **high-tide storm threatens Bay Area flooding** near 6 a.m. Friday (SF Chronicle). Justice Steinberg faces a bid to bar him from Newsom's death row case (KQED, SF Chronicle). In science, Nature papers report **superconductivity near 270 K** under crushing pressure, and Bennu samples hold life's phosphorus building blocks (Nature, NASA).",
+  "alerts": [
+    {
+      "text": "The House votes Jan. 5 on a Cuba war powers resolution, and Sen. Coons plans a Jan. 27 hearing with Rubio.",
+      "level": "watch",
+      "story": "cuba"
+    },
+    {
+      "text": "Rain lines up with a high tide just after 6 a.m. Jan. 1, and Highway 101 near SFO is the most exposed stretch, so allow extra travel time.",
+      "level": "high",
+      "story": "storm"
+    },
+    {
+      "text": "California's minimum wage rises to $17.40 an hour on Jan. 1 (CalMatters), and many new state laws start the same day.",
+      "level": "info"
+    },
+    {
+      "text": "A 15% refined copper tariff starts Jan. 1 and Canadian auto tariffs rise to 35%, and markets reopen Monday, Jan. 4.",
+      "level": "watch",
+      "story": "copper"
+    }
+  ],
+  "highlights": [
+    {
+      "story": "cuba",
+      "text": "House Democrats plan a Jan. 5 Cuba war powers vote while Havana denies any talks with Washington."
+    },
+    {
+      "story": "iran",
+      "text": "Trump weighs new Iran strikes after a Mar-a-Lago security meeting and says no decision has been made."
+    },
+    {
+      "story": "markets",
+      "text": "Stocks slide on the year's last day as the 10-year yield hits 5.20% and oil jumps."
+    },
+    {
+      "story": "aibreach",
+      "text": "Google says an attacker stole code for two Gemini 4 models, and Alphabet called the breach material."
+    },
+    {
+      "story": "storm",
+      "text": "Rain and high tides raise Bay Area flood risk near 6 a.m. on New Year's Day."
+    }
+  ],
+  "stat": {
+    "label": "10-year Treasury yield",
+    "value": "5.20%",
+    "note": "Highest close on a year's final trading day since 1999, Bloomberg reports"
+  },
+  "markets": {
+    "asOf": "Thu Dec 31, 1:39 PM ET",
+    "wrap": "Stocks slid again on the last session of 2026, with the S&P 500 down 1.21% to 7,242.62 at 1:39 PM ET (Bloomberg, CNBC). Bloomberg tied the move to **oil surging on fresh war worries**, doubts about tech and the chance of more Fed hikes next year, and CNBC said the S&P 500 was on a four-day losing streak that trimmed its 2026 gain to about 6%. The 10-year Treasury yield hit 5.20%, which Bloomberg called the highest close for a year's final trading day since 1999, and WTI crude rose 5.50% to $80.56. The Fed's December minutes, released Wednesday, showed all policymakers agreed a second quarter-point hike was needed this month and some wanted a half-point (CNBC). **Every watchlist stock fell about 1% to 1.6%**, led by NVDA, and none moved more than 2%.",
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "price": "7,242.62",
+        "raw": 7242.62,
+        "change": "-1.21%",
+        "dir": "down",
+        "time": 1798742358,
+        "spark": [
+          7344.73,
+          7404.2,
+          7401.26,
+          7405.98,
+          7297.07,
+          7222.54,
+          7257.08,
+          7258.07,
+          7046.57,
+          7066.17,
+          6984.58,
+          6893.46,
+          6974.08,
+          7196.6,
+          7301.33,
+          7349.16,
+          7318.07,
+          7378.44,
+          7430.93,
+          7418.97,
+          7393.4,
+          7331.44,
+          7242.62
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "price": "49,384.79",
+        "raw": 49384.79,
+        "change": "-1.16%",
+        "dir": "down",
+        "time": 1798742357,
+        "spark": [
+          50823.73,
+          50935.33,
+          51257.32,
+          51156.87,
+          50760.79,
+          50420.61,
+          50738.8,
+          50735.17,
+          49148.59,
+          48993.88,
+          48499.55,
+          47713.51,
+          47916.42,
+          48973.79,
+          49574.63,
+          49799.83,
+          49781.23,
+          50106.46,
+          50539.15,
+          50481.92,
+          50455.94,
+          49962.51,
+          49384.58
+        ]
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "Nasdaq",
+        "price": "24,382.94",
+        "raw": 24382.943,
+        "change": "-1.40%",
+        "dir": "down",
+        "time": 1798742357,
+        "spark": [
+          24479.21,
+          24800.05,
+          24689.01,
+          24773.02,
+          24186.78,
+          23826.04,
+          24026.11,
+          24063.38,
+          23334.34,
+          23587.96,
+          23308.75,
+          23106.43,
+          23448.5,
+          24420.18,
+          24888.18,
+          25017.28,
+          24745.98,
+          25028.96,
+          25187.15,
+          25090.63,
+          24936.33,
+          24729.82,
+          24382.94
+        ]
+      },
+      {
+        "symbol": "^TNX",
+        "name": "10-yr Treasury",
+        "price": "5.20%",
+        "raw": 5.204,
+        "change": "+2.93%",
+        "dir": "up",
+        "time": 1798741454,
+        "spark": [
+          4.92,
+          5.05,
+          5.08,
+          5.08,
+          5.02,
+          5.0,
+          5.0,
+          4.94,
+          4.93,
+          4.88,
+          4.86,
+          4.84,
+          4.89,
+          4.97,
+          4.98,
+          5.01,
+          5.01,
+          5.03,
+          5.03,
+          5.04,
+          5.06,
+          5.06,
+          5.2
+        ]
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "price": "$80.56",
+        "raw": 80.56,
+        "change": "+5.50%",
+        "dir": "up",
+        "time": 1798740299,
+        "spark": [
+          82.4,
+          86.41,
+          86.99,
+          84.36,
+          83.15,
+          81.59,
+          82.29,
+          82.01,
+          81.91,
+          77.2,
+          77.52,
+          76.08,
+          78.34,
+          81.51,
+          81.25,
+          81.94,
+          84.34,
+          81.29,
+          80.93,
+          79.89,
+          78.93,
+          76.36,
+          80.56
+        ]
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "Bitcoin",
+        "price": "$49,035",
+        "raw": 49035.18,
+        "change": "-1.81%",
+        "dir": "down",
+        "time": 1798742356,
+        "spark": [
+          59535.66,
+          59621.58,
+          58867.99,
+          52760.89,
+          45358.29,
+          43018.34,
+          46408.95,
+          47403.43,
+          47297.52,
+          50420.13,
+          46876.63,
+          46930.45,
+          47602.06,
+          47585.77,
+          45696.64,
+          44234.39,
+          43988.54,
+          44772.54,
+          45702.83,
+          47046.84,
+          46406.33,
+          44984.32,
+          47983.52,
+          46998.79,
+          49187.5,
+          49856.13,
+          49297.64,
+          49236.99,
+          48965.03,
+          48033.08,
+          49938.2,
+          49035.18
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": "$134.46",
+        "raw": 134.455,
+        "change": "-1.62%",
+        "dir": "down",
+        "time": 1798742358,
+        "spark": [
+          152.55,
+          156.67,
+          151.72,
+          150.57,
+          138.81,
+          130.87,
+          129.86,
+          132.82,
+          125.57,
+          127.53,
+          123.62,
+          119.22,
+          123.28,
+          137.77,
+          141.22,
+          141.44,
+          134.93,
+          140.81,
+          141.83,
+          141.85,
+          140.11,
+          136.67,
+          134.46
+        ]
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": "$336.69",
+        "raw": 336.695,
+        "change": "-0.97%",
+        "dir": "down",
+        "time": 1798742356,
+        "spark": [
+          354.0,
+          351.19,
+          350.95,
+          346.85,
+          345.87,
+          349.46,
+          354.05,
+          352.27,
+          341.43,
+          338.65,
+          332.67,
+          327.68,
+          326.57,
+          328.73,
+          337.76,
+          342.01,
+          341.54,
+          342.43,
+          345.67,
+          343.76,
+          343.4,
+          339.98,
+          336.7
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": "$455.53",
+        "raw": 455.53,
+        "change": "-1.44%",
+        "dir": "down",
+        "time": 1798742358,
+        "spark": [
+          487.2,
+          475.46,
+          476.54,
+          467.11,
+          450.0,
+          458.57,
+          476.88,
+          457.89,
+          441.6,
+          439.91,
+          428.19,
+          422.28,
+          422.29,
+          439.2,
+          452.15,
+          458.76,
+          458.91,
+          460.21,
+          466.63,
+          463.73,
+          461.84,
+          462.17,
+          455.53
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": "$279.09",
+        "raw": 279.09,
+        "change": "-1.05%",
+        "dir": "down",
+        "time": 1798742357,
+        "spark": [
+          295.16,
+          299.98,
+          291.63,
+          291.71,
+          285.39,
+          287.75,
+          284.55,
+          282.54,
+          271.98,
+          268.85,
+          266.59,
+          262.57,
+          266.0,
+          279.92,
+          282.49,
+          290.16,
+          289.92,
+          289.42,
+          292.91,
+          290.16,
+          285.55,
+          282.05,
+          279.09
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": "$386.45",
+        "raw": 386.45,
+        "change": "-0.28%",
+        "dir": "down",
+        "time": 1798742356,
+        "spark": [
+          413.73,
+          424.46,
+          424.59,
+          424.76,
+          410.65,
+          368.12,
+          364.7,
+          349.02,
+          347.87,
+          349.17,
+          362.57,
+          366.18,
+          363.56,
+          376.03,
+          393.33,
+          391.54,
+          392.16,
+          394.02,
+          393.52,
+          385.83,
+          384.24,
+          387.54,
+          386.42
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": "$268.89",
+        "raw": 268.89,
+        "change": "-1.09%",
+        "dir": "down",
+        "time": 1798742357,
+        "spark": [
+          258.74,
+          262.48,
+          262.47,
+          258.78,
+          254.52,
+          255.26,
+          259.43,
+          257.55,
+          249.89,
+          252.39,
+          253.28,
+          250.87,
+          250.29,
+          259.43,
+          264.38,
+          269.62,
+          272.83,
+          273.24,
+          274.21,
+          274.04,
+          273.99,
+          271.84,
+          268.88
+        ]
+      }
+    ]
+  },
+  "earnings": [
+    {
+      "symbol": "MSFT",
+      "date": "2027-01-27",
+      "when": ""
+    },
+    {
+      "symbol": "TSLA",
+      "date": "2027-01-27",
+      "when": ""
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2027-02-03",
+      "when": ""
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2027-02-04",
+      "when": ""
+    },
+    {
+      "symbol": "AMZN",
+      "date": "2027-02-04",
+      "when": ""
+    }
+  ],
+  "weather": {
+    "place": "Fremont, CA",
+    "tz": "America/Los_Angeles",
+    "current": {
+      "temp": 52.3,
+      "feels": 50.2,
+      "hum": 90,
+      "wind": 4.7,
+      "cond": "cloudy"
+    },
+    "days": [
+      {
+        "date": "2026-12-30",
+        "hi": 57,
+        "lo": 50,
+        "cond": "drizzle",
+        "pop": 87
+      },
+      {
+        "date": "2026-12-31",
+        "hi": 55,
+        "lo": 47,
+        "cond": "rain",
+        "pop": 87
+      },
+      {
+        "date": "2027-01-01",
+        "hi": 53,
+        "lo": 44,
+        "cond": "drizzle",
+        "pop": 24
+      },
+      {
+        "date": "2027-01-02",
+        "hi": 55,
+        "lo": 43,
+        "cond": "drizzle",
+        "pop": 81
+      },
+      {
+        "date": "2027-01-03",
+        "hi": 54,
+        "lo": 48,
+        "cond": "rain",
+        "pop": 97
+      },
+      {
+        "date": "2027-01-04",
+        "hi": 60,
+        "lo": 50,
+        "cond": "drizzle",
+        "pop": 48
+      },
+      {
+        "date": "2027-01-05",
+        "hi": 59,
+        "lo": 52,
+        "cond": "drizzle",
+        "pop": 55
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "cuba",
+      "section": "politics",
+      "motif": "swords",
+      "thread": "cuba-strike",
+      "when": "War powers",
+      "title": "Democrats plan Jan. 5 House vote on Cuba as Havana denies any talks with Washington",
+      "summary": "A House war powers vote on Cuba is set for Jan. 5 after the Dec. 28 Havana strikes, and Cuba says no negotiations exist.",
+      "story": [
+        "President Trump ordered strikes on drone and missile sites in Havana on Dec. 28, and Democrats now plan a House floor vote on Jan. 5 on a resolution barring further hostilities against Cuba, The Hill and Axios report. Rep. Gregory Meeks set the vote, and Democrats take control of both chambers on Jan. 3. A Cuban deputy foreign minister told CNN there is no negotiation or structured dialogue with the U.S., which contradicts Trump's claim that Secretary of State Marco Rubio is talking with Cuban officials.",
+        "The administration says the strikes hit a naval shipyard and a military facility that held Cuban drones and missiles. Rubio called the drones a direct threat to U.S. national security, and Trump sent Congress the notice the War Powers Resolution requires within 48 hours, the Washington Examiner reports. Rubio also told congressional leaders that the law requires a threat but not an imminent one, according to incoming committee chairs cited by The Hill. Fox News notes the Justice Department has not yet laid out its legal basis.",
+        "Reaction has split along and across party lines. Sen. Chuck Schumer said an hourlong briefing showed no shred of an imminent threat, and Rep. Jim Himes said Rubio got into something like a shouting match with members on a call (Washington Examiner). Sens. Mike Lee and John Curtis want a fuller explanation, and Sens. Bill Cassidy and Jerry Moran say Congress should authorize action absent an imminent threat. Rep. Thomas Massie and Sen. Rand Paul oppose the operation, while Republican leaders including John Thune and Jim Jordan back Trump's reasoning (Fox News).",
+        "A resolution that passes still faces a likely veto, and an override needs two-thirds of both chambers. Sen. Chris Coons plans a Jan. 27 hearing with Rubio. The House vote will show how many Republicans will break with Trump."
+      ],
+      "flag": "The administration has not published the legal basis for the strikes. Vote timing and counts depend on the new Congress.",
+      "facts": [
+        "Trump ordered strikes on Havana military sites on Dec. 28 (The Hill, Fox News).",
+        "The House war powers vote is set for Jan. 5 (The Hill, Axios).",
+        "A Cuban deputy foreign minister told CNN there is no negotiation with the U.S.",
+        "Trump notified Congress within the 48-hour War Powers window (Washington Examiner).",
+        "Sen. Chris Coons plans a Jan. 27 hearing with Rubio (The Hill)."
+      ],
+      "left": "Progressives argue the Constitution gives Congress the power to start wars, and that striking a country without authorization, and without showing an imminent threat, sets a dangerous precedent. They point to Schumer's and Warner's demands for a legal justification and say Rubio's view that any threat is enough would let presidents strike almost anywhere. With the Iran war already in its tenth month, they say Congress must reassert its role before another conflict grows.",
+      "right": "Conservatives argue Article II lets a president defend the country with limited force, and that destroying drone and missile stockpiles 90 miles from Florida is a limited, defensible act. They note that presidents of both parties have struck abroad without authorization, and that a Cuba tied to Russia and China is a real security problem. Many also say a war powers vote would only signal weakness to adversaries, and that a vote timed for the new Democratic majority is political.",
+      "next": "Jan. 5 House vote on the Cuba war powers resolution; Coons hearing with Rubio on Jan. 27.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries"
+        ],
+        [
+          "CNN",
+          "LL",
+          "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/white-house/4848234/trump-informs-congress-cuba-strikes/"
+        ]
+      ]
+    },
+    {
+      "id": "chipbill",
+      "section": "politics",
+      "motif": "chip",
+      "when": "Chip export law",
+      "title": "Trump lets a chip export crackdown on China become law without his signature",
+      "summary": "Trump will not sign the Export Controls Modernization Act, but it still becomes law, banning Blackwell chip sales to China.",
+      "story": [
+        "President Trump said on Dec. 27 that he will not sign the Export Controls Modernization Act of 2026 but will let it become law, CNBC and Axios report. CNBC says it takes effect Jan. 1. The bill passed the Senate by unanimous consent and the House 331-0. It bans sales of Nvidia's advanced Blackwell chips to China, requires the administration to notify Congress when it approves certain chip sales there, and raises penalties for export violations.",
+        "Trump wrote on Truth Social that the bill is not necessary and does serious damage to the relationship with China, and he said it hurts farmers, Fox Business reports. He had signaled days earlier that he would sign it. Nvidia shares fell nearly 3% on Monday, Dec. 28, CNBC reported. The bill also requires location verification technology on shipments to limit diversion.",
+        "CNBC reports China's Commerce Ministry warned last week of retaliation that could disrupt global semiconductor supply chains. The bill grew out of concern that advanced Nvidia technology had been diverted to China. The Hill notes Trump had earlier warned that the bill could push stocks down substantially.",
+        "Fox Business says exact timing depends on when Congress formally sent the bill, so the effective date could differ from the Jan. 1 figure CNBC gives."
+      ],
+      "flag": "The exact effective date differs by report.",
+      "facts": [
+        "The bill passed the Senate by unanimous consent and the House 331-0 (CNBC).",
+        "It bans Blackwell chip sales to China and adds location verification on shipments (CNBC, Axios).",
+        "Trump said he won't sign it but did not say he would veto it (The Hill).",
+        "Nvidia fell nearly 3% on Dec. 28 after his announcement (CNBC).",
+        "China's Commerce Ministry threatened retaliation (CNBC)."
+      ],
+      "left": "Progressives note that a 331-0 House vote and unanimous Senate passage show the bipartisan concern about advanced AI chips reaching Beijing. They say a president who lets the bill pass while attacking it shows export policy is being shaped by business relationships and trade-truce politics, not national security. They want strict enforcement and congressional oversight of every approved chip sale.",
+      "right": "Conservatives split. Hawks say the bill closes loopholes and keeps the best AI hardware from a strategic rival, and they see the margin as a rebuke of any deal-making that trades security for access. Trump's defenders say the president should control export licensing, that the bill ties his hands in talks with Beijing, and that retaliation such as rare earth limits could hurt farmers and manufacturers.",
+      "next": "China's response after the law takes effect, and any Commerce rules on chip sales.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+        ]
+      ]
+    },
+    {
+      "id": "vetoes",
+      "section": "politics",
+      "motif": "gavel",
+      "when": "Vetoes",
+      "title": "Trump vetoes three more bills as Congress prepares to change hands",
+      "summary": "Trump vetoed a Colorado water project, permitting tweaks and a California tribal land bill on Dec. 30.",
+      "story": [
+        "President Trump vetoed three bills on Wednesday, Dec. 30, The Hill reports. One would have finished the Arkansas Valley Conduit, a pipeline for southeastern Colorado, and his veto message said the project costs more than an earlier version he had already vetoed. A second would have narrowed which projects are exempt from National Historic Preservation Act reviews, and Trump said it would weaken a core part of the permitting package known as BAAJA.",
+        "The third would have placed Bureau of Land Management land in California into trust for the Pechanga Band of Indians. The Hill reports Trump cited tribal leaders' opposition to his policies, including the permitting bill. Sen. Martin Heinrich called on Congress to override the permitting veto.",
+        "The vetoes follow the Epstein files fight. Trump vetoed a second Epstein transparency bill on Dec. 16 and called it unconstitutional, Fox News and Axios reported. The House voted 415-5 to override on Dec. 17, and The Hill's year-end roundup says the Senate then voted 98-1, the first override of a Republican president's veto by a GOP-led Congress since 1931.",
+        "Democrats take control of both chambers on Jan. 3, which will change how often a veto can be tested."
+      ],
+      "flag": "The Hill's year-end roundup is the only source found for the 98-1 Senate override vote.",
+      "facts": [
+        "Trump vetoed three bills on Dec. 30 (The Hill).",
+        "The bills covered a Colorado pipeline, permitting exemptions and California tribal land.",
+        "Trump vetoed an Epstein files bill on Dec. 16 (Axios, Fox News).",
+        "The House overrode that veto 415-5 (NPR).",
+        "The Hill reports the Senate voted 98-1 to override."
+      ],
+      "left": "Progressives say the vetoes show a president who uses his pen against bipartisan bills, and that the lopsided Epstein override proves even Republicans will not back that. They note a tribal land bill was killed over a political dispute with tribal leaders. They expect the new Democratic majority to force more votes and put the vetoes on the record.",
+      "right": "Conservatives say the vetoes are ordinary checks on spending and legal overreach. They argue a water project whose cost has grown should face scrutiny, and that weakening permitting reform would reverse a hard-won gain on building. On Epstein, they say Trump's objection was about the separation of powers, and that rare overrides show Congress is a check on any president.",
+      "next": "Whether Congress tries to override the permitting veto when it returns Jan. 3.",
+      "src": [
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
+        ],
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/newsletters/morning-report/6309406-2026-moments-politics-washington-trump-administration"
+        ]
+      ]
+    },
+    {
+      "id": "storm",
+      "section": "local",
+      "motif": "storm",
+      "thread": "bay-area-storms",
+      "when": "Flood risk",
+      "title": "High tides and rain raise flood risk across the Bay Area into New Year's Day",
+      "summary": "Forecasters warn that rain lining up with high tides could flood low-lying Bay Area areas early Jan. 1.",
+      "story": [
+        "The SF Chronicle reports a storm is bringing heavy rain to the Bay Area as high tides run nearly 2 feet above federal predictions. Forecasters expected compound flooding before dawn on Dec. 31, with the San Francisco high tide peaking around 5:30 a.m. and thunderstorms possible that evening. Showers on Jan. 1 were expected to line up with another high tide just after 6 a.m.",
+        "The Chronicle says the Highway 101 corridor in Marin and San Mateo counties, especially near San Francisco International Airport, could see the region's worst flooding if rain falls at high tide. A flood watch covers the Bay Area and Central Coast into early Saturday. Breaking waves of up to 28 feet were forecast at Bay Area beaches, with dangerous surf through Friday.",
+        "The storm track is still uncertain. The Chronicle reports the odds of a bomb cyclone hitting the Bay Area dropped in the latest model runs, and the largest flash flood threat is in Southern California.",
+        "Forecast data for Fremont shows more rain on Saturday and Sunday."
+      ],
+      "flag": "Storm track and tide timing may change. Check the National Weather Service for current warnings.",
+      "blindspot": "Only SF Chronicle coverage was found for the latest timing; no right-leaning outlet covered it.",
+      "facts": [
+        "High tides are running nearly 2 feet above federal predictions (SF Chronicle).",
+        "Rain at high tide could flood the Highway 101 corridor near SFO.",
+        "A flood watch runs into early Saturday.",
+        "Breaking waves of up to 28 feet were forecast at beaches.",
+        "Forecasters lowered the chance of a bomb cyclone in the Bay Area."
+      ],
+      "left": "Progressives stress that sea level rise and king tides make storms like this more costly, and that low-lying, lower-income communities near the bay shore face the most risk. They want state and local money for shoreline adaptation and faster flood infrastructure work.",
+      "right": "Conservatives stress readiness and cost discipline: keep storm drains and levees maintained, let local agencies plan, and avoid building in flood zones. They say spending should go first to proven protection, with clear cost-benefit tests for big adaptation projects.",
+      "next": "The high tide just after 6 a.m. on Jan. 1, and the next round of rain on Jan. 2-3.",
+      "src": [
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/weather-forecast/article/california-storm-new-years-22603266.php"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/weather-forecast/article/fireworks-rain-sf-bay-area-22604609.php"
+        ],
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/weather-forecast/article/bay-area-storm-timeline-22598834.php"
+        ]
+      ]
+    },
+    {
+      "id": "deathrow",
+      "section": "local",
+      "motif": "scales",
+      "thread": "ca-death-row",
+      "when": "Death row",
+      "title": "Steinberg joins California's Supreme Court as prosecutors seek to bar him from Newsom's death row case",
+      "summary": "Opponents of Newsom's plan to commute death sentences want Justice Darrell Steinberg disqualified from the case.",
+      "story": [
+        "Darrell Steinberg was confirmed to the California Supreme Court by the Commission on Judicial Appointments on a 3-0 vote and sworn in, KQED and the SF Chronicle report. The former Sacramento mayor and Democratic state Senate leader fills the seat of Martin Jenkins, who retired in October 2025. His vote is seen as likely to decide Gov. Gavin Newsom's request to commute death sentences.",
+        "Four justices must approve the commutations, which cover 382 people with multiple felony convictions. Chief Justice Patricia Guerrero told the governor that a preliminary vote was three in favor and two against, KQED reports. Justice Kelli Evans, a former Newsom aide, stepped aside after victims' groups objected, which left five justices.",
+        "Tough-on-crime groups moved to disqualify Steinberg right after his confirmation, citing his long political alliance with Newsom and the timing of the appointment. Lawyers for the California District Attorneys Association asked for an alternate justice. Critics note he advised Newsom on turning San Quentin, which housed death row, into a rehabilitation center. A Monterey County DA also backs the bid, according to local news reports.",
+        "CalMatters reports Newsom's options have narrowed, and the Washington Examiner and Fox News describe his request for temporary justices as a workaround. No ruling on the disqualification motions was found."
+      ],
+      "flag": "No ruling on the disqualification motions was found.",
+      "facts": [
+        "The commission voted 3-0 to confirm Steinberg (SF Chronicle, KQED).",
+        "The commutations would cover 382 people (KQED).",
+        "Four justices must agree; a preliminary vote was 3-2 in favor (KQED).",
+        "Justice Kelli Evans recused herself earlier.",
+        "The District Attorneys Association filed a motion to disqualify Steinberg."
+      ],
+      "left": "Progressives say a justice's past political work does not disqualify him, and that the court needs a full bench to decide a question of this size. They argue the death penalty is costly, unevenly applied and irreversible, and that a governor's clemency power is written into the state constitution.",
+      "right": "Conservatives say a justice who advised the governor on San Quentin, and who owes his seat to him, should not decide a case the governor brought. They argue that victims' families deserve a neutral court, and that the timing looks like an effort to change the result after the court's preliminary vote.",
+      "next": "A court ruling on whether Steinberg can sit on the case, before Newsom leaves office in January.",
+      "src": [
+        [
+          "SF Chronicle",
+          "LL",
+          "https://www.sfchronicle.com/politics/article/darrell-steinberg-appointed-california-supreme-22598992.php"
+        ],
+        [
+          "KQED",
+          "LL",
+          "https://www.kqed.org/news/12115763/steinberg-confirmed-to-california-supreme-court-as-it-weighs-newsoms-death-row-commutations-request"
+        ],
+        [
+          "CalMatters",
+          "C",
+          "https://calmatters.org/justice/2026/12/death-penalty-commutations-supreme-court/"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/crime/4840086/california-seeks-workaround-state-supreme-court-block-newsom-death-row-commutation/"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/us/newsom-asks-court-fill-in-justices-last-ditch-bid-clear-nearly-400-death-row"
+        ]
+      ]
+    },
+    {
+      "id": "iran",
+      "section": "world",
+      "motif": "swords",
+      "thread": "iran-war",
+      "when": "Iran",
+      "title": "Trump weighs new Iran strikes after a Mar-a-Lago meeting and says no decision yet",
+      "summary": "Trump met his national security team on Dec. 30 and told Axios he has made no decision on new Iran strikes.",
+      "story": [
+        "President Trump met his national security team at Mar-a-Lago on Dec. 30 to weigh new strikes on Iran, Axios and CNN report. Axios says Vice President JD Vance, Secretary of State Marco Rubio, Defense Secretary Pete Hegseth, Treasury Secretary Scott Bessent, Gen. Dan Caine and CIA Director John Ratcliffe attended. Trump told Axios on Dec. 31 that no decision had been made. Officials say strikes would aim to push Iran back to the negotiating table.",
+        "CNN reports one option under consideration is a strike on Pickaxe Mountain, a suspected underground nuclear site. The talks also covered the U.S. naval blockade and Iranian attacks on tankers in the Strait of Hormuz. Axios says Iran downplayed a written message from Vance and Bessent, and Tehran has not answered the offer of direct talks.",
+        "Iran's foreign minister Abbas Araghchi said Iran is ready for war and more prepared than ever, Fox News reports, and a senior Iranian security source warned of a painful, full-scale, extra-regional war if the U.S. attacks. Axios says the war is in its tenth month and has become deeply unpopular in the U.S.",
+        "At home, Fox News and the Washington Examiner report Senate Democrats blocked the annual defense bill over Iran war funding, ending a 65-year streak. WTI crude rose 5.50% to $80.56 in live.json market data as the week ended."
+      ],
+      "flag": "Reports differ on whether the meeting was Cabinet-level or a principals meeting. The dates of the Senate defense bill votes were not confirmed.",
+      "facts": [
+        "Trump met his national security team on Dec. 30 (Axios, CNN).",
+        "Trump told Axios on Dec. 31 that no decision has been made.",
+        "One option is a strike on a suspected underground site (CNN).",
+        "Iran's foreign minister says Iran is ready for war (Fox News).",
+        "The war is in its tenth month and unpopular (Axios)."
+      ],
+      "left": "Progressives say another round of strikes would deepen a war most Americans oppose, with no authorization and no clear end. They point to Iran's warning of a wider war, the risk to shipping and oil prices, and the fight over defense funding as reasons for Congress to set limits before any new escalation.",
+      "right": "Conservatives say pressure is the way to bring a regime that attacks tankers and pursues nuclear material to serious terms. They argue that a credible strike option, alongside the blockade, gives negotiators leverage, and that an Iran with enriched uranium stockpiled underground is the larger risk to the region and to U.S. forces.",
+      "next": "A presidential decision on strikes, and the new Congress's first Iran votes after Jan. 3.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+        ],
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+        ],
+        [
+          "CNN",
+          "LL",
+          "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+        ]
+      ]
+    },
+    {
+      "id": "ukraine",
+      "section": "world",
+      "motif": "globe",
+      "thread": "ukraine-us-rift",
+      "when": "Ukraine truce",
+      "title": "Russia and Ukraine swap about 700 more prisoners as a 48-hour New Year truce takes hold",
+      "summary": "A 48-hour ceasefire began at midnight Moscow time Thursday alongside another large prisoner exchange.",
+      "story": [
+        "Russia and Ukraine began a 48-hour New Year ceasefire on Thursday and swapped 700 more prisoners of war, The Hill reports in an AP story. It followed a similar exchange the day before. The series of swaps, which began earlier this month, has returned more than 3,400 prisoners in total, in the largest exchange since Russia's full-scale invasion almost five years ago.",
+        "CNN reports the truce is largely holding despite accusations of violations from both sides, and that many Ukrainians face the New Year without power after Russian strikes on the grid. Fox News reports Vladimir Putin vowed victory in his New Year's address as the truce took effect. Fox also notes the swaps are among the most tangible results of the U.S. envoys Steve Witkoff and Jared Kushner.",
+        "NPR and The Hill report another swap of 500 prisoners on each side is planned around Jan. 7, per Davyd Arakhamia, head of Ukraine's governing party in parliament. A third truce is set for Jan. 6 to 8 for Orthodox Christmas. Negotiators want to meet in Abu Dhabi but have not broken through on the main issues.",
+        "Earlier holiday truces mostly unraveled, and both sides traded violation claims after last week's Christmas ceasefire."
+      ],
+      "facts": [
+        "The New Year ceasefire began at midnight Moscow time on Thursday (NPR, The Hill).",
+        "About 700 prisoners were exchanged on Dec. 31 (The Hill).",
+        "More than 3,400 prisoners have returned home in the series of swaps.",
+        "Another 500-for-500 swap is planned around Jan. 7.",
+        "A third truce is set for Jan. 6 to 8."
+      ],
+      "left": "Progressives welcome the swaps as humane and real, but say short truces do not address the core problem: Russia keeps striking Ukraine's power grid in winter. They want sustained support for Ukraine's air defense and pressure on Moscow for a lasting ceasefire, not holiday pauses.",
+      "right": "Conservatives credit the Trump envoys for results on prisoners, and say direct U.S. involvement is the reason the swaps happen. They warn that Putin's victory vow shows he is not ready for terms, and that any deal needs Europe to carry more of the cost and a settlement that does not reward the invasion.",
+      "next": "The planned Jan. 6-8 Orthodox Christmas truce and the Jan. 7 prisoner swap.",
+      "src": [
+        [
+          "NPR",
+          "LL",
+          "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/policy/international/russia-ukraine-new-year-ceasefire-prisoner-swap-2026/"
+        ],
+        [
+          "CNN",
+          "LL",
+          "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+        ],
+        [
+          "Fox News",
+          "R",
+          "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address"
+        ]
+      ]
+    },
+    {
+      "id": "copper",
+      "section": "economy",
+      "motif": "coins",
+      "when": "Copper tariff",
+      "title": "U.S. imposes a 15% tariff on refined copper starting Jan. 1",
+      "summary": "The White House set a 15% tariff on refined copper imports from Jan. 1, rising to 30% in 2028.",
+      "story": [
+        "The White House announced a 15% tariff on refined copper imports that takes effect Jan. 1 and rises to 30% in 2028, CNBC and The Hill report. It follows a Commerce Department recommendation for a phased duty on refined copper. The administration cited national security and the threat identified in an earlier proclamation, and said Commerce would propose further additions to tariffs on copper derivatives.",
+        "Semi-finished copper products and copper-heavy goods have faced a 50% tariff since Aug. 1, 2025, while refined copper, ore and scrap had been left out. The Hill reports the announcement did not exempt any specific country, though some trading partners may seek exemptions or refunds.",
+        "CNBC reports copper futures jumped roughly 10% on the news and mining stocks rose, and analysts expect higher costs for manufacturers that depend on the metal. Sources differ on whether the announcement came Wednesday or Thursday.",
+        "Copper is used in wiring, plumbing, motors and data centers, so the duty reaches many U.S. industries."
+      ],
+      "flag": "Reports differ on the exact day of the announcement.",
+      "blindspot": "No right-leaning coverage of this item was found.",
+      "facts": [
+        "The tariff is 15% from Jan. 1 and 30% in 2028 (CNBC).",
+        "It applies to refined copper imports (The Hill).",
+        "Semi-finished copper has faced a 50% tariff since Aug. 1, 2025 (CNBC).",
+        "Copper futures jumped roughly 10% (CNBC).",
+        "Commerce is to propose more tariffs on copper derivatives."
+      ],
+      "left": "Progressives warn that taxing a raw input raises costs for builders, electricians, EV makers and utilities, and that those costs land on consumers. They say a tariff on a metal the U.S. mostly imports, with thin domestic refining, will not bring quick jobs, and that the grid and clean energy buildout need copper.",
+      "right": "Conservatives argue copper is a strategic metal, and that relying on imports, especially from China-linked supply chains, is a security risk. They say a phased tariff gives smelters and refiners time to invest in U.S. capacity, and that the 2028 step-up is a signal to investors, not a surprise tax.",
+      "next": "Commerce's proposal on copper derivative tariffs, and copper prices when markets reopen Jan. 4.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/18/copper-price-forecast.html"
+        ]
+      ]
+    },
+    {
+      "id": "canada",
+      "section": "economy",
+      "motif": "ship",
+      "when": "Canada tariffs",
+      "title": "Trump raises tariffs on Canadian cars and parts to 35%, less than the 50% he threatened",
+      "summary": "The administration will lift tariffs on Canadian vehicles and core parts from 25% to 35%, and Carney objects.",
+      "story": [
+        "The Trump administration will raise tariffs on Canadian passenger vehicles and core auto parts from 25% to 35%, Axios and Fox Business report. The increase is smaller than the 50% tariff Trump threatened in August for Jan. 1. The Washington Examiner reports the 35% applies to the non-U.S. content of vehicles and parts that qualify for USMCA treatment.",
+        "Axios and the Washington Examiner say the rate takes effect within a week of a Commerce Department notice and the White House set no firm date, although The Hill reported the tariffs were set to start on New Year's Day. The White House says the increase answers Canada's retaliatory tariffs on U.S. autos and argues Ottawa was offered a generous deal.",
+        "Prime Minister Mark Carney called the move entirely unjustified and said it breaks U.S. obligations under the trade agreement. He warned of supply chain disruptions and higher costs, and said Canada will act to protect workers if the tariffs take effect. Honda warned in October that 50% tariffs would be catastrophic for the industry, since parts cross the border several times (CNBC).",
+        "Talks have resumed and broken down more than once, so a deal could still change the outcome."
+      ],
+      "flag": "Reports differ on the effective date.",
+      "facts": [
+        "The tariff on Canadian vehicles and core parts rises from 25% to 35% (Axios).",
+        "Trump had threatened 50% for Jan. 1 (Fox Business).",
+        "It applies to non-U.S. content of USMCA-qualifying goods (Washington Examiner).",
+        "Carney called the increase entirely unjustified.",
+        "The effective date depends on a Commerce notice."
+      ],
+      "left": "Progressives say the tariffs punish an ally, raise car prices and threaten integrated North American auto plants and jobs on both sides of the border. They argue the policy is escalation without a clear goal, and that U.S. consumers pay for it.",
+      "right": "Conservatives say Canada's retaliation invited the move, and that leverage is the only way to get fairer terms from a partner with protected dairy and auto markets. Some also note the 35% rate is below the threatened 50%, and that it targets non-U.S. content, which softens the hit to American-made parts.",
+      "next": "Commerce's notice setting the effective date, and Canada's response.",
+      "src": [
+        [
+          "Axios",
+          "C",
+          "https://www.axios.com/2026/12/31/trump-trade-canada-autos"
+        ],
+        [
+          "Fox Business",
+          "R",
+          "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+        ],
+        [
+          "Washington Examiner",
+          "LR",
+          "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/"
+        ],
+        [
+          "The Hill",
+          "C",
+          "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/"
+        ]
+      ]
+    },
+    {
+      "id": "markets",
+      "section": "stocks",
+      "motif": "chart",
+      "thread": "ai-trade-selloff",
+      "when": "Year-end selloff",
+      "title": "Stocks slip again on the last day of 2026 as oil and yields rise",
+      "summary": "The S&P 500 fell 1.21% midafternoon as the 10-year yield hit 5.20% and oil jumped on war worries.",
+      "story": [
+        "U.S. stocks fell on the final session of 2026. At 1:39 PM ET the S&P 500 was at 7,242.62, down 1.21%, the Dow at 49,384.79, down 1.16%, and the Nasdaq at 24,382.94, down 1.40%, according to the feed's market data. Bloomberg's market video said stocks slid as oil surged on fresh war worries, and Bloomberg also reported the S&P 500 sinking toward a key options level as expiration approached.",
+        "The 10-year Treasury yield rose to 5.20%, up 2.93% on the day, and WTI crude rose 5.50% to $80.56. Bloomberg reported the yield was the highest close on a year's final trading day since 1999. Bloomberg linked the market mood to tension in the Middle East, doubts over technology stocks and possible Fed rate hikes in 2027.",
+        "CNBC reported the Fed's December minutes, released Wednesday, showed all policymakers agreed a second quarter-point hike was needed, and some favored a half-point. That followed a drop on Wednesday led by Nvidia. CNBC also reported SpaceX shares fell on a report that its engineers used Anthropic's models to train Grok, and the report was not verified independently here.",
+        "Among watchlist names, NVDA fell 1.62% to $134.46, MSFT 1.44% to $455.53, AMZN 1.09% to $268.89, GOOGL 1.05% to $279.09, AAPL 0.97% to $336.69 and TSLA 0.28% to $386.45. Markets are closed Friday for New Year's Day."
+      ],
+      "facts": [
+        "The S&P 500 was at 7,242.62, down 1.21%, at 1:39 PM ET on Dec. 31.",
+        "The 10-year yield was 5.20%.",
+        "WTI crude rose 5.50% to $80.56.",
+        "CNBC reports the S&P 500 is on a four-day losing streak.",
+        "The Fed's December minutes showed broad support for hikes (CNBC)."
+      ],
+      "why": "Rising yields and oil, with the Fed leaning toward hikes, pressure the high-valuation tech and AI stocks that drove gains. A 5.2% 10-year also raises mortgage and borrowing costs. It matters for your watchlist because mega-cap tech fell together.",
+      "next": "Markets reopen Monday, Jan. 4. Watch oil, the 10-year yield and any Iran decision.",
+      "src": [
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        ]
+      ]
+    },
+    {
+      "id": "starship",
+      "section": "engineering",
+      "motif": "rocket",
+      "when": "Double catch",
+      "title": "Starship Flight 16 recovers both stages, the first full recovery of an orbital rocket",
+      "summary": "SpaceX caught the Version 3 booster and the ship with tower arms on Dec. 21 and 22.",
+      "story": [
+        "SpaceX recovered both stages of Starship Flight 16 at Starbase, Texas, Space.com and TechCrunch report. The Super Heavy booster was caught by the tower after the Dec. 21 launch, the first catch of a Version 3 booster. The ship came back after more than 22 hours in orbit and was caught by the tower arms on Dec. 22. Space.com calls it the first fully recovered orbital launch vehicle.",
+        "SpaceX raised the propellant reserve for the booster's boostback and landing burns after Flight 15's booster was lost, Space.com reports. The ship also deployed 24 next-generation Starlink satellites into low Earth orbit.",
+        "Caveats apply. A recovery does not prove reusability until recovered hardware flies again, and no Starship upper stage has flown twice. SpaceX has not announced a date to reflight a ship, though Elon Musk said both vehicles are in good shape.",
+        "NASA says Artemis III will test the initial two-crew Starship lunar lander setup, including a docking test with Orion."
+      ],
+      "facts": [
+        "Flight 16 launched Dec. 21 and ended with a booster and ship catch (Space.com).",
+        "The ship was caught on Dec. 22 after more than 22 hours in orbit.",
+        "It deployed 24 next-generation Starlink satellites.",
+        "No recovered Starship has flown again yet.",
+        "NASA plans a Starship docking test with Orion on Artemis III."
+      ],
+      "why": "Catching the ship and booster is the step that makes fast, cheap reflights plausible, and Artemis lander plans depend on it. The open question is heat shield wear and turnaround time between flights.",
+      "next": "SpaceX's plans to reflight recovered hardware, and Artemis III's schedule.",
+      "src": [
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success"
+        ],
+        [
+          "TechCrunch",
+          "C",
+          "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+        ],
+        [
+          "NASA",
+          "C",
+          "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/"
+        ]
+      ]
+    },
+    {
+      "id": "gridtexas",
+      "section": "engineering",
+      "motif": "pylon",
+      "when": "Data center power",
+      "title": "Texas audits of data center power requests show how much demand is speculative",
+      "summary": "Texas paused grid approvals for data centers to audit demand that may never be built.",
+      "story": [
+        "Texas Gov. Greg Abbott ordered the state utility commission and ERCOT in August to audit every data center request to connect to the grid, the governor's office and Utility Dive report. The review effectively paused approvals until each project is checked. ERCOT is weighing about 474 gigawatts of requests, more than five times the state's record peak demand, and about 90% come from data centers.",
+        "The goal is to separate real projects from speculative ones that reserve capacity without firm customers or financing. Bisnow reports the grid operator delayed more than a dozen projects totaling 11 gigawatts after the audit, though its headline says 18 projects, so the count varies by source. The Public Utility Commission was scheduled to review ERCOT's findings on Dec. 17.",
+        "GovTech reports the audit figures show data centers could triple Texas' grid demand by 2032. That makes planning for generation and transmission hard, since requests that never get built can distort forecasts and raise costs for ratepayers.",
+        "No report on the outcome of the Dec. 17 review was found."
+      ],
+      "facts": [
+        "Abbott ordered an audit of every data center grid request in August.",
+        "ERCOT is considering about 474 GW of requests, more than five times record peak demand.",
+        "About 90% of new requests are data centers.",
+        "More than a dozen projects, about 11 GW, were delayed (Bisnow).",
+        "Data centers could triple grid demand by 2032 (GovTech)."
+      ],
+      "why": "Grid operators cannot build power plants for every request, so filtering speculative demand decides how much real capacity is needed. Texas's approach may become a template for other states with AI data center booms, including California.",
+      "next": "The Public Utility Commission's decision on the audit findings.",
+      "src": [
+        [
+          "Texas Governor's Office",
+          "C",
+          "https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit"
+        ],
+        [
+          "Utility Dive",
+          "C",
+          "https://utilitydive.com/news/texas-hits-pause-data-center-interconnections/827046"
+        ],
+        [
+          "Bisnow",
+          "C",
+          "https://www.bisnow.com/news/national/data-center-development/texas-presses-pause-on-18-data-center-projects-grid-connection-after-audit"
+        ],
+        [
+          "GovTech",
+          "C",
+          "https://www.govtech.com/policy/texas-data-center-boom-could-triple-power-grid-demand"
+        ]
+      ]
+    },
+    {
+      "id": "superc",
+      "section": "science",
+      "motif": "atom",
+      "when": "Superconductors",
+      "title": "Three Nature papers report superconductivity near 270 K in lanthanum-scandium hydride under extreme pressure",
+      "summary": "Onset temperatures near 270 K are a record, but the material needs crushing pressure and zero resistance is lower.",
+      "story": [
+        "Three Nature papers published in December report superconductivity in a lanthanum-scandium-hydrogen material at temperatures near 270 K, close to water's freezing point, Nature's news team reports. A Jilin University team in Changchun led the work covered in the news piece. The material only forms under extreme compression in a diamond anvil cell, at pressures millions of times higher than sea-level air.",
+        "The papers report different numbers. One reports onset temperatures of 258 K to 267 K with zero resistance up to 243 K at 240 to 260 gigapascals. Another reports an onset above 270 K and a maximum zero-resistance temperature of about 236 K across 187 to 272 gigapascals. A third reports zero resistance at 262 K on cooling and 287 K on warming across 195 to 268 gigapascals and identifies a hexagonal LaSc2H24 phase.",
+        "The previous benchmark was lanthanum hydride at about 250 K near 170 gigapascals, reported in Nature in 2019. Onset temperature is where resistance starts to drop, and zero resistance is the stricter test, so the lower figures matter more.",
+        "Unreviewed preprints conflict, with one reporting no superconductivity in attempts to make LaSc2H24, so independent replication is the next test."
+      ],
+      "flag": "Exact zero-resistance figures vary between the three papers.",
+      "facts": [
+        "Three Nature papers report onset near 270 K in La-Sc-H (Nature).",
+        "Pressures are roughly 187 to 272 gigapascals.",
+        "Zero-resistance temperatures reported range from about 236 K to 262 K or more, depending on the paper.",
+        "The previous record was about 250 K in lanthanum hydride in 2019.",
+        "Preprints report conflicting attempts to replicate."
+      ],
+      "why": "This edges the record toward room temperature, which would matter for lossless power lines and magnets. The catch is the pressure: nothing at these conditions can be used in devices yet, so the value is in the physics and materials design.",
+      "next": "Independent replication, and any route to lower pressure.",
+      "src": [
+        [
+          "Nature (news)",
+          "C",
+          "https://www.nature.com/articles/d41586-026-04102-y"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11367-w"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11437-z"
+        ],
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11438-y"
+        ]
+      ]
+    },
+    {
+      "id": "bennu",
+      "section": "science",
+      "motif": "planet",
+      "when": "Bennu",
+      "title": "Bennu samples contain phosphorus compounds that formed without life",
+      "summary": "Two teams found phosphoesters and triphosphate in asteroid Bennu samples, and both point to non-biological chemistry.",
+      "story": [
+        "A Nature paper by Yuta Hirakawa of JAMSTEC and colleagues reports methyl and ethyl phosphoesters in samples from asteroid Bennu, at about 30 to 200 picomoles per gram, Nature and NASA report. Phosphoester bonds form the backbone of DNA and RNA. A separate team led by Hiroshi Naraoka at JAXA reported triphosphate, the three-phosphate chain in ATP, in a Nature Astronomy paper.",
+        "Both teams propose that phosphate-rich fluids in Bennu's parent body evaporated and concentrated the compounds. NASA says the findings together show the raw ingredients for genetic and energy systems existed in the early solar system, and Space.com calls it possibly the biggest discovery of the OSIRIS-REx mission.",
+        "The researchers stress that the detections do not show life on Bennu. ATP itself was not found. Scientists do not know how efficiently the compounds formed, how long they survived or whether such chemistry could assemble something self-replicating. Hirakawa said the trace amounts suggest impacts were likely a secondary delivery route rather than the main source of phosphorus on early Earth (Space.com).",
+        "Nature's news piece describes the result as bonds essential to life forming abiotically in ancient bodies."
+      ],
+      "facts": [
+        "Hirakawa's team reported methyl and ethyl phosphoesters at 30 to 200 pmol per gram (Nature).",
+        "Naraoka's team reported triphosphate (NASA).",
+        "ATP itself was not found.",
+        "The compounds are consistent with non-biological chemistry.",
+        "The findings do not show life on Bennu."
+      ],
+      "why": "Phosphorus is a hard ingredient for life chemistry to get, and finding phosphorus compounds in a primitive asteroid shows the building blocks could be made without biology. It supports the idea that asteroids supplied or seeded parts of early Earth's chemistry.",
+      "next": "More analysis of Bennu samples, and lab tests of how such compounds form.",
+      "src": [
+        [
+          "Nature",
+          "C",
+          "https://www.nature.com/articles/s41586-026-11329-2"
+        ],
+        [
+          "Nature (news)",
+          "C",
+          "https://www.nature.com/articles/d41586-026-03611-0"
+        ],
+        [
+          "NASA",
+          "C",
+          "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/"
+        ],
+        [
+          "Space.com",
+          "C",
+          "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission"
+        ]
+      ]
+    },
+    {
+      "id": "aibreach",
+      "section": "ai",
+      "motif": "shield",
+      "when": "Gemini breach",
+      "title": "Google says an attacker stole code for two Gemini 4 models from a cloud test environment",
+      "summary": "Alphabet flagged the Dec. 24-25 breach as material in an SEC filing but has not said why.",
+      "story": [
+        "Alphabet disclosed in an SEC filing that an attacker stole code for two Gemini models, Gemini 4 Hydrogen and Gemini 4 Carbon, from a cloud testing environment, CNBC and Bloomberg report. The intruder got in on Dec. 24 and 25 through a flaw tied to an employee login credential. Google says its security teams then cut off access.",
+        "The filing does not say what code was taken, including whether model weights were included. Google says it has seen no sign of model tampering, insider involvement, or access to customer, user or training data, and says its products work normally. It is working with law enforcement to identify the attacker.",
+        "Alphabet filed the incident under the SEC's rules for material cybersecurity incidents but did not explain the business impact, CNBC reports. Two disclosure experts told CNBC the decision may reflect the value of the stolen intellectual property and reputational risk more than immediate costs. Bloomberg reports the breach has alarmed the security world, and some executives warn it could lead to more hacks.",
+        "CNBC also reported cyber stocks rose on the news on Dec. 29."
+      ],
+      "flag": "Google has not said whether model weights were taken.",
+      "facts": [
+        "The breach happened on Dec. 24 and 25 (CNBC, BleepingComputer).",
+        "Two models were affected: Gemini 4 Hydrogen and Gemini 4 Carbon.",
+        "The entry point was a flaw tied to an employee credential.",
+        "Google reports no tampering or access to user or training data.",
+        "Alphabet called the incident material in an SEC filing."
+      ],
+      "why": "Model code and weights are among the most valuable assets in AI, and a test environment was enough to expose them. The incident raises pressure on labs to secure internal tooling, and it is a factor for Alphabet's stock.",
+      "next": "Whether Google says what code was taken, and who the attacker is.",
+      "src": [
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        ],
+        [
+          "CNBC",
+          "C",
+          "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+        ],
+        [
+          "Bloomberg",
+          "C",
+          "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+        ],
+        [
+          "BleepingComputer",
+          "C",
+          "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+        ]
+      ]
+    },
+    {
+      "id": "aitrack",
+      "section": "ai",
+      "motif": "mouse",
+      "when": "Claude Desktop",
+      "title": "Anthropic removes a hidden device-fingerprinting test from Claude Desktop after backlash",
+      "summary": "Anthropic says the anti-fraud test ran Dec. 15-27 for under 10% of some accounts and is now off.",
+      "story": [
+        "Anthropic removed a device-fingerprinting module from Claude Desktop after a public backlash, Engadget and BleepingComputer report. The module, called Umber Finch, was encrypted and ran when a remote feature flag and account conditions were met. Reverse engineers of the Windows build found it scanned more than 120 data points.",
+        "Anthropic says it was an anti-fraud test aimed at operations that create accounts in bulk and resell access. Reports say it ran from Dec. 15 to Dec. 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app. Team and Enterprise users were not enrolled, the company says.",
+        "Anthropic says it turned the test off, removed the code from its latest desktop app and is deleting the collected data, except where the law requires it to keep it. Users must update because the inactive code stays on devices until they do. Addy Osmani of the Claude Code team said the check was broader than it needed to be.",
+        "Anthropic says it did not read chats. CyberInsider notes that the researchers' findings and Anthropic's statements differ on how much the code could collect. Disclosure: this edition is written by Claude, which Anthropic makes."
+      ],
+      "facts": [
+        "The module was called Umber Finch (BleepingComputer).",
+        "It scanned more than 120 data points (Engadget).",
+        "It ran Dec. 15 to 27 for fewer than 10% of eligible consumer accounts.",
+        "Team and Enterprise users were not enrolled.",
+        "Anthropic says it is deleting the collected data."
+      ],
+      "why": "Anti-fraud checks are common, but hidden scans on a user's machine erode trust quickly. It shows where companies are drawing lines between abuse prevention and privacy as AI apps run on local devices.",
+      "next": "Whether users see a fuller account of what the test collected, and the update that removes the code.",
+      "src": [
+        [
+          "Engadget",
+          "C",
+          "https://engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps"
+        ],
+        [
+          "BleepingComputer",
+          "C",
+          "https://bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash"
+        ],
+        [
+          "CyberInsider",
+          "C",
+          "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/"
+        ]
+      ]
+    }
+  ],
+  "briefs": [
+    "CNBC reports Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec. 21 with stronger safeguards for cyber, biology and cryptography tasks, and OpenAI released a security-focused GPT-6.2 Cyber for vetted defenders.",
+    "CalMatters reports California's statewide minimum wage rises to $17.40 an hour on Jan. 1, with higher local rates in San Francisco ($19.61) and Berkeley.",
+    "Fox News reports the CDC counts nearly 10,000 U.S. measles cases in 2026 across 45 states and D.C., with 23 deaths.",
+    "CNBC reports SpaceX shares fell on Dec. 30 after a report that its engineers used Anthropic's AI models to train Grok, a report not verified independently here.",
+    "The Hill reports Trump signed a bill restricting his family from benefiting from Export-Import Bank transactions."
+  ]
+}
